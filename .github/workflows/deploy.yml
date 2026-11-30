@@ -43,7 +43,12 @@ jobs:
           touch _site/.nojekyll
 
       - name: Configura GitHub Pages
+        id: pages
         uses: actions/configure-pages@v5
+        # Se Pages non è ancora attivo, GitHub non permette al bot di crearlo:
+        # il passo non deve far fallire la build. Si attiva una volta da
+        # Settings → Pages → Source: GitHub Actions.
+        continue-on-error: true
         with:
           enablement: true
 

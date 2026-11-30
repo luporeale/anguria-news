@@ -9,14 +9,14 @@
     {
       "year": "1967",
       "title": "Occupazione di Cisgiordania, Gaza e Gerusalemme Est",
-      "text": "Dopo la guerra dei Sei giorni Israele occupa Cisgiordania, Striscia di Gaza e Gerusalemme Est. Il Consiglio di sicurezza chiede il ritiro con la risoluzione 242.",
-      "source": { "name": "ONU — Consiglio di sicurezza", "url": "https://peacemaker.un.org/node/1444" }
+      "text": "Dopo la guerra dei Sei giorni Israele occupa Cisgiordania, Striscia di Gaza e Gerusalemme Est. Il Consiglio di sicurezza dell'Onu chiede il ritiro con la risoluzione 242.",
+      "source": { "name": "ONU — questione di Palestina", "url": "https://www.un.org/unispal/" }
     },
     {
       "year": "1993–95",
       "title": "Accordi di Oslo e Autorità palestinese",
-      "text": "Israele e OLP si riconoscono e nasce l'Autorità palestinese, con autogoverno parziale in parti di Cisgiordania e Gaza in attesa di uno Stato finale mai nato.",
-      "source": { "name": "ONU — storia della questione palestinese", "url": "https://www.un.org/unispal/history/" }
+      "text": "Israele e OLP si riconoscono e nasce l'Autorità palestinese, con autogoverno parziale in parti di Cisgiordania e Gaza, in attesa di uno Stato che non è mai nato.",
+      "source": { "name": "ONU — Peacemaker", "url": "https://peacemaker.un.org/" }
     },
     {
       "year": "2007",
@@ -32,8 +32,8 @@
     },
     {
       "year": "2024",
-      "title": "La Corte internazionale: occupazione illegale, plausibile genocidio",
-      "text": "La Corte internazionale di giustizia dichiara illegale l'occupazione dei territori palestinesi e ordina misure per prevenire atti genocidari a Gaza.",
+      "title": "La Corte internazionale: occupazione illegale, misure contro il genocidio",
+      "text": "A luglio la Corte internazionale di giustizia dichiara illegale l'occupazione israeliana dei territori palestinesi. Nel caso Sudafrica c. Israele aveva già ordinato misure per prevenire atti di genocidio a Gaza.",
       "source": { "name": "ICJ — parere consultivo", "url": "https://www.icj-cij.org/case/186" }
     },
     {

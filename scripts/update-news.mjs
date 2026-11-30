@@ -101,17 +101,25 @@ function uniqueByUrl(entries) {
   return out;
 }
 
-async function fetchSource(source) {
-  const headers = {
-    'user-agent':
-      'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36 AnguriaNews/1.0',
-    accept: 'application/rss+xml, application/atom+xml, application/xml, text/xml;q=0.9, */*;q=0.8',
-    'accept-language': 'en,it;q=0.8',
-    'cache-control': 'no-cache',
-  };
+const USER_AGENTS = [
+  'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36',
+  'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36',
+];
 
+// Tre tentativi con attese crescenti e un piccolo sfasamento iniziale: da un IP
+// di datacenter capita di prendere 403/429 se si bussa a tutte le testate insieme.
+async function fetchSource(source) {
+  const attempts = 3;
   let lastError = null;
-  for (let attempt = 0; attempt < 2; attempt += 1) {
+  await sleep(Math.floor(Math.random() * 2200));
+
+  for (let attempt = 0; attempt < attempts; attempt += 1) {
+    const headers = {
+      'user-agent': USER_AGENTS[attempt % USER_AGENTS.length],
+      accept: 'application/rss+xml, application/atom+xml, application/xml, text/xml;q=0.9, */*;q=0.8',
+      'accept-language': 'en,it;q=0.8',
+      'cache-control': 'no-cache',
+    };
     try {
       const response = await fetch(source.feed, {
         headers,
@@ -125,7 +133,7 @@ async function fetchSource(source) {
       return items;
     } catch (error) {
       lastError = error;
-      await sleep(1500);
+      if (attempt < attempts - 1) await sleep(3000 + attempt * 6000);
     }
   }
   throw lastError || new Error('lettura del feed fallita');
