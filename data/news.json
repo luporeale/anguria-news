@@ -1,12 +1,12 @@
 {
   "meta": {
     "site": "Anguria",
-    "updatedAt": "2026-11-30T23:06:53.530Z",
-    "lastCheck": "2026-11-30T23:06:53.530Z",
-    "lastUpdate": "2026-11-30T23:06:53.530Z",
+    "updatedAt": "2026-11-30T23:09:44.207Z",
+    "lastCheck": "2026-11-30T23:09:44.207Z",
+    "lastUpdate": "2026-11-30T23:09:44.207Z",
     "aiEnabled": false,
     "model": "gemini-2.5-flash-lite",
-    "totalItems": 36,
+    "totalItems": 38,
     "categories": [
       "Gaza",
       "Cisgiordania",
@@ -67,10 +67,10 @@
       {
         "id": "electronic-intifada",
         "name": "The Electronic Intifada",
-        "ok": false,
-        "received": 0,
-        "kept": 0,
-        "error": "HTTP 403"
+        "ok": true,
+        "received": 20,
+        "kept": 1,
+        "error": null
       }
     ]
   },
@@ -483,6 +483,22 @@
       "excerpt": "Displaced Palestinians struggling to survive in tents set up amid the rubble of their destroyed homes light fires in makeshift stoves to keep warm in cold weather conditions amid Israeli attacks and blockade in Jabalia, northern Gaza Strip, Palestine, on November 17, 2026. [Saeed M. M. T. Jaras…"
     },
     {
+      "id": "0758b51e4d48",
+      "title": "Why does protection for Gaza students have an expiry date?",
+      "summary": "Survivors of genocide face lengthy asylum process in many countries.",
+      "original_title": "Why does protection for Gaza students have an expiry date?",
+      "source_id": "electronic-intifada",
+      "source": "The Electronic Intifada",
+      "url": "https://electronicintifada.net/content/why-does-protection-gaza-students-have-expiry-date/51783",
+      "published": "2026-11-30T09:17:39.000Z",
+      "category": "Gaza",
+      "tags": [],
+      "importance": 3,
+      "ai": false,
+      "kind": "notizia",
+      "excerpt": "Survivors of genocide face lengthy asylum process in many countries."
+    },
+    {
       "id": "96bb30f2d706",
       "title": "Israeli army seeks death penalty for Palestinian for first time",
       "summary": "Israeli forces stand guard in the Farsh Al Hawa area at the northern entrance to Hebron in the West Bank, Palestine on October 23, 2026. [Mamoun Wazwaz – Anadolu Agency] \" data-large-file=\"https://i0.wp.com/www.middleeastmonitor.com/wp-content/uploads/2026/10/AA-20261023-42842970-42842965-ISRAELI_FO…",
@@ -628,6 +644,22 @@
       "ai": false,
       "kind": "notizia",
       "excerpt": "Pro-Palestinian demonstrator groups gather near AFAS Stadium to protest the UEFA Europa League football match between AZ Alkmaar and Hapoel Be’er Sheva in Alkmaar, Netherlands on October 15, 2026. [Mouneb Taim – Anadolu Agency] \"…"
+    },
+    {
+      "id": "6c96b35076d4",
+      "title": "Why the UK Jewish Network for Palestine is applying for the de-proscription of Hamas",
+      "summary": "Allegations of ‘terrorism’ have been one of the main weapons used by British and Western governments to attack Palestine solidarity, resistance, and liberation movements. This is true of the UK case against Hamas, and we must challenge it.",
+      "original_title": "Why the UK Jewish Network for Palestine is applying for the de-proscription of Hamas",
+      "source_id": "mondoweiss",
+      "source": "Mondoweiss",
+      "url": "https://mondoweiss.net/2026/11/why-the-uk-jewish-network-for-palestine-is-applying-for-the-de-proscription-of-hamas",
+      "published": "2026-11-28T14:00:00.000Z",
+      "category": "Diritti umani",
+      "tags": [],
+      "importance": 3,
+      "ai": false,
+      "kind": "notizia",
+      "excerpt": "Allegations of ‘terrorism’ have been one of the main weapons used by British and Western governments to attack Palestine solidarity, resistance, and liberation movements. This is true of the UK case against Hamas, and we must challenge it."
     },
     {
       "id": "a7f0342b8d61",
