@@ -1,0 +1,14 @@
+# dipendenze (non usate: la pipeline è senza pacchetti esterni)
+node_modules/
+
+# build locale del sito
+_site/
+.vercel/
+
+# sistema
+.DS_Store
+Thumbs.db
+
+# file temporanei
+*.tmp
+data/*.tmp

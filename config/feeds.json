@@ -1,0 +1,115 @@
+{
+  "version": 3,
+  "notes": "Whitelist delle fonti. Solo queste testate e questi enti possono comparire sul sito. I feed sono stati verificati a mano: quelli senza 'feed' sono fonti di consultazione (non espongono RSS o l'hanno dismesso).",
+  "sources": [
+    {
+      "id": "aljazeera-en",
+      "name": "Al Jazeera English",
+      "kind": "testata",
+      "lang": "en",
+      "site": "https://www.aljazeera.com/",
+      "feed": "https://www.aljazeera.com/xml/rss/all.xml",
+      "note": "Feed generale: il filtro tiene solo le notizie su Palestina e Gaza."
+    },
+    {
+      "id": "mee",
+      "name": "Middle East Eye",
+      "kind": "testata",
+      "lang": "en",
+      "site": "https://www.middleeasteye.net/",
+      "feed": "https://www.middleeasteye.net/rss"
+    },
+    {
+      "id": "memo",
+      "name": "Middle East Monitor",
+      "kind": "testata",
+      "lang": "en",
+      "site": "https://www.middleeastmonitor.com/",
+      "feed": "https://www.middleeastmonitor.com/feed/"
+    },
+    {
+      "id": "anadolu",
+      "name": "Anadolu Agency",
+      "kind": "testata",
+      "lang": "en",
+      "site": "https://www.aa.com.tr/en",
+      "feed": "https://www.aa.com.tr/en/rss/default?cat=world",
+      "note": "Feed internazionale: il filtro tiene solo le notizie su Palestina e Gaza."
+    },
+    {
+      "id": "palestine-chronicle",
+      "name": "Palestine Chronicle",
+      "kind": "testata",
+      "lang": "en",
+      "site": "https://www.palestinechronicle.com/",
+      "feed": "https://www.palestinechronicle.com/feed/"
+    },
+    {
+      "id": "mondoweiss",
+      "name": "Mondoweiss",
+      "kind": "testata",
+      "lang": "en",
+      "site": "https://mondoweiss.net/",
+      "feed": "https://mondoweiss.net/feed/"
+    },
+    {
+      "id": "electronic-intifada",
+      "name": "The Electronic Intifada",
+      "kind": "testata",
+      "lang": "en",
+      "site": "https://electronicintifada.net/",
+      "feed": "https://electronicintifada.net/rss.xml"
+    },
+    {
+      "id": "wafa",
+      "name": "WAFA (agenzia di stampa palestinese)",
+      "kind": "testata",
+      "lang": "en",
+      "site": "https://english.wafa.ps/",
+      "feed": null,
+      "note": "Nessun feed RSS disponibile (verificato il 1 dicembre 2026: /rss, /feed, /rss.xml ecc. rispondono 404). Resta tra le fonti citabili."
+    },
+    {
+      "id": "quds-news",
+      "name": "Quds News Network",
+      "kind": "testata",
+      "lang": "en",
+      "site": "https://qudsnen.co/",
+      "feed": null,
+      "note": "Nessun feed RSS attivo e sito inglese fermo ad aprile 2026. Inserito solo come fonte di consultazione."
+    },
+    {
+      "id": "ocha",
+      "name": "OCHA / ONU — Ufficio per il coordinamento degli affari umanitari (oPt)",
+      "kind": "organismo",
+      "lang": "en",
+      "site": "https://www.ochaopt.org/",
+      "feed": null,
+      "note": "Dati e rapporti: usato per verifica e contesto."
+    },
+    {
+      "id": "amnesty",
+      "name": "Amnesty International",
+      "kind": "organismo",
+      "lang": "en",
+      "site": "https://www.amnesty.org/en/latest/news/",
+      "feed": null
+    },
+    {
+      "id": "hrw",
+      "name": "Human Rights Watch",
+      "kind": "organismo",
+      "lang": "en",
+      "site": "https://www.hrw.org/news",
+      "feed": null
+    },
+    {
+      "id": "btselem",
+      "name": "B'Tselem",
+      "kind": "organismo",
+      "lang": "en",
+      "site": "https://www.btselem.org/",
+      "feed": null
+    }
+  ]
+}

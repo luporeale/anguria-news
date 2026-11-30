@@ -1,0 +1,58 @@
+{
+  "events": [
+    {
+      "year": "1948",
+      "title": "La Nakba: espulsione di oltre 700.000 palestinesi",
+      "text": "Con la nascita di Israele, più di 700.000 palestinesi vengono espulsi o fuggono dalle loro case. L'ONU chiede il ritorno dei rifugiati con la risoluzione 194.",
+      "source": { "name": "ONU — UNRWA", "url": "https://www.unrwa.org/who-we-are" }
+    },
+    {
+      "year": "1967",
+      "title": "Occupazione di Cisgiordania, Gaza e Gerusalemme Est",
+      "text": "Dopo la guerra dei Sei giorni Israele occupa Cisgiordania, Striscia di Gaza e Gerusalemme Est. Il Consiglio di sicurezza chiede il ritiro con la risoluzione 242.",
+      "source": { "name": "ONU — Consiglio di sicurezza", "url": "https://peacemaker.un.org/node/1444" }
+    },
+    {
+      "year": "1993–95",
+      "title": "Accordi di Oslo e Autorità palestinese",
+      "text": "Israele e OLP si riconoscono e nasce l'Autorità palestinese, con autogoverno parziale in parti di Cisgiordania e Gaza in attesa di uno Stato finale mai nato.",
+      "source": { "name": "ONU — storia della questione palestinese", "url": "https://www.un.org/unispal/history/" }
+    },
+    {
+      "year": "2007",
+      "title": "Blocco della Striscia di Gaza",
+      "text": "Dopo le elezioni del 2006 e la presa di Gaza da parte di Hamas, Israele impone un blocco durissimo su persone e merci. ONU e ONG lo descrivono come punizione collettiva.",
+      "source": { "name": "OCHA — Gaza", "url": "https://www.ochaopt.org/" }
+    },
+    {
+      "year": "2023–25",
+      "title": "La guerra su Gaza e la crisi umanitaria",
+      "text": "Dopo l'attacco del 7 ottobre 2023, l'offensiva israeliana su Gaza provoca decine di migliaia di morti e la quasi totale distruzione abitativa. OCHA e agenzie ONU documentano carestia, ospedali fuori uso e sfollamenti di massa.",
+      "source": { "name": "OCHA oPt", "url": "https://www.ochaopt.org/" }
+    },
+    {
+      "year": "2024",
+      "title": "La Corte internazionale: occupazione illegale, plausibile genocidio",
+      "text": "La Corte internazionale di giustizia dichiara illegale l'occupazione dei territori palestinesi e ordina misure per prevenire atti genocidari a Gaza.",
+      "source": { "name": "ICJ — parere consultivo", "url": "https://www.icj-cij.org/case/186" }
+    },
+    {
+      "year": "2024",
+      "title": "La Corte penale internazionale e i mandati d'arresto",
+      "text": "La CPI emette mandati d'arresto contro il premier israeliano Benjamin Netanyahu e l'ex ministro Yoav Gallant per crimini di guerra e crimini contro l'umanità, e contro un dirigente di Hamas.",
+      "source": { "name": "CPI — comunicati", "url": "https://www.icc-cpi.int/news" }
+    },
+    {
+      "year": "2025",
+      "title": "Il cessate il fuoco e il fragile dopoguerra",
+      "text": "Dopo mesi di negoziati mediati da Egitto, Qatar, Turchia e Stati Uniti, entra in vigore un cessate il fuoco a tappe: ostaggi e prigionieri scambiati, aiuti centellinati, attacchi mai cessati del tutto.",
+      "source": { "name": "Al Jazeera", "url": "https://www.aljazeera.com/" }
+    },
+    {
+      "year": "2026",
+      "title": "La legge sulla pena di morte per i palestinesi",
+      "text": "La procura militare israeliana chiede per la prima volta la pena di morte contro un palestinese in base alla legge del 2026, applicata solo alla Cisgiordania occupata: i relatori ONU e le ONG parlano di doppio sistema giuridico.",
+      "source": { "name": "Middle East Eye", "url": "https://www.middleeasteye.net/" }
+    }
+  ]
+}

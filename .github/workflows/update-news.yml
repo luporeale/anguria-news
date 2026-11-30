@@ -1,0 +1,56 @@
+name: Aggiorna notizie
+
+# Ogni 20 minuti: legge i feed, riassume con Gemini, aggiorna data/news.json.
+# La chiave sta solo nei segreti del repository, mai nel codice.
+
+on:
+  schedule:
+    - cron: '*/20 * * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'config/**'
+      - 'scripts/**'
+      - '.github/workflows/update-news.yml'
+
+concurrency:
+  group: aggiorna-notizie
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  aggiorna:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Scarica il codice
+        uses: actions/checkout@v4
+
+      - name: Prepara Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Genera le icone della PWA
+        run: node scripts/make-icons.mjs
+
+      - name: Aggiorna le notizie
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
+        run: node scripts/update-news.mjs
+
+      - name: Salva i dati nel repository
+        run: |
+          git config user.name "anguria-bot"
+          git config user.email "anguria-bot@users.noreply.github.com"
+          git add data assets/icons
+          if git diff --cached --quiet; then
+            echo "Nessuna modifica da salvare."
+            exit 0
+          fi
+          git commit -m "chore: notizie aggiornate $(date -u '+%Y-%m-%d %H:%M UTC')"
+          git push

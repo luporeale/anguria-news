@@ -1,0 +1,122 @@
+{
+  "updatedAt": "2026-12-01T00:00:00.000Z",
+  "sources": [
+    {
+      "id": "aljazeera-en",
+      "name": "Al Jazeera English",
+      "kind": "testata",
+      "lang": "en",
+      "site": "https://www.aljazeera.com/",
+      "feed": "https://www.aljazeera.com/xml/rss/all.xml",
+      "note": "Feed generale: il filtro tiene solo le notizie su Palestina e Gaza."
+    },
+    {
+      "id": "mee",
+      "name": "Middle East Eye",
+      "kind": "testata",
+      "lang": "en",
+      "site": "https://www.middleeasteye.net/",
+      "feed": "https://www.middleeasteye.net/rss",
+      "note": null
+    },
+    {
+      "id": "memo",
+      "name": "Middle East Monitor",
+      "kind": "testata",
+      "lang": "en",
+      "site": "https://www.middleeastmonitor.com/",
+      "feed": "https://www.middleeastmonitor.com/feed/",
+      "note": null
+    },
+    {
+      "id": "anadolu",
+      "name": "Anadolu Agency",
+      "kind": "testata",
+      "lang": "en",
+      "site": "https://www.aa.com.tr/en",
+      "feed": "https://www.aa.com.tr/en/rss/default?cat=world",
+      "note": "Feed internazionale: il filtro tiene solo le notizie su Palestina e Gaza."
+    },
+    {
+      "id": "palestine-chronicle",
+      "name": "Palestine Chronicle",
+      "kind": "testata",
+      "lang": "en",
+      "site": "https://www.palestinechronicle.com/",
+      "feed": "https://www.palestinechronicle.com/feed/",
+      "note": null
+    },
+    {
+      "id": "mondoweiss",
+      "name": "Mondoweiss",
+      "kind": "testata",
+      "lang": "en",
+      "site": "https://mondoweiss.net/",
+      "feed": "https://mondoweiss.net/feed/",
+      "note": null
+    },
+    {
+      "id": "electronic-intifada",
+      "name": "The Electronic Intifada",
+      "kind": "testata",
+      "lang": "en",
+      "site": "https://electronicintifada.net/",
+      "feed": "https://electronicintifada.net/rss.xml",
+      "note": null
+    },
+    {
+      "id": "wafa",
+      "name": "WAFA (agenzia di stampa palestinese)",
+      "kind": "testata",
+      "lang": "en",
+      "site": "https://english.wafa.ps/",
+      "feed": null,
+      "note": "Nessun feed RSS disponibile (verificato il 1 dicembre 2026: /rss, /feed, /rss.xml rispondono 404). Resta tra le fonti citabili."
+    },
+    {
+      "id": "quds-news",
+      "name": "Quds News Network",
+      "kind": "testata",
+      "lang": "en",
+      "site": "https://qudsnen.co/",
+      "feed": null,
+      "note": "Nessun feed RSS attivo e sito inglese fermo ad aprile 2026: inserito solo come fonte di consultazione."
+    },
+    {
+      "id": "ocha",
+      "name": "OCHA / ONU — affari umanitari (oPt)",
+      "kind": "organismo",
+      "lang": "en",
+      "site": "https://www.ochaopt.org/",
+      "feed": null,
+      "note": "Dati e rapporti umanitari: usato per verifica e contesto."
+    },
+    {
+      "id": "amnesty",
+      "name": "Amnesty International",
+      "kind": "organismo",
+      "lang": "en",
+      "site": "https://www.amnesty.org/en/latest/news/",
+      "feed": null,
+      "note": null
+    },
+    {
+      "id": "hrw",
+      "name": "Human Rights Watch",
+      "kind": "organismo",
+      "lang": "en",
+      "site": "https://www.hrw.org/news",
+      "feed": null,
+      "note": null
+    },
+    {
+      "id": "btselem",
+      "name": "B'Tselem",
+      "kind": "organismo",
+      "lang": "en",
+      "site": "https://www.btselem.org/",
+      "feed": null,
+      "note": null
+    }
+  ]
+}

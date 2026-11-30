@@ -1,0 +1,269 @@
+{
+  "meta": {
+    "site": "Anguria",
+    "updatedAt": "2026-12-01T00:00:00.000Z",
+    "lastCheck": "2026-12-01T00:00:00.000Z",
+    "lastUpdate": "2026-12-01T00:00:00.000Z",
+    "aiEnabled": false,
+    "model": "gemini-2.5-flash-lite",
+    "totalItems": 12,
+    "categories": [
+      "Gaza",
+      "Cisgiordania",
+      "Diritti umani",
+      "Diplomazia",
+      "Aiuti umanitari",
+      "Giustizia internazionale"
+    ]
+  },
+  "items": [
+    {
+      "id": "c1a0f4d2b7e3",
+      "title": "L'inviato per Gaza all'Onu: «Israele limiti gli attacchi alle minacce immediate»",
+      "summary": "Nickolay Mladenov, alto rappresentante del Board of Peace per Gaza, ha riferito al Consiglio di Sicurezza dell'Onu che Israele continua gli attacchi quotidiani e ha chiesto di limitarli alle minacce imminenti. «Un cessate il fuoco in cui i civili continuano a essere uccisi non è un cessate il fuoco che la gente di Gaza può sentire», ha detto, avvertendo che ogni uso non necessario della forza rallenta la verifica degli impegni di Hamas.",
+      "original_title": "Gaza peace envoy urges Israel to restrict strikes to immediate threats",
+      "source_id": "memo",
+      "source": "Middle East Monitor",
+      "url": "https://www.middleeastmonitor.com/20261130-gaza-peace-envoy-urges-israel-to-restrict-strikes-to-immediate-threats/",
+      "published": "2026-11-30T21:40:19Z",
+      "category": "Diplomazia",
+      "tags": ["cessate il fuoco", "onu", "gaza"],
+      "importance": 4,
+      "ai": true,
+      "kind": "notizia"
+    },
+    {
+      "id": "7d2b9e5c41af",
+      "title": "La Norvegia: la tregua a Gaza resta «estremamente fragile»",
+      "summary": "Il ministro degli Esteri norvegese Espen Barth Eide ha definito la tregua a Gaza «estremamente fragile» più di un anno dopo la sua entrata in vigore e ha chiesto un maggiore impegno internazionale per uno Stato palestinese indipendente. Eide ha denunciato che la situazione umanitaria resta critica, aggravata dalle restrizioni israeliane sugli aiuti, e che gli attacchi sull'enclave continuano.",
+      "original_title": "Norway warns Gaza ceasefire remains 'extremely fragile,' backs Palestinian statehood",
+      "source_id": "memo",
+      "source": "Middle East Monitor",
+      "url": "https://www.middleeastmonitor.com/20261130-norway-warns-gaza-ceasefire-remains-extremely-fragile-backs-palestinian-statehood/",
+      "published": "2026-11-30T16:06:34Z",
+      "category": "Diplomazia",
+      "tags": ["norvegia", "cessate il fuoco", "aiuti"],
+      "importance": 3,
+      "ai": true,
+      "kind": "notizia"
+    },
+    {
+      "id": "3e88a1c6f902",
+      "title": "Human Rights Watch: il fosforo bianco usato a Gaza e in Libano viola il diritto internazionale",
+      "summary": "Bonnie Docherty, consulente senior per gli armamenti di Human Rights Watch, ha dichiarato che l'uso documentato di munizioni al fosforo bianco da parte di Israele a Gaza e in Libano ha violato il diritto internazionale, chiedendo un trattato che le vieti esplicitamente. Alla conferenza Onu sulle armi convenzionali di Ginevra la proposta di discutere i danni delle armi incendiarie è stata respinta da un piccolo gruppo di Paesi.",
+      "original_title": "Israel's use of white phosphorus in Gaza, Lebanon violates international law: HRW",
+      "source_id": "memo",
+      "source": "Middle East Monitor",
+      "url": "https://www.middleeastmonitor.com/20261130-israels-use-of-white-phosphorus-in-gaza-lebanon-violates-international-law-hrw/",
+      "published": "2026-11-30T14:33:46Z",
+      "category": "Diritti umani",
+      "tags": ["hrw", "armi", "diritto internazionale"],
+      "importance": 4,
+      "ai": true,
+      "kind": "notizia"
+    },
+    {
+      "id": "b40c77ee1d35",
+      "title": "Prima richiesta di pena di morte per un palestinese sotto la nuova legge israeliana",
+      "summary": "Un tribunale militare israeliano ha esteso fino al 31 dicembre la detenzione di Qadri Mohammed Samara, 37 anni, accusato di aver ucciso un israeliano. È il primo caso in cui la procura militare chiede la pena di morte per un palestinese in base a un emendamento entrato in vigore in Cisgiordania lo scorso maggio e criticato perché applicato solo ai palestinesi.",
+      "original_title": "Israeli court extends detention of Palestinian facing 1st death penalty request under new law",
+      "source_id": "memo",
+      "source": "Middle East Monitor",
+      "url": "https://www.middleeastmonitor.com/20261130-israeli-court-extends-detention-of-palestinian-facing-1st-death-penalty-request-under-new-law/",
+      "published": "2026-11-30T18:27:45Z",
+      "category": "Diritti umani",
+      "tags": ["detenuti", "pena di morte", "cisgiordania"],
+      "importance": 5,
+      "ai": true,
+      "kind": "notizia"
+    },
+    {
+      "id": "9f1d3ab8c247",
+      "title": "Una stella di David su una finestra della moschea Ibrahimi a Hebron",
+      "summary": "Secondo un funzionario palestinese, le forze israeliane hanno collocato una stella di David su una finestra della moschea Ibrahimi, a Hebron, in Cisgiordania. La moschea è da anni un luogo conteso, con chiusure e limitazioni all'accesso dei fedeli palestinesi.",
+      "original_title": "Israeli forces place Star of David on Ibrahimi Mosque window in West Bank, Palestinian official says",
+      "source_id": "memo",
+      "source": "Middle East Monitor",
+      "url": "https://www.middleeastmonitor.com/20261130-israeli-forces-place-star-of-david-on-ibrahimi-mosque-window-in-west-bank-palestinian-official-says/",
+      "published": "2026-11-30T13:47:38Z",
+      "category": "Cisgiordania",
+      "tags": ["hebron", "luoghi di culto"],
+      "importance": 3,
+      "ai": true,
+      "kind": "notizia"
+    },
+    {
+      "id": "5c6e0b94aa18",
+      "title": "Usa, un giudice apre alla deportazione dello studioso filo-palestinese Badar Khan Suri",
+      "summary": "Un giudice dell'immigrazione degli Stati Uniti ha stabilito che Badar Khan Suri, accademico della Georgetown University noto come studioso filo-palestinese, può essere deportato. L'amministrazione Trump ne chiede l'espulsione e sul caso sono in corso diverse battaglie legali.",
+      "original_title": "US judge rules pro-Palestinian scholar Badar Khan Suri can be deported",
+      "source_id": "aljazeera-en",
+      "source": "Al Jazeera English",
+      "url": "https://www.aljazeera.com/news/2026/11/30/us-judge-rules-pro-palestinian-scholar-badar-khan-suri-can-be-deported",
+      "published": "2026-11-30T20:51:35Z",
+      "category": "Diritti umani",
+      "tags": ["usa", "università", "deportazioni"],
+      "importance": 3,
+      "ai": true,
+      "kind": "notizia"
+    },
+    {
+      "id": "e2b71d5f0c93",
+      "title": "Gaza, i casi di meningite aumentano di oltre otto volte in un mese",
+      "summary": "A Gaza i casi di meningite sono aumentati di oltre otto volte in ottobre. Campi per sfollati sovraffollati, acqua contaminata e sistemi fognari collassati creano le condizioni per la diffusione della malattia, con i bambini tra i più esposti.",
+      "original_title": "Meningitis cases surge in Gaza as deteriorating living conditions put children at risk",
+      "source_id": "mondoweiss",
+      "source": "Mondoweiss",
+      "url": "https://mondoweiss.net/2026/11/meningitis-cases-surge-in-gaza-as-deteriorating-living-conditions-put-children-at-risk/",
+      "published": "2026-11-25T19:08:17Z",
+      "category": "Aiuti umanitari",
+      "tags": ["salute", "bambini", "gaza"],
+      "importance": 4,
+      "ai": true,
+      "kind": "notizia"
+    },
+    {
+      "id": "a7f0342b8d61",
+      "title": "In un villaggio della Cisgiordania la strada per la scuola passa dal gas lacrimogeno",
+      "summary": "Nella scuola maschile di al-Mughayyir, nell'area di Ramallah, le lezioni vengono interrotte da attacchi di coloni, raid dell'esercito e dal posto di blocco all'ingresso del villaggio. Secondo il reportage di Mondoweiss le giornate scolastiche degli studenti sono ormai segnate da queste interruzioni.",
+      "original_title": "In this West Bank village, the road to school runs through Israeli tear gas",
+      "source_id": "mondoweiss",
+      "source": "Mondoweiss",
+      "url": "https://mondoweiss.net/2026/11/in-this-west-bank-village-the-road-to-school-runs-through-israeli-tear-gas/",
+      "published": "2026-11-27T14:28:05Z",
+      "category": "Cisgiordania",
+      "tags": ["scuola", "coloni", "ramallah"],
+      "importance": 3,
+      "ai": true,
+      "kind": "notizia"
+    },
+    {
+      "id": "0d59c8e1b3a6",
+      "title": "Electronic Intifada: «Quale cessate il fuoco?» Israele lancia una nuova offensiva terrestre a Gaza",
+      "summary": "In un articolo intitolato «Quale cessate il fuoco?», The Electronic Intifada riporta una nuova offensiva terrestre israeliana a Gaza e l'uccisione di una donna palestinese anziana da parte di coloni nella sua casa vicino a Gerico. Il pezzo cita anche casi di ipotermia e attacchi a strutture sanitarie.",
+      "original_title": "What ceasefire? Israel launches new ground assault on Gaza",
+      "source_id": "electronic-intifada",
+      "source": "The Electronic Intifada",
+      "url": "https://electronicintifada.net/blogs/nora-barrows-friedman/what-ceasefire-israel-launches-new-ground-assault-gaza",
+      "published": "2026-11-20T12:02:09Z",
+      "category": "Gaza",
+      "tags": ["offensiva", "gerico", "cessate il fuoco"],
+      "importance": 5,
+      "ai": true,
+      "kind": "analisi"
+    },
+    {
+      "id": "4b2c95f7ea03",
+      "title": "Israele, Eisenkot: trattative per un governo di unità con il Likud a un punto morto",
+      "summary": "Il leader dell'opposizione israeliana Gadi Eisenkot, incaricato di formare il prossimo governo, ha detto che i colloqui con il Likud di Benjamin Netanyahu per un esecutivo di unità si sono arenati. Eisenkot ha comunque annunciato che un suo governo proseguirebbe l'obiettivo di distruggere le capacità militari e di governo di Hamas a Gaza.",
+      "original_title": "Eisenkot says unity talks with Netanyahu's party reached 'impasse'",
+      "source_id": "mee",
+      "source": "Middle East Eye",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/eisenkot-says-unity-talks-netanyahus-party-reached-impasse",
+      "published": "2026-11-30T19:30:48Z",
+      "category": "Diplomazia",
+      "tags": ["israele", "governo", "hamas"],
+      "importance": 3,
+      "ai": true,
+      "kind": "notizia"
+    },
+    {
+      "id": "8ab3e6d0147c",
+      "title": "Guterres ribadisce il diritto all'autodeterminazione dei palestinesi",
+      "summary": "In occasione della Giornata internazionale di solidarietà con il popolo palestinese, il segretario generale dell'Onu Antonio Guterres ha chiesto alla comunità internazionale di fermare la distruzione a Gaza, porre fine all'occupazione dei territori palestinesi e sostenere la soluzione dei due Stati.",
+      "original_title": "UN chief reaffirms Palestinian right to self-determination on solidarity day",
+      "source_id": "anadolu",
+      "source": "Anadolu Agency",
+      "url": "https://www.aa.com.tr/en/world/un-chief-reaffirms-palestinian-right-to-self-determination-on-solidarity-day/4142282",
+      "published": "2026-11-29T18:32:43Z",
+      "category": "Diplomazia",
+      "tags": ["onu", "autodeterminazione", "due stati"],
+      "importance": 3,
+      "ai": true,
+      "kind": "notizia"
+    },
+    {
+      "id": "6f1e2c8b9574",
+      "title": "Cisgiordania, i giornalisti stranieri tra restrizioni israeliane e aggressioni",
+      "summary": "La Foreign Press Association accusa le autorità israeliane di non perseguire gli aggressori di giornalisti, nonostante le prove disponibili. Secondo Anadolu i reporter stranieri in Cisgiordania operano tra restrizioni militari e attacchi.",
+      "original_title": "Foreign journalists in West Bank caught between Israeli restrictions, occupier attacks",
+      "source_id": "anadolu",
+      "source": "Anadolu Agency",
+      "url": "https://www.aa.com.tr/en/middle-east/foreign-journalists-in-west-bank-caught-between-israeli-restrictions-occupier-attacks/4142822",
+      "published": "2026-11-30T11:41:17Z",
+      "category": "Diritti umani",
+      "tags": ["giornalisti", "stampa", "cisgiordania"],
+      "importance": 3,
+      "ai": true,
+      "kind": "notizia"
+    }
+  ],
+  "factchecks": [
+    {
+      "id": "fc1a2b3c4d5e",
+      "claim": "Il cessate il fuoco a Gaza è rispettato da tutte le parti e le violazioni sono casi isolati.",
+      "attribution": "Ricostruzione ricorrente nelle dichiarazioni ufficiali israeliane riportate dai media.",
+      "reality": "L'alto rappresentante del Board of Peace per Gaza, Nickolay Mladenov, ha riferito al Consiglio di Sicurezza dell'Onu che Israele continua ad attaccare senza rispondere a minacce immediate e che «un cessate il fuoco in cui i civili continuano a essere uccisi non è un cessate il fuoco che la gente di Gaza può sentire». La Norvegia ha definito la tregua «estremamente fragile» più di un anno dopo la sua entrata in vigore, denunciando attacchi in corso e restrizioni sugli aiuti umanitari.",
+      "verdict": "fuorviante",
+      "sources": [
+        {
+          "name": "Middle East Monitor",
+          "source_id": "memo",
+          "url": "https://www.middleeastmonitor.com/20261130-gaza-peace-envoy-urges-israel-to-restrict-strikes-to-immediate-threats/",
+          "title": "Gaza peace envoy urges Israel to restrict strikes to immediate threats"
+        },
+        {
+          "name": "Middle East Monitor",
+          "source_id": "memo",
+          "url": "https://www.middleeastmonitor.com/20261130-norway-warns-gaza-ceasefire-remains-extremely-fragile-backs-palestinian-statehood/",
+          "title": "Norway warns Gaza ceasefire remains 'extremely fragile,' backs Palestinian statehood"
+        }
+      ],
+      "date": "2026-11-30"
+    },
+    {
+      "id": "fc2b3c4d5e6f",
+      "claim": "Nessun civile palestinese è stato colpito dalle operazioni israeliane in Cisgiordania durante la raccolta delle olive.",
+      "attribution": "Presentata come ricostruzione ufficiale delle operazioni militari in Cisgiordania.",
+      "reality": "Le fonti riportano il contrario. Il 30 novembre un gruppo di coloni israeliani, scortato dall'esercito, ha fatto irruzione nel villaggio di Jalud, vicino a Nablus, mentre gli studenti uscivano da scuola, e i soldati hanno lanciato gas lacrimogeni; un uomo è stato ricoverato dopo un'aggressione. A fine novembre, a causa di attacchi di coloni, raid militari e di un posto di blocco all'ingresso, le lezioni alla scuola maschile di al-Mughayyir, vicino a Ramallah, sono state ripetutamente interrotte dal gas lacrimogeno.",
+      "verdict": "smentito",
+      "sources": [
+        {
+          "name": "Middle East Monitor",
+          "source_id": "memo",
+          "url": "https://www.middleeastmonitor.com/20261130-israeli-occupiers-attack-palestinian-village-as-troops-fire-tear-gas-near-school-in-occupied-west-bank/",
+          "title": "Israeli occupiers attack Palestinian village as troops fire tear gas near school in occupied West Bank"
+        },
+        {
+          "name": "Mondoweiss",
+          "source_id": "mondoweiss",
+          "url": "https://mondoweiss.net/2026/11/in-this-west-bank-village-the-road-to-school-runs-through-israeli-tear-gas/",
+          "title": "In this West Bank village, the road to school runs through Israeli tear gas"
+        }
+      ],
+      "date": "2026-11-30"
+    },
+    {
+      "id": "fc3c4d5e6f70",
+      "claim": "Gli aiuti umanitari entrano a Gaza senza restrizioni e la situazione sanitaria è sotto controllo.",
+      "attribution": "Affermazione ricorrente nelle comunicazioni ufficiali israeliane sul passaggio degli aiuti.",
+      "reality": "Secondo la Norvegia la situazione umanitaria a Gaza resta critica e viene aggravata dalle restrizioni israeliane sugli aiuti. A Gaza i casi di meningite sono aumentati di oltre otto volte in ottobre, in un contesto di campi sovraffollati, acqua contaminata e sistemi fognari collassati; i medici segnalano inoltre un aumento delle malformazioni congenite.",
+      "verdict": "smentito",
+      "sources": [
+        {
+          "name": "Middle East Monitor",
+          "source_id": "memo",
+          "url": "https://www.middleeastmonitor.com/20261130-norway-warns-gaza-ceasefire-remains-extremely-fragile-backs-palestinian-statehood/",
+          "title": "Norway warns Gaza ceasefire remains 'extremely fragile,' backs Palestinian statehood"
+        },
+        {
+          "name": "Mondoweiss",
+          "source_id": "mondoweiss",
+          "url": "https://mondoweiss.net/2026/11/meningitis-cases-surge-in-gaza-as-deteriorating-living-conditions-put-children-at-risk/",
+          "title": "Meningitis cases surge in Gaza as deteriorating living conditions put children at risk"
+        }
+      ],
+      "date": "2026-11-30"
+    }
+  ]
+}
