@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T00:00:00.000Z",
+  "updatedAt": "2026-11-30T23:06:53.530Z",
   "sources": [
     {
       "id": "aljazeera-en",
@@ -71,7 +71,7 @@
       "lang": "en",
       "site": "https://english.wafa.ps/",
       "feed": null,
-      "note": "Nessun feed RSS disponibile (verificato il 1 dicembre 2026: /rss, /feed, /rss.xml rispondono 404). Resta tra le fonti citabili."
+      "note": "Nessun feed RSS disponibile (verificato il 1 dicembre 2026: /rss, /feed, /rss.xml ecc. rispondono 404). Resta tra le fonti citabili."
     },
     {
       "id": "quds-news",
@@ -80,16 +80,16 @@
       "lang": "en",
       "site": "https://qudsnen.co/",
       "feed": null,
-      "note": "Nessun feed RSS attivo e sito inglese fermo ad aprile 2026: inserito solo come fonte di consultazione."
+      "note": "Nessun feed RSS attivo e sito inglese fermo ad aprile 2026. Inserito solo come fonte di consultazione."
     },
     {
       "id": "ocha",
-      "name": "OCHA / ONU — affari umanitari (oPt)",
+      "name": "OCHA / ONU — Ufficio per il coordinamento degli affari umanitari (oPt)",
       "kind": "organismo",
       "lang": "en",
       "site": "https://www.ochaopt.org/",
       "feed": null,
-      "note": "Dati e rapporti umanitari: usato per verifica e contesto."
+      "note": "Dati e rapporti: usato per verifica e contesto."
     },
     {
       "id": "amnesty",

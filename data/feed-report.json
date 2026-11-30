@@ -1,0 +1,63 @@
+{
+  "fetchedAt": "2026-11-30T23:06:53.530Z",
+  "model": "gemini-2.5-flash-lite",
+  "aiEnabled": false,
+  "feeds": [
+    {
+      "id": "aljazeera-en",
+      "name": "Al Jazeera English",
+      "ok": true,
+      "received": 25,
+      "kept": 4,
+      "error": null
+    },
+    {
+      "id": "mee",
+      "name": "Middle East Eye",
+      "ok": true,
+      "received": 20,
+      "kept": 4,
+      "error": null
+    },
+    {
+      "id": "memo",
+      "name": "Middle East Monitor",
+      "ok": true,
+      "received": 50,
+      "kept": 23,
+      "error": null
+    },
+    {
+      "id": "anadolu",
+      "name": "Anadolu Agency",
+      "ok": true,
+      "received": 30,
+      "kept": 4,
+      "error": null
+    },
+    {
+      "id": "palestine-chronicle",
+      "name": "Palestine Chronicle",
+      "ok": false,
+      "received": 0,
+      "kept": 0,
+      "error": "HTTP 429"
+    },
+    {
+      "id": "mondoweiss",
+      "name": "Mondoweiss",
+      "ok": true,
+      "received": 10,
+      "kept": 4,
+      "error": null
+    },
+    {
+      "id": "electronic-intifada",
+      "name": "The Electronic Intifada",
+      "ok": false,
+      "received": 0,
+      "kept": 0,
+      "error": "HTTP 403"
+    }
+  ]
+}
