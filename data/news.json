@@ -1,12 +1,12 @@
 {
   "meta": {
     "site": "Anguria",
-    "updatedAt": "2026-11-30T23:09:44.207Z",
-    "lastCheck": "2026-11-30T23:09:44.207Z",
-    "lastUpdate": "2026-11-30T23:09:44.207Z",
+    "updatedAt": "2026-12-01T00:07:54.140Z",
+    "lastCheck": "2026-12-01T00:07:54.140Z",
+    "lastUpdate": "2026-12-01T00:07:54.140Z",
     "aiEnabled": false,
     "model": "gemini-2.5-flash-lite",
-    "totalItems": 38,
+    "totalItems": 39,
     "categories": [
       "Gaza",
       "Cisgiordania",
@@ -29,7 +29,7 @@
         "name": "Middle East Eye",
         "ok": true,
         "received": 20,
-        "kept": 4,
+        "kept": 5,
         "error": null
       },
       {
@@ -67,14 +67,30 @@
       {
         "id": "electronic-intifada",
         "name": "The Electronic Intifada",
-        "ok": true,
-        "received": 20,
-        "kept": 1,
-        "error": null
+        "ok": false,
+        "received": 0,
+        "kept": 0,
+        "error": "HTTP 403"
       }
     ]
   },
   "items": [
+    {
+      "id": "1cd2fa7ad8c3",
+      "title": "UK commits new support for Palestinian refugees as winter floods hit Gaza",
+      "summary": "UK commits new support for Palestinian refugees as winter floods hit Gaza The UK announced on Monday that it will provide £5 million in new funding for the UN agency supporting Palestinian refugees (Unrwa) amid harsh winter conditions and flooding hitting Gaza. The UK Government said that the £5m…",
+      "original_title": "UK commits new support for Palestinian refugees as winter floods hit Gaza",
+      "source_id": "mee",
+      "source": "Middle East Eye",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/uk-commits-new-support-palestinian-refugees-winter-floods-hit-gaza",
+      "published": "2026-11-30T23:14:27.000Z",
+      "category": "Aiuti umanitari",
+      "tags": [],
+      "importance": 3,
+      "ai": false,
+      "kind": "notizia",
+      "excerpt": "UK commits new support for Palestinian refugees as winter floods hit Gaza The UK announced on Monday that it will provide £5 million in new funding for the UN agency supporting Palestinian refugees (Unrwa) amid harsh winter conditions and flooding hitting Gaza. The UK Government said that the £5m…"
+    },
     {
       "id": "d9ca96e2036e",
       "title": "Did Palestine just lose its staunchest supporter in Europe?",
