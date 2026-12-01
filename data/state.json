@@ -2,5 +2,6 @@
   "day": "2026-12-01",
   "calls": 0,
   "lastFactcheckAt": null,
-  "pending": []
+  "pending": [],
+  "langCursor": 0
 }
