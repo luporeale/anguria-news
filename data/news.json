@@ -1,12 +1,12 @@
 {
   "meta": {
     "site": "Anguria",
-    "updatedAt": "2026-12-01T02:15:51.619Z",
-    "lastCheck": "2026-12-01T02:15:51.619Z",
-    "lastUpdate": "2026-12-01T00:07:54.140Z",
+    "updatedAt": "2026-12-01T04:24:23.002Z",
+    "lastCheck": "2026-12-01T04:24:23.002Z",
+    "lastUpdate": "2026-12-01T04:24:23.002Z",
     "aiEnabled": false,
     "model": "gemini-2.5-flash-lite",
-    "totalItems": 39,
+    "totalItems": 41,
     "categories": [
       "Gaza",
       "Cisgiordania",
@@ -29,7 +29,7 @@
         "name": "Middle East Eye",
         "ok": true,
         "received": 20,
-        "kept": 5,
+        "kept": 6,
         "error": null
       },
       {
@@ -75,6 +75,38 @@
     ]
   },
   "items": [
+    {
+      "id": "df0b06392449",
+      "title": "Watch: Israel moves to execute first Palestinian prisoner since passing of capital punishment bill",
+      "summary": "Watch: Israel moves to execute first Palestinian prisoner since passing of capital punishment bill Israel’s military prosecution sought the first death penalty against a Palestinian prisoner on Monday. This would be the first execution since the bill was passed in May, allowing Israel to sentence…",
+      "original_title": "Watch: Israel moves to execute first Palestinian prisoner since passing of capital punishment bill",
+      "source_id": "mee",
+      "source": "Middle East Eye",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/watch-israel-moves-execute-first-palestinian-prisoner-passing-capital",
+      "published": "2026-12-01T02:19:50.000Z",
+      "category": "Diritti umani",
+      "tags": [],
+      "importance": 3,
+      "ai": false,
+      "kind": "notizia",
+      "excerpt": "Watch: Israel moves to execute first Palestinian prisoner since passing of capital punishment bill Israel’s military prosecution sought the first death penalty against a Palestinian prisoner on Monday. This would be the first execution since the bill was passed in May, allowing Israel to sentence…"
+    },
+    {
+      "id": "f8536a7ee8ec",
+      "title": "First Palestinian to face death penalty under new law",
+      "summary": "Israel is seeking the death penalty for Palestinian Qadri Samara, accused of killing an Israeli settler.",
+      "original_title": "First Palestinian to face death penalty under new law",
+      "source_id": "aljazeera-en",
+      "source": "Al Jazeera English",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/1/first-palestinian-to-face-death-penalty-under-new-law",
+      "published": "2026-12-01T02:09:22.000Z",
+      "category": "Diritti umani",
+      "tags": [],
+      "importance": 3,
+      "ai": false,
+      "kind": "notizia",
+      "excerpt": "Israel is seeking the death penalty for Palestinian Qadri Samara, accused of killing an Israeli settler."
+    },
     {
       "id": "1cd2fa7ad8c3",
       "title": "UK commits new support for Palestinian refugees as winter floods hit Gaza",
