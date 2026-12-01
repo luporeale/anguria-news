@@ -142,6 +142,13 @@
     );
     var els = scope.querySelectorAll('.reveal');
     for (var j = 0; j < els.length; j++) io.observe(els[j]);
+
+    // Rete di sicurezza: se l'osservatore non scatta (scheda in background,
+    // browser in-app, stampa) il contenuto diventa visibile comunque.
+    window.setTimeout(function () {
+      var pending = scope.querySelectorAll('.reveal:not(.is-in)');
+      for (var p = 0; p < pending.length; p++) pending[p].classList.add('is-in');
+    }, 1400);
   }
 
   function initTilt(scope) {
@@ -167,21 +174,22 @@
 
   function animateCount(el, target) {
     target = Number(target) || 0;
-    if (reduceMotion) {
-      el.textContent = String(target);
-      el.setAttribute('data-count', String(target));
-      return;
-    }
-    var start = 0;
+    // Il valore finale viene scritto subito: se requestAnimationFrame non parte
+    // (scheda in background, risparmio energetico) il numero resta corretto.
+    el.textContent = String(target);
+    el.setAttribute('data-count', String(target));
+    if (reduceMotion) return;
     var dur = 900;
     var t0 = null;
     function step(t) {
       if (!t0) t0 = t;
       var p = Math.min(1, (t - t0) / dur);
       var eased = 1 - Math.pow(1 - p, 3);
-      el.textContent = String(Math.round(start + (target - start) * eased));
+      el.textContent = String(Math.round(target * eased));
       if (p < 1) requestAnimationFrame(step);
+      else el.textContent = String(target);
     }
+    el.textContent = '0';
     requestAnimationFrame(step);
   }
 
@@ -282,7 +290,12 @@
     if (!feed) return;
     var list = filteredItems();
     if (count) {
-      count.textContent = state.query || state.category !== 'Tutte' ? list.length + ' risultati' : '';
+      var active = state.query.trim() !== '' || state.category !== 'Tutte';
+      count.textContent = !active
+        ? ''
+        : list.length === 1
+          ? '1 risultato'
+          : list.length + ' risultati';
     }
     if (!list.length) {
       feed.innerHTML =
@@ -295,8 +308,11 @@
     initReveal(feed);
     initTilt(feed);
     if (more) {
-      more.hidden = list.length <= state.shown;
-      more.textContent = 'Mostra altre notizie (' + (list.length - state.shown) + ' rimaste)';
+      var remaining = Math.max(0, list.length - state.shown);
+      more.hidden = remaining === 0;
+      if (remaining > 0) {
+        more.textContent = 'Mostra altre notizie (' + remaining + (remaining === 1 ? ' rimasta' : ' rimaste') + ')';
+      }
     }
   }
 

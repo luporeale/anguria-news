@@ -1169,6 +1169,32 @@ select {
   }
 }
 
+/* Sotto i 640px la navigazione va su una riga sua: così nessuna voce
+   resta tagliata fuori dallo schermo. */
+@media (max-width: 640px) {
+  .header-inner {
+    flex-wrap: wrap;
+    row-gap: 0.1rem;
+  }
+
+  .theme-toggle {
+    margin-left: auto;
+  }
+
+  .main-nav {
+    order: 3;
+    flex-basis: 100%;
+    margin-left: 0;
+    gap: 1.15rem;
+    padding-top: 0.4rem;
+    border-top: 1px solid var(--rule);
+  }
+
+  .main-nav a {
+    font-size: 0.82rem;
+  }
+}
+
 /* ---------- Movimento ridotto ---------- */
 
 @media (prefers-reduced-motion: reduce) {
