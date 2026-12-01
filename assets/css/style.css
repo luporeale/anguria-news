@@ -1268,6 +1268,7 @@ select {
 }
 
 .ico {
+  display: inline-block;
   width: 0.85em;
   height: 0.85em;
   margin-inline-start: 0.2em;
