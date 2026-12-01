@@ -77,7 +77,7 @@ function buildPrompt(targetName, records, fields) {
   ].join('\n');
 }
 
-async function translateBatch({ apiKey, model, systemInstruction, targetName, records, fields }) {
+async function translateBatch({ apiKey, model, systemInstruction, targetName, records, fields, onRequest }) {
   const prompt = buildPrompt(targetName, records, fields);
   const text = await generateJSON({
     apiKey,
@@ -85,6 +85,7 @@ async function translateBatch({ apiKey, model, systemInstruction, targetName, re
     systemInstruction,
     prompt,
     temperature: 0.15,
+    onRequest,
   });
   const parsed = parseJSONLoose(text);
   const list = Array.isArray(parsed) ? parsed : parsed?.items;
@@ -135,18 +136,30 @@ export async function runTranslations({
 
   let calls = 0;
   let translated = 0;
+  let visited = 0;
   const changed = [];
-
-  const start = Number(state.langCursor) || 0;
+  const callLimit = Math.max(0, Math.floor(Number(maxCalls) || 0));
+  const reserveRequest = () => {
+    if (calls >= callLimit) {
+      const error = new Error('tetto giornaliero raggiunto');
+      error.dailyLimit = true;
+      throw error;
+    }
+    calls += 1;
+    state.calls = (Number(state.calls) || 0) + 1;
+  };
+  const cursor = Math.floor(Number(state.langCursor) || 0);
+  const start = ((cursor % targets.length) + targets.length) % targets.length;
 
   for (let step = 0; step < targets.length; step += 1) {
-    if (calls >= maxCalls) break;
+    if (calls >= callLimit) break;
+    visited = step + 1;
 
     const index = (start + step) % targets.length;
     const target = targets[index];
     const book = loadBook(root, target.code);
 
-    const missingItems = (items || []).filter((item) => item && item.id && !book.items[item.id]).slice(0, MAX_ITEMS_PER_CALL);
+    const missingItems = (items || []).filter((item) => item && item.id && !book.items[item.id] && !item.translations?.[target.code]).slice(0, MAX_ITEMS_PER_CALL);
     const missingFactchecks = (factchecks || [])
       .filter((fc) => fc && fc.id && !book.factchecks[fc.id])
       .slice(0, MAX_FACTCHECKS_PER_CALL);
@@ -204,8 +217,8 @@ export async function runTranslations({
           targetName: target.prompt,
           records: job.records,
           fields: job.fields,
+          onRequest: reserveRequest,
         });
-        calls += 1;
         for (const { record, entry } of results) {
           if (!record.id) continue;
           job.store[record.id] = entry;
@@ -230,7 +243,7 @@ export async function runTranslations({
     }
   }
 
-  state.langCursor = (start + Math.max(1, targets.length)) % targets.length;
+  state.langCursor = (start + visited) % targets.length;
 
   if (changed.length) log(`[lingue] aggiornate: ${changed.join(', ')} (${translated} testi)`);
 

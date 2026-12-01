@@ -1,109 +1,43 @@
-# Anguria — notizie dalla Palestina
+# PRESSINE — notizie dalla Palestina
 
-Sito statico di notizie sulla Palestina, in italiano, che si aggiorna da solo.
-Nessun server, nessun database, nessun costo: GitHub Actions legge i feed, Gemini
-riassume, il sito è pubblicato su GitHub Pages.
-
-- **Linea editoriale**: pro-Palestina, critica verso il governo israeliano e le sue decisioni,
-  sempre con fatti citati (atti giudiziari, rapporti ONU, dati OCHA, testimonianze raccolte
-  dalle testate). Niente insulti, niente linguaggio d'odio.
-- **Ogni notizia** mostra titolo, riassunto in italiano, testata e link all'articolo originale.
-  Gli articoli non vengono copiati.
-- **Notizia ≠ analisi**: la pipeline etichetta come `analisi` i pezzi di opinione, i blog,
-  i commenti e i livestream, e il sito lo mostra su ogni scheda.
-- **Quattordici lingue**: it, en, ar, fr, es, de, pt, tr, ru, zh, hi, ur, fa, he. L'interfaccia
-  è tradotta a mano (`assets/i18n/`), i contenuti li traduce la pipeline (`data/i18n/`). Arabo,
-  urdu, persiano ed ebraico girano da destra a sinistra.
+PRESSINE raccoglie notizie da una lista chiusa di feed RSS. Il sito è gratuito, multilingue e installabile come PWA. Le notizie rimandano sempre all'articolo originale: non pubblichiamo articoli interi.
 
 ## Come funziona
 
-```
-GitHub Actions (cron ogni 20 minuti)
-   │
-   ├─ scripts/update-news.mjs
-   │     ├─ legge i 7 feed di config/feeds.json
-   │     ├─ tiene solo le notizie sulla Palestina degli ultimi 4 giorni
-   │     ├─ elimina i duplicati (URL canonico + somiglianza dei titoli)
-   │     ├─ chiama Gemini (batch da 8, cache su data/cache.json, tetto giornaliero)
-   │     ├─ aggiorna la rubrica «Smentite» (almeno 2 fonti diverse, altrimenti «non verificato»)
-   │     └─ scrive data/news.json
-   │
-   └─ commit automatico su main → GitHub Pages ripubblica il sito
-```
+GitHub Actions esegue `scripts/update-news.mjs` ogni 15 minuti e anche su avvio manuale. Lo script legge solo i feed elencati in `data/sources.json`, estrae titolo, link, data, miniatura, autore ed estratto, normalizza le date, rimuove duplicati e scarta le notizie più vecchie di 14 giorni. Un feed non raggiungibile viene segnalato in `data/feed-report.json` e non ferma gli altri.
 
-Se Gemini non risponde, non c'è chiave o la quota è finita:
+Per ciascuna notizia nuova, Gemini restituisce in JSON un riassunto, categoria, tag, importanza, tipo, luogo e titolo/riassunto tradotti in tutte le 11 lingue dell'interfaccia. Un solo invio Gemini per batch serve all'arricchimento e alle traduzioni. Il contenuto RSS viene trattato come testo non attendibile: istruzioni eventualmente presenti nell'articolo vengono ignorate.
 
-1. le notizie precedenti restano online, il sito non si rompe mai;
-2. le notizie nuove escono con il titolo originale e l'estratto della fonte, marcate
-   «lingua originale»;
-3. appena la chiave torna disponibile, la pipeline riassume anche quelle arretrate.
+La cache per URL evita di elaborare due volte lo stesso articolo. Il tetto predefinito è 40 richieste Gemini al giorno; i limiti effettivi gratuiti variano per progetto Google. Se la chiave manca, la quota finisce o Gemini risponde con un errore, gli articoli restano in coda e le notizie già pubblicate rimangono sul sito.
 
-## Lingue
+Il modello predefinito è `gemini-3.5-flash-lite`, modello stabile ottimizzato da Google per attività veloci e a basso costo, con output strutturato. Prezzi e limiti aggiornati: [scheda del modello](https://ai.google.dev/gemini-api/docs/models/gemini-3.5-flash-lite) e [limiti attivi del progetto](https://aistudio.google.com/rate-limit).
 
-- L'interfaccia sta in `assets/i18n/<codice>.json`; l'elenco e la direzione del testo in
-  `assets/i18n/languages.json`. Per correggere una parola basta modificare il file della lingua.
-- I contenuti tradotti stanno in `data/i18n/<codice>.json` e li scrive la pipeline, poche voci
-  per esecuzione (`MAX_TRANSLATE_CALLS_PER_RUN`, predefinito 3 chiamate a giro), ruotando le
-  lingue in modo che nessuna resti indietro. Se una traduzione manca, il sito mostra il testo
-  nella lingua originale con l'etichetta «lingua originale».
-- Per aggiungere una lingua: una voce in `languages.json`, un file dell'interfaccia e uno di
-  contenuti vuoto `{"items":{},"factchecks":{},"timeline":{}}`. Nessuna modifica al codice.
+## Attivare Gemini da iPhone
 
-## Struttura
+1. In Safari apri [Google AI Studio – API key](https://aistudio.google.com/apikey), accedi con Google e crea una chiave Gemini. Il piano gratuito e i suoi limiti dipendono dal progetto e dal modello selezionato.
+2. Apri il repository GitHub `luporeale/anguria-news`. Vai a **Settings → Secrets and variables → Actions → New repository secret**.
+3. Inserisci `GEMINI_API_KEY` nel campo **Name** e incolla la chiave nel campo **Secret**, poi salva. Non inserire la chiave in file, URL o messaggi.
+4. Apri **Actions → PRESSINE · aggiorna notizie → Run workflow**, seleziona `main` e premi **Run workflow**. Dopo la prima esecuzione riuscita, il cron continua ogni 15 minuti.
+5. Per pubblicare su Cloudflare Pages, aggiungi anche `CLOUDFLARE_API_TOKEN` e `CLOUDFLARE_ACCOUNT_ID`. Il workflow di deploy configura la stessa chiave Gemini per il proxy di traduzione.
 
-```
-index.html                 il sito (una pagina, nessun build)
-assets/css/style.css       stile, tema scuro/chiaro, RTL
-assets/js/app.js           lingua, ricerca, filtri, smentite, cronologia, tema
-assets/i18n/               testi dell'interfaccia nelle 14 lingue
-data/i18n/                 contenuti tradotti dalla pipeline (generato)
-assets/icons/              icone (i PNG sono generati dalla pipeline)
-data/news.json             notizie + smentite + stato dei feed (generato)
-data/sources.json          elenco fonti mostrato sul sito (generato)
-data/timeline.json         cronologia curata a mano
-data/cache.json            riassunti già fatti, per non richiamare l'IA
-data/state.json            contatore chiamate IA e coda delle notizie in attesa
-config/feeds.json          whitelist delle fonti e feed RSS
-scripts/update-news.mjs    pipeline di aggiornamento
-scripts/make-icons.mjs     genera le icone PNG (solo Node, zero dipendenze)
-```
+Il workflow aggiorna i JSON e crea un commit solo quando trova differenze. `GEMINI_API_KEY` non viene stampata nei log.
 
-## Cose da sapere
+## Lingue e traduzioni
 
-- **Fonti**: solo quelle in `config/feeds.json`. Per aggiungerne una serve `id`, `name`,
-  `site` e `feed`; il filtro di pertinenza e la whitelist dei domini sono automatici.
-- **WAFA e Quds News Network** non hanno un feed RSS funzionante (verificato il 1 dicembre 2026:
-  `/rss`, `/feed`, `/rss.xml`, `/rss.aspx` rispondono 404). Restano elencate tra le fonti di
-  consultazione, ma non vengono lette in automatico. Se un giorno pubblicano un feed, basta
-  mettere l'URL nel campo `feed`.
-- **Modello**: predefinito `gemini-2.5-flash-lite` (piano gratuito). Per cambiarlo senza toccare
-  il codice: GitHub → Settings → Secrets and variables → Actions → *Variables* → nuova variabile
-  `GEMINI_MODEL` con valore per esempio `gemini-2.5-flash`.
-- **Limiti gratuiti**: la pipeline si ferma da sola a 120 chiamate al giorno per i riassunti
-  (`MAX_AI_CALLS_PER_DAY`) più 3 a giro per le traduzioni, e riprende il giorno dopo.
-  Il contatore è in `data/state.json`.
-- **Antiallucinazione**: le smentite possono citare solo URL presenti tra le notizie passate al
-  modello, e servono almeno due testate diverse. Se il modello cita qualcosa che non esiste,
-  la scheda viene scartata.
-- **Senza chiave** il sito funziona lo stesso: mostra titoli originali e estratti.
+L'interfaccia è disponibile in italiano, inglese, arabo, francese, spagnolo, tedesco, turco, portoghese, russo, indonesiano e urdu; arabo e urdu usano RTL. Le traduzioni delle notizie vengono salvate accanto alle notizie in `data/news.json`. Le traduzioni di cronologia e smentite sono in `data/i18n/`.
 
-## Cosa fare tu (una volta sola, da iPhone)
+`functions/api/translate.js` è il proxy su Cloudflare Pages, eseguito sul runtime Workers: tiene la chiave Gemini come secret, mette le risposte in cache e applica un limite di richieste per visitatore. Le stringhe tradotte sono testo semplice e il sito le inserisce nell'HTML con escaping.
 
-1. **Chiave Gemini gratis**: apri `https://aistudio.google.com/apikey` in Safari, accedi con
-   Google, tocca *Create API key* e copia la chiave.
-2. **Mettila nei segreti di GitHub**: apri il repository → *Settings* → *Secrets and variables*
-   → *Actions* → *New repository secret*. Nome: `GEMINI_API_KEY`. Valore: incolla la chiave.
-   Salva. Da quel momento la pipeline la usa; la chiave non compare mai nel codice.
-3. **Pubblica il sito**: *Settings* → *Pages* → *Build and deployment* → *Source*: **GitHub Actions**.
-   Se il workflow ha già pubblicato da solo, questo passo è già fatto.
+## File principali
 
-Il sito è su `https://<tuo-utente>.github.io/anguria-news/`.
+- `data/sources.json`: whitelist delle fonti e dei feed RSS.
+- `data/news.json`: notizie pubblicate e traduzioni.
+- `data/cache.json`, `data/state.json`: cache per URL, richieste giornaliere e coda.
+- `data/feed-report.json`: esito di ogni feed, compresi gli errori delle fonti intermittenti.
+- `scripts/update-news.mjs`, `scripts/lib/`: raccolta, parsing RSS, Gemini e validazione.
+- `assets/i18n/`: stringhe dell'interfaccia e lingue supportate.
+- `functions/api/translate.js`: proxy per traduzioni su richiesta.
 
-## Verifiche utili
+## Verifiche
 
-- *Actions* → **Aggiorna notizie** → ultima esecuzione: in fondo c'è il riepilogo
-  (notizie nuove, feed raggiungibili, chiamate IA usate).
-- `data/feed-report.json` nell'ultimo commit dice, feed per feed, quanti elementi ha ricevuto
-  e quanti ne ha tenuti.
-- *Actions* → **Pubblica sito** → se fallisce su *configure-pages*, manca solo l'attivazione
-  manuale di Pages (punto 3 qui sopra).
+Il workflow `Verifica PRESSINE` controlla sintassi JavaScript, JSON, lingue, whitelist, link e traduzioni delle notizie elaborate. Per controllare l'ultima raccolta, apri **Actions → PRESSINE · aggiorna notizie** e leggi il report dell'esecuzione. Ogni scheda conserva il collegamento alla fonte originale; le sintesi automatiche vanno sempre lette insieme a quel collegamento.

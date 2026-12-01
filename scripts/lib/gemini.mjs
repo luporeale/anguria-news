@@ -10,10 +10,12 @@ export async function generateJSON({
   model,
   systemInstruction,
   prompt,
-  maxOutputTokens = 8192,
+  maxOutputTokens = 16384,
   temperature = 0.2,
   timeoutMs = 120000,
   retries = 2,
+  responseSchema,
+  onRequest = () => {},
 }) {
   if (!apiKey) throw new Error('GEMINI_API_KEY mancante');
   const url = `${API_ROOT}/${encodeURIComponent(model)}:generateContent`;
@@ -24,12 +26,14 @@ export async function generateJSON({
       temperature,
       maxOutputTokens,
       responseMimeType: 'application/json',
+      ...(responseSchema ? { responseSchema } : {}),
     },
   };
 
   let lastError = null;
   for (let attempt = 0; attempt <= retries; attempt += 1) {
     try {
+      await onRequest();
       const response = await fetch(url, {
         method: 'POST',
         headers: {
@@ -42,7 +46,7 @@ export async function generateJSON({
       const raw = await response.text();
 
       if (!response.ok) {
-        const error = new Error(`Gemini HTTP ${response.status}: ${raw.slice(0, 400)}`);
+        const error = new Error(`Gemini HTTP ${response.status}`);
         error.status = response.status;
         const retryable = response.status === 429 || response.status >= 500;
         if (!retryable || attempt === retries) throw error;
@@ -67,7 +71,7 @@ export async function generateJSON({
       }
       return text;
     } catch (error) {
-      if (error.status && error.status !== 429 && error.status < 500) throw error;
+      if (error.dailyLimit || (error.status && error.status !== 429 && error.status < 500)) throw error;
       lastError = error;
       if (attempt === retries) break;
       await sleep(3000 * (attempt + 1));

@@ -1,33 +1,20 @@
 {
-  "name": "Anguria — notizie dalla Palestina",
-  "short_name": "Anguria",
-  "description": "Notizie dalla Palestina in italiano, aggiornate ogni 20 minuti dalle fonti indipendenti della whitelist.",
+  "name": "PRESSINE — notizie dalla Palestina",
+  "short_name": "PRESSINE",
+  "description": "Notizie dalla Palestina, da fonti indipendenti, aggiornate ogni 15 minuti.",
   "id": "./",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
   "orientation": "portrait",
-  "background_color": "#0a0b0c",
-  "theme_color": "#0a0b0c",
+  "background_color": "#f1efe7",
+  "theme_color": "#f1efe7",
   "lang": "it",
   "dir": "ltr",
   "categories": ["news", "politics"],
   "icons": [
-    {
-      "src": "assets/icons/icon-192.png",
-      "sizes": "192x192",
-      "type": "image/png"
-    },
-    {
-      "src": "assets/icons/icon-512.png",
-      "sizes": "512x512",
-      "type": "image/png"
-    },
-    {
-      "src": "assets/icons/icon-512.png",
-      "sizes": "512x512",
-      "type": "image/png",
-      "purpose": "maskable"
-    }
+    { "src": "assets/icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "assets/icons/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "assets/icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
   ]
 }

@@ -1,69 +1,72 @@
-name: Pubblica il sito
+name: Pubblica PRESSINE
 
 on:
   push:
     branches: [main]
   workflow_dispatch:
+  workflow_run:
+    workflows: ["PRESSINE · aggiorna notizie"]
+    types: [completed]
+    branches: [main]
 
 permissions:
   contents: read
-  pages: write
-  id-token: write
-
-concurrency:
-  group: pages
-  cancel-in-progress: true
+  deployments: write
 
 jobs:
-  build:
+  deploy:
+    if: ${{ github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success' }}
     runs-on: ubuntu-latest
     steps:
+      - name: Verifica credenziali Cloudflare
+        id: credentials
+        env:
+          CF_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CF_ACCOUNT: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: |
+          if [ -n "$CF_TOKEN" ] && [ -n "$CF_ACCOUNT" ]; then
+            echo "ready=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "ready=false" >> "$GITHUB_OUTPUT"
+            echo "Aggiungi CLOUDFLARE_API_TOKEN e CLOUDFLARE_ACCOUNT_ID ai secrets Actions per pubblicare."
+          fi
+          if [ -n "$GEMINI_API_KEY" ]; then
+            echo "gemini_ready=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "gemini_ready=false" >> "$GITHUB_OUTPUT"
+            echo "GEMINI_API_KEY non configurata: l'endpoint di traduzione resterà disattivato."
+          fi
+
       - name: Scarica il codice
+        if: ${{ steps.credentials.outputs.ready == 'true' }}
         uses: actions/checkout@v4
 
-      - name: Prepara Node
-        uses: actions/setup-node@v4
-        with:
-          node-version: '20'
-
-      - name: Genera le icone della PWA
-        run: node scripts/make-icons.mjs
-
-      - name: Prepara la cartella da pubblicare
-        run: |
-          mkdir -p _site
-          rsync -a \
-            --exclude '.git' \
-            --exclude '.github' \
-            --exclude 'scripts' \
-            --exclude 'config' \
-            --exclude 'node_modules' \
-            --exclude '_site' \
-            ./ _site/
-          touch _site/.nojekyll
-
-      - name: Configura GitHub Pages
-        id: pages
-        uses: actions/configure-pages@v5
-        # Se Pages non è ancora attivo, GitHub non permette al bot di crearlo:
-        # il passo non deve far fallire la build. Si attiva una volta da
-        # Settings → Pages → Source: GitHub Actions.
+      - name: Crea il progetto Pages se manca
+        if: ${{ steps.credentials.outputs.ready == 'true' }}
         continue-on-error: true
+        uses: cloudflare/wrangler-action@v4
         with:
-          enablement: true
+          apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          command: pages project create pressine --production-branch=main
 
-      - name: Carica il sito
-        uses: actions/upload-pages-artifact@v3
+      - name: Aggiorna la chiave Gemini in Pages
+        if: ${{ steps.credentials.outputs.ready == 'true' && steps.credentials.outputs.gemini_ready == 'true' }}
+        uses: cloudflare/wrangler-action@v4
         with:
-          path: _site
+          apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          preCommands: printf '%s' "$GEMINI_API_KEY" | npx wrangler pages secret put GEMINI_API_KEY --project-name=pressine
+          command: pages project list
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
 
-  deploy:
-    needs: build
-    runs-on: ubuntu-latest
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
-    steps:
-      - name: Pubblica
-        id: deployment
-        uses: actions/deploy-pages@v4
+      - name: Pubblica file e Pages Function
+        if: ${{ steps.credentials.outputs.ready == 'true' }}
+        id: publish
+        uses: cloudflare/wrangler-action@v4
+        with:
+          apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          command: pages deploy . --project-name=pressine --branch=main

@@ -1,0 +1,34 @@
+name: Verifica PRESSINE
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Scarica il codice
+        uses: actions/checkout@v4
+      - name: Prepara Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Controlla la sintassi JavaScript
+        run: |
+          node --check assets/js/app.js
+          node --input-type=module --check - < functions/api/translate.js
+          node --check scripts/update-news.mjs
+          node --check scripts/check-project.mjs
+          node --check scripts/lib/gemini.mjs
+          node --check scripts/lib/rss.mjs
+          node --check scripts/lib/translate.mjs
+          node --check scripts/lib/util.mjs
+      - name: Controlla JSON, lingue, whitelist e verifiche
+        run: node scripts/check-project.mjs

@@ -81,42 +81,27 @@ function drawIcon(size) {
     }
   };
 
-  // Sfondo inchiostro
+  // Fondo verde inchiostro e P geometrica, come un timbro editoriale.
   for (let y = 0; y < width; y += 1) {
-    for (let x = 0; x < width; x += 1) setPixel(x, y, 11, 12, 14);
+    for (let x = 0; x < width; x += 1) setPixel(x, y, 23, 40, 31);
   }
 
-  // Fetta di anguria: buccia verde, pellicola bianca, polpa rossa, semi
-  const centerX = width / 2;
-  const centerY = width * 0.53;
-  const radius = width * 0.335;
-  fillCircle(centerX, centerY, radius, 43, 182, 115);
-  fillCircle(centerX, centerY, radius * 0.9, 246, 243, 236);
-  fillCircle(centerX, centerY, radius * 0.79, 214, 43, 43);
-
-  const seeds = [
-    [-0.3, -0.16],
-    [0.02, -0.32],
-    [0.33, -0.1],
-    [-0.14, 0.1],
-    [0.19, 0.22],
-    [-0.36, 0.16],
-  ];
-  for (const [offsetX, offsetY] of seeds) {
-    fillCircle(
-      centerX + offsetX * radius,
-      centerY + offsetY * radius,
-      radius * 0.055,
-      11,
-      12,
-      14,
-    );
+  const centerX = width * 0.52;
+  const centerY = width * 0.49;
+  const radius = width * 0.245;
+  const paper = [246, 243, 234];
+  fillCircle(centerX + width * 0.045, centerY - width * 0.08, radius, ...paper);
+  fillCircle(centerX + width * 0.065, centerY - width * 0.08, radius * 0.48, 23, 40, 31);
+  const stemLeft = Math.round(width * 0.28);
+  const stemRight = Math.round(width * 0.43);
+  const stemTop = Math.round(width * 0.23);
+  const stemBottom = Math.round(width * 0.78);
+  for (let y = stemTop; y < stemBottom; y += 1) {
+    for (let x = stemLeft; x < stemRight; x += 1) setPixel(x, y, ...paper);
   }
-
-  // Banda nera in basso: richiamo alla bandiera palestinese
-  const bandTop = Math.round(width * 0.905);
-  for (let y = bandTop; y < width; y += 1) {
-    for (let x = 0; x < width; x += 1) setPixel(x, y, 0, 0, 0);
+  const redTop = Math.round(width * 0.83);
+  for (let y = redTop; y < width; y += 1) {
+    for (let x = 0; x < width; x += 1) setPixel(x, y, 181, 46, 45);
   }
 
   return canvas;

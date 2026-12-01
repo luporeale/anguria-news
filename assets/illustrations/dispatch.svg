@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 460" role="img" aria-labelledby="title desc">
+  <title id="title">Taccuino di cronaca</title><desc id="desc">Illustrazione originale di un taccuino, una mappa schematica e un ramo d'ulivo.</desc>
+  <rect width="620" height="460" fill="#e5e3d7"/>
+  <path d="M0 335 88 282l70 36 81-111 75 39 108-113 101 68 97-48v307H0Z" fill="#d4d8c9"/>
+  <path d="M0 380c92-32 164-18 253-36s194-88 367-45v161H0Z" fill="#c4d0c0"/>
+  <g transform="rotate(-7 295 230)">
+    <rect x="145" y="62" width="310" height="334" rx="4" fill="#17281f" opacity=".12"/>
+    <rect x="130" y="47" width="310" height="334" rx="3" fill="#fbfaf5" stroke="#17281f" stroke-width="2"/>
+    <path d="M164 47v334" stroke="#b52e2d" stroke-width="5"/>
+    <path d="M198 112h193M198 151h160M198 190h188M198 229h135M198 268h181" stroke="#d4d5ca" stroke-width="3"/>
+    <path d="m201 311 23 17 39-50" fill="none" stroke="#136746" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="198" y="91" fill="#17281f" font-family="Georgia,serif" font-size="23" font-weight="700">FIELD NOTES</text>
+    <path d="M317 300c22-32 47-60 74-80m-40 39c-18-22-34-27-47-24m64 2c14-23 29-31 46-27m-53 48c19 1 34 12 46 33" fill="none" stroke="#136746" stroke-width="4" stroke-linecap="round"/>
+    <ellipse cx="299" cy="234" rx="13" ry="6" transform="rotate(32 299 234)" fill="#23885c"/>
+    <ellipse cx="353" cy="220" rx="13" ry="6" transform="rotate(-28 353 220)" fill="#23885c"/>
+    <ellipse cx="363" cy="284" rx="13" ry="6" transform="rotate(29 363 284)" fill="#23885c"/>
+  </g>
+  <path d="M488 74h78v6h-78zm0 14h53v3h-53z" fill="#b52e2d"/>
+  <circle cx="543" cy="336" r="22" fill="#136746"/>
+  <path d="M543 326v20m-10-10h20" stroke="#fbfaf5" stroke-width="3"/>
+</svg>

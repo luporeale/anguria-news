@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 370" role="img" aria-labelledby="title desc">
+  <title id="title">Schema illustrativo di Gaza e Cisgiordania</title><desc id="desc">Due aree schematiche separate, senza scala geografica, con alcune città nominate.</desc>
+  <rect width="780" height="370" fill="#f1efe7"/>
+  <path d="M23 45h340v280H23z" fill="#e5e7dc"/>
+  <path d="M416 45h341v280H416z" fill="#e5e7dc"/>
+  <path d="M28 68h330" stroke="#136746" stroke-width="3"/><path d="M421 68h330" stroke="#136746" stroke-width="3"/>
+  <text x="48" y="54" fill="#17281f" font-family="Arial,sans-serif" font-size="14" font-weight="700">غزة · GAZA</text>
+  <text x="444" y="54" fill="#17281f" font-family="Arial,sans-serif" font-size="14" font-weight="700">الضفة الغربية · WEST BANK</text>
+  <path d="M91 92c35-10 55 1 70 26 14 23 9 42 21 61 12 20 35 32 37 58 2 23-13 43-21 68-39 11-76 4-92-18-18-25-5-49-16-69-12-21-38-35-35-64 2-24 13-48 36-62Z" fill="#d5bd88" stroke="#17281f" stroke-width="2"/>
+  <circle cx="171" cy="174" r="6" fill="#b52e2d"/><circle cx="184" cy="224" r="6" fill="#b52e2d"/><circle cx="186" cy="276" r="6" fill="#b52e2d"/>
+  <path d="M177 174h69M190 224h68M192 276h67" stroke="#728174" stroke-width="1.5" stroke-dasharray="4 4"/>
+  <text x="253" y="178" fill="#17281f" font-family="Arial,sans-serif" font-size="12">Gaza City</text><text x="262" y="228" fill="#17281f" font-family="Arial,sans-serif" font-size="12">Khan Younis</text><text x="262" y="280" fill="#17281f" font-family="Arial,sans-serif" font-size="12">Rafah</text>
+  <path d="M504 95c29-17 58-4 65 21 9 31-13 47-2 72 10 23 37 33 33 61-3 26-29 37-32 63-23 18-56 18-74 1-17-15-12-42-28-61-15-18-40-29-39-55 1-26 25-40 27-63 2-17 14-31 29-39 6 0 14-1 21 0Z" fill="#d5bd88" stroke="#17281f" stroke-width="2"/>
+  <path d="M515 113c25 14 38 29 55 48m-63 7c21 15 45 25 72 29m-88 17c26 14 51 24 76 31m-68 18c20 13 36 21 56 28" fill="none" stroke="#f1efe7" stroke-width="3"/>
+  <circle cx="540" cy="127" r="5" fill="#b52e2d"/><circle cx="548" cy="184" r="5" fill="#b52e2d"/><circle cx="536" cy="238" r="5" fill="#b52e2d"/><circle cx="552" cy="283" r="5" fill="#b52e2d"/>
+  <text x="581" y="132" fill="#17281f" font-family="Arial,sans-serif" font-size="12">Jenin</text><text x="590" y="188" fill="#17281f" font-family="Arial,sans-serif" font-size="12">Ramallah</text><text x="578" y="242" fill="#17281f" font-family="Arial,sans-serif" font-size="12">Bethlehem</text><text x="594" y="288" fill="#17281f" font-family="Arial,sans-serif" font-size="12">Hebron</text>
+  <path d="M48 302h278" stroke="#b52e2d" stroke-width="2"/><text x="48" y="318" fill="#72796f" font-family="Arial,sans-serif" font-size="10">SCHEMA EDITORIALE · NON IN SCALA</text>
+  <path d="M444 302h278" stroke="#b52e2d" stroke-width="2"/><text x="444" y="318" fill="#72796f" font-family="Arial,sans-serif" font-size="10">SCHEMA EDITORIALE · NON IN SCALA</text>
+</svg>

@@ -30,6 +30,39 @@ function tagContent(block, names) {
   return '';
 }
 
+function firstAttribute(block, names, attribute) {
+  for (const name of names) {
+    const escaped = name.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+    const match = block.match(new RegExp(`<${escaped}\\b([^>]*)\\/?\\s*>`, 'i'));
+    if (!match) continue;
+    const value = (match[1].match(new RegExp(`\\b${attribute}\\s*=\\s*["']([^"']+)["']`, 'i')) || [])[1];
+    if (value) return value.trim();
+  }
+  return '';
+}
+
+function safeHttpUrl(value) {
+  try {
+    const url = new URL(String(value || '').trim());
+    return ['http:', 'https:'].includes(url.protocol) ? url.toString() : '';
+  } catch {
+    return '';
+  }
+}
+
+function imageOf(block) {
+  const candidates = [
+    firstAttribute(block, ['media:thumbnail', 'media:content'], 'url'),
+    firstAttribute(block, ['enclosure'], 'url'),
+    firstAttribute(block, ['image'], 'href'),
+  ];
+  for (const candidate of candidates) {
+    const url = safeHttpUrl(candidate);
+    if (url) return url;
+  }
+  return '';
+}
+
 function firstHref(block) {
   const tags = matchAll(block, /<link\b[^>]*\/?>/gi);
   let fallback = '';
@@ -67,11 +100,14 @@ function normalizeEntry(block, isAtom) {
   ]);
   const summary = cleanText(rawDescription).slice(0, 900);
   const rawDate = cleanText(tagContent(block, ['pubDate', 'published', 'updated', 'dc:date', 'date']));
+  const author = cleanText(tagContent(block, ['dc:creator', 'author', 'creator', 'media:credit']));
   return {
     title,
     link,
     summary,
     date: toISO(rawDate),
+    image: imageOf(block),
+    author: author || null,
   };
 }
 

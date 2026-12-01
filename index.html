@@ -1,220 +1,172 @@
 <!doctype html>
-<html lang="it" dir="ltr" data-theme="dark">
+<html lang="it" dir="ltr" data-theme="light">
 <head>
-<meta charset="utf-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-<title>Anguria — notizie dalla Palestina</title>
-<meta name="description" content="Notizie dalla Palestina, aggiornate ogni 20 minuti da fonti indipendenti, in quattordici lingue. Riassunti brevi, fonte originale sempre linkata, rubrica Smentite." />
-<meta name="theme-color" content="#0a0b0c" id="meta-theme" />
-<link rel="manifest" href="manifest.webmanifest" />
-<link rel="icon" href="assets/icons/watermelon.svg" type="image/svg+xml" />
-<link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png" />
-<meta name="apple-mobile-web-app-capable" content="yes" />
-<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
-<meta name="apple-mobile-web-app-title" content="Anguria" />
-<meta property="og:type" content="website" />
-<meta property="og:locale" content="it_IT" />
-<meta property="og:title" content="Anguria — notizie dalla Palestina" />
-<meta property="og:description" content="Un sito indipendente e pro-Palestina che si aggiorna da solo ogni 20 minuti: riassunti, traduzioni, smentite documentate." />
-<link rel="preconnect" href="https://fonts.googleapis.com" />
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Anton&family=Newsreader:ital,opsz,wght@0,6..72,300..700;1,6..72,300..500&display=swap" rel="stylesheet" />
-<link rel="stylesheet" href="assets/css/style.css" />
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>PRESSINE — notizie dalla Palestina</title>
+  <meta name="description" content="Notizie dalla Palestina, raccolte da fonti indipendenti, riassunte e tradotte. Ogni notizia rimanda alla fonte originale." />
+  <meta name="theme-color" content="#f1efe7" id="meta-theme" />
+  <meta name="color-scheme" content="light dark" />
+  <link rel="manifest" href="manifest.webmanifest" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <meta name="apple-mobile-web-app-title" content="PRESSINE" />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="it_IT" />
+  <meta property="og:title" content="PRESSINE — notizie dalla Palestina" />
+  <meta property="og:description" content="Notizie, fonti e verifiche sulla Palestina. Aggiornamenti automatici, traduzioni e link agli articoli originali." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600;6..72,700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+    <link rel="icon" type="image/png" href="favicon.png">
+    <link rel="apple-touch-icon" href="apple-touch-icon.png">
 </head>
 <body>
-<a class="skip-link" href="#notizie" data-i18n="skip_link">Salta alle notizie</a>
+  <a class="skip-link" href="#notizie" data-i18n="skip_link">Salta alle notizie</a>
 
-<header class="site-header">
-  <div class="wrap header-inner">
-    <a class="brand" href="#top">
-      <span class="brand-mark" aria-hidden="true">
-        <svg viewBox="0 0 40 40" role="presentation" focusable="false">
-          <path d="M4 30a16 16 0 0 1 32 0z" fill="#2bb673" />
-          <path d="M6.5 30a13.5 13.5 0 0 1 27 0z" fill="#f4f1ea" />
-          <path d="M9 30a11 11 0 0 1 22 0z" fill="#d42b2b" />
-          <ellipse cx="15" cy="26" rx="1.3" ry="1.9" fill="#0a0b0c" />
-          <ellipse cx="22" cy="23.5" rx="1.3" ry="1.9" fill="#0a0b0c" />
-          <ellipse cx="26" cy="27" rx="1.3" ry="1.9" fill="#0a0b0c" />
-        </svg>
-      </span>
-      <span class="brand-text">
-        <span class="brand-name">Anguria</span>
-        <span class="brand-tag" data-i18n="brand_tag">notizie dalla Palestina</span>
-      </span>
-    </a>
-
-    <nav class="main-nav" aria-label="Sezioni">
-      <a href="#notizie" data-i18n="nav_news">Notizie</a>
-      <a href="#smentite" data-i18n="nav_checks">Smentite</a>
-      <a href="#cronologia" data-i18n="nav_timeline">Cronologia</a>
-      <a href="#fonti" data-i18n="nav_sources">Fonti</a>
-    </nav>
-
-    <div class="header-tools">
-      <label class="lang-field">
-        <span class="sr-only" data-i18n="lang_label">Lingua</span>
-        <select class="lang-select" id="lang-select" aria-label="Lingua"><option value="it">Italiano</option></select>
-      </label>
-      <button class="theme-toggle" id="theme-toggle" type="button" aria-pressed="false">
-        <span class="theme-toggle-icon" aria-hidden="true">◐</span>
-        <span id="theme-toggle-text" data-i18n="theme_to_light">Chiaro</span>
-      </button>
-    </div>
-  </div>
-
-  <div class="ticker">
-    <span class="ticker-label" data-i18n="ticker_label">Ora</span>
-    <div class="ticker-viewport">
-      <div class="ticker-track" id="ticker">
-        <span class="ticker-item" data-i18n="ticker_loading">Carico le ultime notizie…</span>
+  <header class="site-header" id="top">
+    <div class="wrap header-inner">
+      <a class="brand" href="#top" aria-label="PRESSINE — home">
+        <span class="brand-mark" aria-hidden="true"><span>P</span><i></i></span>
+        <span class="brand-name">PRESSINE</span>
+      </a>
+      <nav class="main-nav" aria-label="Sezioni">
+        <a href="#notizie" data-i18n="nav_news">Notizie</a>
+        <a href="#smentite" data-i18n="nav_checks">Smentite</a>
+        <a href="#cronologia" data-i18n="nav_timeline">Cronologia</a>
+        <a href="#fonti" data-i18n="nav_sources">Fonti</a>
+      </nav>
+      <div class="header-tools">
+        <label class="lang-field">
+          <span class="sr-only" data-i18n="lang_label">Lingua</span>
+          <select class="lang-select" id="lang-select" aria-label="Lingua"><option value="it">Italiano</option></select>
+        </label>
+        <button class="theme-toggle" id="theme-toggle" type="button" aria-pressed="false" aria-label="Cambia tema">
+          <span class="theme-toggle-icon" aria-hidden="true">◐</span>
+          <span id="theme-toggle-text" data-i18n="theme_to_dark">Scuro</span>
+        </button>
       </div>
     </div>
-  </div>
-</header>
-
-<main id="top">
-
-  <section class="hero">
-    <div class="wrap hero-grid">
-      <div class="hero-copy">
-        <p class="kicker" data-i18n="hero_kicker">Aggiornamento automatico · ogni 20 minuti</p>
-        <h1 class="hero-title" data-i18n="hero_title">Quello che succede in Palestina, mentre succede.</h1>
-        <p class="hero-dek" data-i18n="hero_dek">Un sito indipendente e pro-Palestina. Legge solo le testate della whitelist, riassume e traduce, e ti lascia sempre il link all'articolo originale. La critica al governo israeliano si basa su atti, rapporti e dati: non su insulti.</p>
-        <p class="update-pill" id="update-pill" role="status">
-          <span class="update-dot" aria-hidden="true"></span>
-          <span id="update-text" data-i18n="upd_checking">Cerco l'ultimo aggiornamento…</span>
-        </p>
-        <ul class="hero-stats" id="stats">
-          <li class="stat"><span class="stat-value" data-count="0">0</span><span class="stat-label" data-i18n="stat_news">notizie</span></li>
-          <li class="stat"><span class="stat-value" data-count="0">0</span><span class="stat-label" data-i18n="stat_sources">fonti</span></li>
-          <li class="stat"><span class="stat-value" data-count="0">0</span><span class="stat-label" data-i18n="stat_checks">smentite</span></li>
-        </ul>
-      </div>
-
-      <div class="hero-art" aria-hidden="true">
-        <svg class="melon" viewBox="0 0 420 320" focusable="false">
-          <defs>
-            <linearGradient id="polpa" x1="0" y1="0" x2="0" y2="1">
-              <stop offset="0" stop-color="#e5342f" />
-              <stop offset="1" stop-color="#a81e1b" />
-            </linearGradient>
-          </defs>
-          <g class="melon-slice">
-            <path d="M30 300a180 180 0 0 1 360 0Z" fill="#2bb673" />
-            <path d="M50 300a160 160 0 0 1 320 0Z" fill="#f4f1ea" />
-            <path d="M68 300a142 142 0 0 1 284 0Z" fill="url(#polpa)" />
-            <g fill="#0a0b0c">
-              <ellipse cx="140" cy="250" rx="6" ry="9" />
-              <ellipse cx="210" cy="226" rx="6" ry="9" />
-              <ellipse cx="282" cy="250" rx="6" ry="9" />
-              <ellipse cx="175" cy="280" rx="6" ry="9" />
-              <ellipse cx="246" cy="280" rx="6" ry="9" />
-            </g>
-          </g>
-        </svg>
-      </div>
+    <div class="ticker" aria-label="Ultime notizie">
+      <span class="ticker-label" data-i18n="ticker_label">Ora</span>
+      <div class="ticker-viewport"><div class="ticker-track" id="ticker"><span class="ticker-item" data-i18n="ticker_loading">Carico le ultime notizie…</span></div></div>
     </div>
-    <div class="tatreez" aria-hidden="true"></div>
-  </section>
+  </header>
 
-  <section class="section" id="notizie">
-    <div class="wrap">
-      <div class="section-head">
-        <h2 class="section-title" data-i18n="news_title">Le notizie</h2>
-        <p class="section-note" data-i18n="news_note">Titoli e riassunti sono nostri; ogni scheda porta al pezzo originale della testata.</p>
-      </div>
-
-      <div class="toolbar">
-        <div class="search-field">
-          <label class="sr-only" for="search" data-i18n="search_label">Cerca nelle notizie</label>
-          <input id="search" type="search" placeholder="Cerca: Gaza, coloni, Onu…" data-i18n-placeholder="search_placeholder" autocomplete="off" />
-          <span class="search-count" id="search-count" role="status" aria-live="polite"></span>
+  <main id="main">
+    <section class="hero">
+      <div class="wrap hero-grid">
+        <div class="hero-copy">
+          <p class="kicker"><span class="live-dot" aria-hidden="true"></span><span data-i18n="hero_kicker">Aggiornamento automatico · ogni 15 minuti</span></p>
+          <h1 class="hero-title" data-i18n="hero_title">Notizie dalla Palestina. Fonti in chiaro.</h1>
+          <p class="hero-dek" data-i18n="hero_dek">Una redazione indipendente che segue la Palestina attraverso fonti dichiarate. Riassunti brevi, traduzioni e verifiche: ogni scheda porta all’articolo originale.</p>
+          <p class="update-pill" id="update-pill" role="status"><span class="update-dot" aria-hidden="true"></span><span id="update-text" data-i18n="upd_checking">Cerco l’ultimo aggiornamento…</span></p>
+          <ul class="hero-stats" id="stats" aria-label="Dati del sito">
+            <li class="stat"><span class="stat-value" data-count="0">0</span><span class="stat-label" data-i18n="stat_news">notizie</span></li>
+            <li class="stat"><span class="stat-value" data-count="0">0</span><span class="stat-label" data-i18n="stat_sources">fonti</span></li>
+            <li class="stat"><span class="stat-value" data-count="0">0</span><span class="stat-label" data-i18n="stat_checks">smentite</span></li>
+          </ul>
         </div>
-        <div class="sort-field">
-          <label class="sr-only" for="sort" data-i18n="sort_label">Ordina</label>
-          <select id="sort">
-            <option value="recent" data-i18n="sort_recent">Più recenti</option>
-            <option value="important" data-i18n="sort_important">Più importanti</option>
-          </select>
+        <figure class="hero-art">
+          <img src="assets/illustrations/dispatch.svg" alt="" width="620" height="460" fetchpriority="high" />
+          <figcaption class="hero-caption" data-i18n="hero_caption">Gaza · Cisgiordania · Gerusalemme Est</figcaption>
+        </figure>
+      </div>
+      <div class="hero-rule" aria-hidden="true"><span></span></div>
+    </section>
+
+    <section class="briefing-section" aria-labelledby="briefing-title">
+      <div class="wrap">
+        <div class="section-head briefing-head">
+          <h2 class="section-title" id="briefing-title" data-i18n="coverage_title">Dentro la selezione</h2>
+          <p class="section-note" data-i18n="coverage_note">Notizie raccolte per tema: non sono una misura degli eventi o delle vittime.</p>
         </div>
+        <div class="briefing-grid">
+          <div class="coverage-panel">
+            <div class="coverage-heading"><span class="panel-index">A</span><span data-i18n="coverage_chart_label">Notizie per tema</span></div>
+            <div id="coverage-chart" class="coverage-chart" role="img" aria-label="Distribuzione delle notizie per tema"><p class="loading" data-i18n="loading_news">Carico le notizie…</p></div>
+            <p class="chart-footnote" id="coverage-summary" data-i18n="coverage_note">Distribuzione delle notizie presenti, non una misura degli eventi.</p>
+          </div>
+          <figure class="map-panel">
+            <div class="coverage-heading"><span class="panel-index">B</span><span data-i18n="map_title">Due territori, un filo di notizie</span></div>
+            <img src="assets/illustrations/territories.svg" alt="Schema illustrativo, non in scala, della Striscia di Gaza e della Cisgiordania" width="780" height="370" loading="lazy" />
+            <figcaption data-i18n="map_caption">Schema non in scala. I segnaposti sono illustrativi.</figcaption>
+          </figure>
+        </div>
+        <p class="illustration-note" data-i18n="illustration_note">Illustrazioni originali; non sono fotografie degli eventi.</p>
       </div>
+    </section>
 
-      <div class="chips" id="chips" role="group" aria-label="Filtra per categoria" data-i18n-aria="chips_label"></div>
-
-      <div class="feed-grid" id="feed">
-        <p class="loading" data-i18n="loading_news">Carico le notizie…</p>
+    <section class="section news-section" id="notizie">
+      <div class="wrap">
+        <div class="section-head">
+          <h2 class="section-title" data-i18n="news_title">Le notizie</h2>
+          <p class="section-note" data-i18n="news_note">Titoli e riassunti sono nostri; ogni scheda porta al pezzo originale della testata.</p>
+        </div>
+        <div class="toolbar">
+          <div class="search-field">
+            <label class="sr-only" for="search" data-i18n="search_label">Cerca nelle notizie</label>
+            <span class="search-icon" aria-hidden="true">⌕</span>
+            <input id="search" type="search" placeholder="Cerca: Gaza, coloni, Onu…" data-i18n-placeholder="search_placeholder" autocomplete="off" />
+            <span class="search-count" id="search-count" role="status" aria-live="polite"></span>
+          </div>
+          <div class="sort-field">
+            <label class="sr-only" for="sort" data-i18n="sort_label">Ordina</label>
+            <select id="sort"><option value="recent" data-i18n="sort_recent">Più recenti</option><option value="important" data-i18n="sort_important">Più importanti</option></select>
+          </div>
+        </div>
+        <div class="chips" id="chips" role="group" aria-label="Filtra per categoria" data-i18n-aria="chips_label"></div>
+        <div class="feed-grid" id="feed"><p class="loading" data-i18n="loading_news">Carico le notizie…</p></div>
+        <div class="feed-more"><button class="btn-more" id="more" type="button" hidden data-i18n="more_button">Mostra altre notizie</button></div>
+        <p class="translation-status" id="translation-status" role="status" aria-live="polite"></p>
       </div>
+    </section>
 
-      <div class="feed-more">
-        <button class="btn-more" id="more" type="button" hidden>Mostra altre notizie</button>
+    <section class="section section--check" id="smentite">
+      <div class="wrap">
+        <div class="section-head"><h2 class="section-title" data-i18n="checks_title">Smentite</h2><p class="section-note" data-i18n="checks_note">Affermazione → cosa risulta dalle fonti. Le verifiche si basano su fonti distinte; se non bastano, lo diciamo.</p></div>
+        <div class="check-list" id="factchecks"><p class="loading" data-i18n="loading_news">Carico le verifiche…</p></div>
       </div>
+    </section>
+
+    <section class="section timeline-section" id="cronologia">
+      <div class="wrap">
+        <div class="section-head"><h2 class="section-title" data-i18n="tl_title">Cronologia</h2><p class="section-note" data-i18n="tl_note">Date e decisioni che aiutano a leggere le notizie di oggi.</p></div>
+        <div class="timeline" id="timeline"><p class="loading" data-i18n="tl_loading">Cronologia in preparazione.</p></div>
+      </div>
+    </section>
+
+    <section class="section sources-section" id="fonti">
+      <div class="wrap">
+        <div class="section-head"><h2 class="section-title" data-i18n="src_title">Fonti</h2><p class="section-note" data-i18n="src_note">La lista delle testate e degli enti consultati. I feed attivi vengono letti automaticamente.</p></div>
+        <ul class="source-grid" id="sources"><li class="loading" data-i18n="loading_news">Carico le fonti…</li></ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <div class="footer-col"><p class="footer-brand">PRESSINE</p><p class="footer-small" data-i18n="foot_about">Progetto editoriale indipendente, senza pubblicità. Una linea pro-Palestina fondata su fonti documentate.</p></div>
+      <div class="footer-col"><p class="footer-label" data-i18n="foot_update">Ultimo aggiornamento</p><p class="footer-value" id="footer-update">—</p><p class="footer-label" data-i18n="foot_next">Prossimo controllo</p><p class="footer-small" data-i18n="foot_next_val">Ogni 15 minuti, in automatico.</p></div>
+      <div class="footer-col"><p class="footer-label" data-i18n="foot_ai_label">Nota sull’IA</p><p class="footer-small" data-i18n="foot_ai_text">Riassunti e traduzioni sono generati con IA. Apri sempre le fonti originali per verificare il contesto.</p></div>
     </div>
-  </section>
+    <div class="wrap footer-bottom"><p class="footer-small" data-i18n="foot_rights">Titoli e riassunti sono redatti per PRESSINE. I contenuti degli articoli appartengono alle rispettive testate.</p><a class="back-top" href="#top" data-i18n="back_top">Torna su</a></div>
+  </footer>
 
-  <section class="section section--check" id="smentite">
-    <div class="wrap">
-      <div class="section-head">
-        <h2 class="section-title" data-i18n="checks_title">Smentite</h2>
-        <p class="section-note" data-i18n="checks_note">Affermazione → cosa risulta dalle fonti. Ogni scheda cita almeno due testate diverse.</p>
-      </div>
-      <div class="check-list" id="factchecks">
-        <p class="loading">Carico la rubrica…</p>
-      </div>
-    </div>
-  </section>
+  <dialog class="language-dialog" id="language-dialog" aria-labelledby="language-dialog-title">
+    <form id="extra-language-form">
+      <button class="dialog-close" id="language-dialog-cancel" type="button" aria-label="Annulla">×</button>
+      <h2 id="language-dialog-title" data-i18n="lang_dialog_title">Un’altra lingua</h2>
+      <p data-i18n="lang_dialog_hint">Inserisci il codice della lingua. La traduzione dei contenuti viene richiesta solo quando la scegli.</p>
+      <label for="extra-language-code" data-i18n="lang_code_label">Codice lingua</label>
+      <input id="extra-language-code" name="language" type="text" inputmode="latin" maxlength="12" placeholder="ja" autocomplete="off" required pattern="[a-zA-Z]{2,3}(-[a-zA-Z]{2,4})?" />
+      <small data-i18n="lang_code_help">Esempi: ja (giapponese), sw (swahili), ko (coreano).</small>
+      <div class="dialog-actions"><button class="btn-cancel" id="language-dialog-cancel-bottom" type="button" data-i18n="lang_cancel">Annulla</button><button class="btn-primary" type="submit" data-i18n="lang_translate">Traduci</button></div>
+    </form>
+  </dialog>
 
-  <section class="section" id="cronologia">
-    <div class="wrap">
-      <div class="section-head">
-        <h2 class="section-title" data-i18n="tl_title">Cronologia</h2>
-        <p class="section-note" data-i18n="tl_note">Date e decisioni che servono per leggere le notizie di oggi.</p>
-      </div>
-      <div class="timeline" id="timeline">
-        <p class="loading" data-i18n="tl_loading">Cronologia in preparazione.</p>
-      </div>
-    </div>
-  </section>
-
-  <section class="section" id="fonti">
-    <div class="wrap">
-      <div class="section-head">
-        <h2 class="section-title" data-i18n="src_title">Fonti</h2>
-        <p class="section-note" data-i18n="src_note">Solo queste. Le testate con «feed attivo» vengono lette automaticamente; le altre restano fonti di consultazione.</p>
-      </div>
-      <ul class="source-grid" id="sources">
-        <li class="loading">Carico le fonti…</li>
-      </ul>
-    </div>
-  </section>
-
-</main>
-
-<footer class="site-footer">
-  <div class="wrap footer-inner">
-    <div class="footer-col">
-      <p class="footer-brand">Anguria</p>
-      <p class="footer-small" data-i18n="foot_about">Progetto editoriale indipendente, senza pubblicità e senza finanziamenti.</p>
-    </div>
-    <div class="footer-col">
-      <p class="footer-label" data-i18n="foot_update">Ultimo aggiornamento</p>
-      <p class="footer-value" id="footer-update">—</p>
-      <p class="footer-label" data-i18n="foot_next">Prossimo controllo</p>
-      <p class="footer-small" data-i18n="foot_next_val">Ogni 20 minuti, in automatico.</p>
-    </div>
-    <div class="footer-col">
-      <p class="footer-label" data-i18n="foot_ai_label">Nota sull'IA</p>
-      <p class="footer-small" data-i18n="foot_ai_text">Riassunti e traduzioni sono generati con intelligenza artificiale. Verifica sempre l'articolo originale.</p>
-    </div>
-  </div>
-  <div class="wrap footer-bottom">
-    <p class="footer-small" data-i18n="foot_rights">Titoli e riassunti sono redatti per Anguria. I contenuti degli articoli appartengono alle rispettive testate.</p>
-  </div>
-</footer>
-
-<noscript>
-  <div class="wrap"><p class="loading">Questo sito carica le notizie da un file JSON: serve JavaScript attivo.</p></div>
-</noscript>
-
-<script src="assets/js/app.js" defer></script>
+  <noscript><div class="wrap"><p class="loading">Per caricare notizie, mappe e lingue serve JavaScript attivo.</p></div></noscript>
+  <script src="assets/js/app.js" defer></script>
 </body>
 </html>

@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="PRESSINE — testata giornalistica">
+  <rect width="512" height="512" rx="112" fill="#17281f"/>
+  <path d="M132 92h151c101 0 158 48 158 138 0 91-57 139-158 139h-73v62h-78V92Zm78 68v141h73c52 0 79-23 79-71s-27-70-79-70h-73Z" fill="#f6f3ea" fill-rule="evenodd"/>
+  <path d="M132 451h310v61H132z" fill="#b52e2d"/>
+</svg>

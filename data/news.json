@@ -1,6 +1,6 @@
 {
   "meta": {
-    "site": "Anguria",
+    "site": "PRESSINE",
     "updatedAt": "2026-12-01T07:59:02.463Z",
     "lastCheck": "2026-12-01T07:38:29.699Z",
     "lastUpdate": "2026-12-01T07:38:29.699Z",
@@ -867,21 +867,15 @@
     {
       "id": "fc1a2b3c4d5e",
       "claim": "Il cessate il fuoco a Gaza è rispettato da tutte le parti e le violazioni sono casi isolati.",
-      "attribution": "Ricostruzione ricorrente nelle dichiarazioni ufficiali israeliane riportate dai media.",
-      "reality": "L'alto rappresentante del Board of Peace per Gaza, Nickolay Mladenov, ha riferito al Consiglio di Sicurezza dell'Onu che Israele continua ad attaccare senza rispondere a minacce immediate e che «un cessate il fuoco in cui i civili continuano a essere uccisi non è un cessate il fuoco che la gente di Gaza può sentire». La Norvegia ha definito la tregua «estremamente fragile» più di un anno dopo la sua entrata in vigore, denunciando attacchi in corso e restrizioni sugli aiuti umanitari.",
-      "verdict": "fuorviante",
+      "attribution": "Affermazione attribuita a comunicazioni ufficiali; attribuzione da verificare.",
+      "reality": "I materiali disponibili non offrono riscontri indipendenti sufficienti per confermare o smentire questa affermazione. Le notizie raccolte per questa scheda provengono dalla stessa testata, quindi non costituiscono due fonti distinte. La voce resta non verificata.",
+      "verdict": "non verificato",
       "sources": [
         {
           "name": "Middle East Monitor",
           "source_id": "memo",
           "url": "https://www.middleeastmonitor.com/20261130-gaza-peace-envoy-urges-israel-to-restrict-strikes-to-immediate-threats/",
           "title": "Gaza peace envoy urges Israel to restrict strikes to immediate threats"
-        },
-        {
-          "name": "Middle East Monitor",
-          "source_id": "memo",
-          "url": "https://www.middleeastmonitor.com/20261130-norway-warns-gaza-ceasefire-remains-extremely-fragile-backs-palestinian-statehood/",
-          "title": "Norway warns Gaza ceasefire remains 'extremely fragile,' backs Palestinian statehood"
         }
       ],
       "date": "2026-11-30"

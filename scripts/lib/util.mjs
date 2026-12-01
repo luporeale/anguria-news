@@ -166,8 +166,8 @@ export function stripHtml(html) {
 // Decodifica e ripulisce in due passaggi: molti feed incapsulano l'HTML come
 // testo (`&lt;p&gt;`), quindi dopo la decodifica possono comparire nuovi tag.
 export function cleanText(html) {
-  let text = stripTags(decodeEntities(String(html || '')));
-  text = stripTags(decodeEntities(text));
+  let text = stripHtml(decodeEntities(String(html || '')));
+  text = stripHtml(decodeEntities(text));
   return text.replace(/\s+/g, ' ').trim();
 }
 
