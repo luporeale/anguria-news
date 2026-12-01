@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-01T13:54:09.881Z",
+  "fetchedAt": "2026-12-01T16:00:14.066Z",
   "model": "gemini-2.5-flash-lite",
   "aiEnabled": false,
   "feeds": [
@@ -16,7 +16,7 @@
       "name": "Middle East Eye",
       "ok": true,
       "received": 20,
-      "kept": 7,
+      "kept": 10,
       "error": null
     },
     {
@@ -32,7 +32,7 @@
       "name": "Anadolu Agency",
       "ok": true,
       "received": 30,
-      "kept": 9,
+      "kept": 6,
       "error": null
     },
     {
@@ -54,10 +54,10 @@
     {
       "id": "electronic-intifada",
       "name": "The Electronic Intifada",
-      "ok": false,
-      "received": 0,
-      "kept": 0,
-      "error": "HTTP 403"
+      "ok": true,
+      "received": 20,
+      "kept": 2,
+      "error": null
     }
   ]
 }
