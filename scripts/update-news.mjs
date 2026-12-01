@@ -17,6 +17,7 @@ import { fileURLToPath } from 'node:url';
 
 import { parseFeed } from './lib/rss.mjs';
 import { generateJSON, parseJSONLoose } from './lib/gemini.mjs';
+import { runTranslations } from './lib/translate.mjs';
 import {
   CATEGORIES,
   DAY,
@@ -43,6 +44,7 @@ const PATHS = {
   state: file('data', 'state.json'),
   sources: file('data', 'sources.json'),
   report: file('data', 'feed-report.json'),
+  timeline: file('data', 'timeline.json'),
 };
 
 const MODEL = (process.env.GEMINI_MODEL || '').trim() || 'gemini-2.5-flash-lite';
@@ -55,6 +57,7 @@ const FACTHECK_INTERVAL_H = 6;
 const MAX_ITEMS = 160;
 const MAX_CACHE = 900;
 const MAX_PENDING = 200;
+const MAX_TRANSLATE_CALLS = Number(process.env.MAX_TRANSLATE_CALLS_PER_RUN || 3);
 
 const SYSTEM = [
   'Sei il caporedattore di "Anguria", un sito italiano di notizie sulla Palestina.',
@@ -376,6 +379,7 @@ async function main() {
   const sources = Array.isArray(config.sources) ? config.sources : [];
   const feedSources = sources.filter((source) => source.feed);
   const previousItems = Array.isArray(news.items) ? news.items : [];
+  const timelineEvents = readJSON(PATHS.timeline, { events: [] }).events || [];
 
   // Ripulisce eventuali residui di HTML finiti nei testi (alcuni feed sono molto
   // sporchi): vale anche per le notizie già pubblicate.
@@ -598,6 +602,27 @@ async function main() {
     .slice(0, MAX_ITEMS);
 
   const contentChanged = publishedNow.length > 0 || factchecksChanged;
+
+  // 7. Traduzioni nelle lingue del sito (poche per giro, per non bruciare la quota)
+  try {
+    const languages = readJSON(file('assets', 'i18n', 'languages.json'), []);
+    await runTranslations({
+      root: ROOT,
+      languages,
+      apiKey: API_KEY,
+      model: MODEL,
+      systemInstruction: SYSTEM,
+      items,
+      factchecks,
+      timeline: timelineEvents,
+      state,
+      maxCalls: MAX_TRANSLATE_CALLS,
+      log,
+      warn,
+    });
+  } catch (error) {
+    warn(`[lingue] traduzione interrotta: ${error?.message || error}`);
+  }
   // Il "controllo" viene registrato a ogni esecuzione solo se c'è qualcosa di nuovo
   // o se è passata quasi un'ora: così non creiamo un commit ogni 20 minuti a vuoto.
   const lastCheckMs = news.meta?.lastCheck ? new Date(news.meta.lastCheck).getTime() : 0;
@@ -635,6 +660,7 @@ async function main() {
     calls: state.calls,
     lastFactcheckAt: state.lastFactcheckAt || null,
     pending,
+    langCursor: state.langCursor || 0,
   });
 
   const summary = [

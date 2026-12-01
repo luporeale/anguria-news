@@ -1,58 +1,67 @@
 {
   "events": [
     {
+      "id": "e1948",
       "year": "1948",
       "title": "La Nakba: espulsione di oltre 700.000 palestinesi",
-      "text": "Con la nascita di Israele, più di 700.000 palestinesi vengono espulsi o fuggono dalle loro case. L'ONU chiede il ritorno dei rifugiati con la risoluzione 194.",
+      "text": "Con la nascita di Israele, più di 700.000 palestinesi vengono espulsi o fuggono dalle loro case. L'Onu chiede il ritorno dei rifugiati con la risoluzione 194.",
       "source": { "name": "ONU — UNRWA", "url": "https://www.unrwa.org/who-we-are" }
     },
     {
+      "id": "e1967",
       "year": "1967",
       "title": "Occupazione di Cisgiordania, Gaza e Gerusalemme Est",
       "text": "Dopo la guerra dei Sei giorni Israele occupa Cisgiordania, Striscia di Gaza e Gerusalemme Est. Il Consiglio di sicurezza dell'Onu chiede il ritiro con la risoluzione 242.",
       "source": { "name": "ONU — questione di Palestina", "url": "https://www.un.org/unispal/" }
     },
     {
-      "year": "1993–95",
+      "id": "e1993",
+      "year": "1993-95",
       "title": "Accordi di Oslo e Autorità palestinese",
       "text": "Israele e OLP si riconoscono e nasce l'Autorità palestinese, con autogoverno parziale in parti di Cisgiordania e Gaza, in attesa di uno Stato che non è mai nato.",
       "source": { "name": "ONU — Peacemaker", "url": "https://peacemaker.un.org/" }
     },
     {
+      "id": "e2007",
       "year": "2007",
       "title": "Blocco della Striscia di Gaza",
-      "text": "Dopo le elezioni del 2006 e la presa di Gaza da parte di Hamas, Israele impone un blocco durissimo su persone e merci. ONU e ONG lo descrivono come punizione collettiva.",
+      "text": "Dopo le elezioni del 2006 e la presa di Gaza da parte di Hamas, Israele impone un blocco durissimo su persone e merci. Onu e Ong lo descrivono come punizione collettiva.",
       "source": { "name": "OCHA — Gaza", "url": "https://www.ochaopt.org/" }
     },
     {
-      "year": "2023–25",
+      "id": "e2023",
+      "year": "2023-25",
       "title": "La guerra su Gaza e la crisi umanitaria",
-      "text": "Dopo l'attacco del 7 ottobre 2023, l'offensiva israeliana su Gaza provoca decine di migliaia di morti e la quasi totale distruzione abitativa. OCHA e agenzie ONU documentano carestia, ospedali fuori uso e sfollamenti di massa.",
+      "text": "Dopo l'attacco del 7 ottobre 2023, l'offensiva israeliana su Gaza provoca decine di migliaia di morti e la quasi totale distruzione abitativa. OCHA e agenzie Onu documentano carestia, ospedali fuori uso e sfollamenti di massa.",
       "source": { "name": "OCHA oPt", "url": "https://www.ochaopt.org/" }
     },
     {
+      "id": "e2024icj",
       "year": "2024",
       "title": "La Corte internazionale: occupazione illegale, misure contro il genocidio",
       "text": "A luglio la Corte internazionale di giustizia dichiara illegale l'occupazione israeliana dei territori palestinesi. Nel caso Sudafrica c. Israele aveva già ordinato misure per prevenire atti di genocidio a Gaza.",
       "source": { "name": "ICJ — parere consultivo", "url": "https://www.icj-cij.org/case/186" }
     },
     {
+      "id": "e2024icc",
       "year": "2024",
       "title": "La Corte penale internazionale e i mandati d'arresto",
-      "text": "La CPI emette mandati d'arresto contro il premier israeliano Benjamin Netanyahu e l'ex ministro Yoav Gallant per crimini di guerra e crimini contro l'umanità, e contro un dirigente di Hamas.",
+      "text": "La CPI emette mandati d'arresto per crimini di guerra e crimini contro l'umanità contro il premier israeliano Benjamin Netanyahu e l'ex ministro Yoav Gallant, e contro un dirigente di Hamas.",
       "source": { "name": "CPI — comunicati", "url": "https://www.icc-cpi.int/news" }
     },
     {
+      "id": "e2025",
       "year": "2025",
       "title": "Il cessate il fuoco e il fragile dopoguerra",
       "text": "Dopo mesi di negoziati mediati da Egitto, Qatar, Turchia e Stati Uniti, entra in vigore un cessate il fuoco a tappe: ostaggi e prigionieri scambiati, aiuti centellinati, attacchi mai cessati del tutto.",
       "source": { "name": "Al Jazeera", "url": "https://www.aljazeera.com/" }
     },
     {
+      "id": "e2026death",
       "year": "2026",
       "title": "La legge sulla pena di morte per i palestinesi",
-      "text": "La procura militare israeliana chiede per la prima volta la pena di morte contro un palestinese in base alla legge del 2026, applicata solo alla Cisgiordania occupata: i relatori ONU e le ONG parlano di doppio sistema giuridico.",
-      "source": { "name": "Middle East Eye", "url": "https://www.middleeasteye.net/" }
+      "text": "La procura militare israeliana chiede per la prima volta la pena di morte contro un palestinese in base alla legge del 2026, applicata solo alla Cisgiordania occupata: i relatori Onu e le Ong parlano di doppio sistema giuridico.",
+      "source": { "name": "Middle East Monitor", "url": "https://www.middleeastmonitor.com/" }
     }
   ]
 }

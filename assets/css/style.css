@@ -1230,3 +1230,165 @@ select {
     color: #000;
   }
 }
+
+
+/* ---------- Multilingua e correzioni mobile ---------- */
+
+.header-tools {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  flex-shrink: 0;
+}
+
+.lang-field {
+  display: inline-flex;
+}
+
+.lang-select {
+  max-width: 8.5rem;
+  border: 1px solid var(--rule);
+  border-radius: 999px;
+  background: transparent;
+  color: var(--text-soft);
+  font-size: var(--fs-xs);
+  padding: 0.3rem 0.45rem;
+  cursor: pointer;
+}
+
+.lang-select:hover {
+  border-color: var(--green);
+  color: var(--text);
+}
+
+.ico {
+  width: 0.85em;
+  height: 0.85em;
+  margin-inline-start: 0.2em;
+  vertical-align: -0.08em;
+}
+
+/* Bordi "di inizio riga": con dir=rtl vanno a destra da soli. */
+.card {
+  border-left: 0;
+  border-inline-start: 3px solid var(--cat, var(--green));
+}
+
+.card:hover {
+  border-inline-start-color: var(--cat, var(--green));
+}
+
+.check-block--claim {
+  border-left: 0;
+  border-inline-start: 3px solid var(--red);
+}
+
+.check-block--reality {
+  border-left: 0;
+  border-inline-start: 3px solid var(--green);
+}
+
+.card-top {
+  row-gap: 0.35rem;
+}
+
+.card-title,
+.card-summary,
+.check-claim,
+.check-reality,
+.badge,
+.cat,
+.source-name {
+  overflow-wrap: anywhere;
+}
+
+.badge--warn {
+  border-color: var(--sand);
+  color: var(--sand);
+}
+
+html[dir='rtl'] .timeline {
+  border-left: 0;
+  border-inline-start: 1px solid var(--rule);
+  padding-left: 0;
+  padding-inline-start: 1.1rem;
+}
+
+html[dir='rtl'] .tl-item::before {
+  left: auto;
+  inset-inline-start: calc(-1.1rem - 4px);
+}
+
+/* Caratteri: Anton e Newsreader coprono il latino. Per gli altri alfabeti
+   usiamo i caratteri di sistema, che su iOS sono ottimi e coprono tutto. */
+html:is(:lang(ar), :lang(fa), :lang(ur), :lang(he)) body {
+  font-family: 'Geeza Pro', 'Noto Naskh Arabic', 'Times New Roman', serif;
+  line-height: 1.75;
+}
+
+html:is(:lang(ar), :lang(fa), :lang(ur), :lang(he)) :is(h1, h2, .brand-name, .footer-brand, .stat-value, .tl-year, .hero-title, .section-title) {
+  font-family: 'Geeza Pro', 'Noto Naskh Arabic', 'Noto Sans Hebrew', 'Times New Roman', serif;
+  font-weight: 700;
+  text-transform: none;
+  letter-spacing: 0;
+  line-height: 1.35;
+}
+
+html:is(:lang(zh), :lang(hi)) body {
+  font-family: 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans Devanagari', 'Kohinoor Devanagari', system-ui, sans-serif;
+  line-height: 1.7;
+}
+
+html:is(:lang(zh), :lang(hi)) :is(h1, h2, .brand-name, .footer-brand, .stat-value, .tl-year) {
+  font-family: 'PingFang SC', 'Noto Sans Devanagari', system-ui, sans-serif;
+  font-weight: 700;
+  text-transform: none;
+  letter-spacing: 0;
+  line-height: 1.3;
+}
+
+html[lang='ru'] :is(h1, h2, .brand-name, .footer-brand, .stat-value, .tl-year, .hero-title, .section-title) {
+  font-family: var(--font-body);
+  font-weight: 700;
+  text-transform: none;
+  letter-spacing: 0;
+  line-height: 1.15;
+}
+
+/* Mobile: una sola colonna che può restringersi, così le card non escono
+   mai dallo schermo. */
+@media (max-width: 639px) {
+  .feed-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .card,
+  .check,
+  .source-card {
+    min-width: 0;
+  }
+
+  .card-foot {
+    row-gap: 0.25rem;
+  }
+
+  .header-tools {
+    margin-left: auto;
+  }
+
+  .theme-toggle {
+    margin-left: 0;
+    padding: 0.3rem 0.5rem;
+  }
+
+  .lang-select {
+    max-width: 6.2rem;
+  }
+}
+
+@media (min-width: 900px) {
+  .check-block + .check-block {
+    border-left: 0;
+    border-inline-start: 1px solid var(--rule);
+  }
+}

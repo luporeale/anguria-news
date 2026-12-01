@@ -1,10 +1,10 @@
 <!doctype html>
-<html lang="it" data-theme="dark">
+<html lang="it" dir="ltr" data-theme="dark">
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
 <title>Anguria — notizie dalla Palestina</title>
-<meta name="description" content="Notizie dalla Palestina in italiano, aggiornate ogni 20 minuti leggendo le fonti indipendenti della whitelist. Riassunti brevi, fonte originale sempre linkata, rubrica Smentite." />
+<meta name="description" content="Notizie dalla Palestina, aggiornate ogni 20 minuti da fonti indipendenti, in quattordici lingue. Riassunti brevi, fonte originale sempre linkata, rubrica Smentite." />
 <meta name="theme-color" content="#0a0b0c" id="meta-theme" />
 <link rel="manifest" href="manifest.webmanifest" />
 <link rel="icon" href="assets/icons/watermelon.svg" type="image/svg+xml" />
@@ -15,14 +15,14 @@
 <meta property="og:type" content="website" />
 <meta property="og:locale" content="it_IT" />
 <meta property="og:title" content="Anguria — notizie dalla Palestina" />
-<meta property="og:description" content="Un sito indipendente e pro-Palestina che si aggiorna da solo ogni 20 minuti: riassunti in italiano, fonte originale sempre linkata, smentite documentate." />
+<meta property="og:description" content="Un sito indipendente e pro-Palestina che si aggiorna da solo ogni 20 minuti: riassunti, traduzioni, smentite documentate." />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Anton&family=Newsreader:ital,opsz,wght@0,6..72,300..700;1,6..72,300..500&display=swap" rel="stylesheet" />
 <link rel="stylesheet" href="assets/css/style.css" />
 </head>
 <body>
-<a class="skip-link" href="#notizie">Salta alle notizie</a>
+<a class="skip-link" href="#notizie" data-i18n="skip_link">Salta alle notizie</a>
 
 <header class="site-header">
   <div class="wrap header-inner">
@@ -39,28 +39,34 @@
       </span>
       <span class="brand-text">
         <span class="brand-name">Anguria</span>
-        <span class="brand-tag">notizie dalla Palestina</span>
+        <span class="brand-tag" data-i18n="brand_tag">notizie dalla Palestina</span>
       </span>
     </a>
 
     <nav class="main-nav" aria-label="Sezioni">
-      <a href="#notizie">Notizie</a>
-      <a href="#smentite">Smentite</a>
-      <a href="#cronologia">Cronologia</a>
-      <a href="#fonti">Fonti</a>
+      <a href="#notizie" data-i18n="nav_news">Notizie</a>
+      <a href="#smentite" data-i18n="nav_checks">Smentite</a>
+      <a href="#cronologia" data-i18n="nav_timeline">Cronologia</a>
+      <a href="#fonti" data-i18n="nav_sources">Fonti</a>
     </nav>
 
-    <button class="theme-toggle" id="theme-toggle" type="button" aria-pressed="false">
-      <span class="theme-toggle-icon" aria-hidden="true">◐</span>
-      <span id="theme-toggle-text">Chiaro</span>
-    </button>
+    <div class="header-tools">
+      <label class="lang-field">
+        <span class="sr-only" data-i18n="lang_label">Lingua</span>
+        <select class="lang-select" id="lang-select" aria-label="Lingua"></select>
+      </label>
+      <button class="theme-toggle" id="theme-toggle" type="button" aria-pressed="false">
+        <span class="theme-toggle-icon" aria-hidden="true">◐</span>
+        <span id="theme-toggle-text" data-i18n="theme_to_light">Chiaro</span>
+      </button>
+    </div>
   </div>
 
   <div class="ticker">
-    <span class="ticker-label">Ora</span>
+    <span class="ticker-label" data-i18n="ticker_label">Ora</span>
     <div class="ticker-viewport">
       <div class="ticker-track" id="ticker">
-        <span class="ticker-item">Carico le ultime notizie…</span>
+        <span class="ticker-item" data-i18n="ticker_loading">Carico le ultime notizie…</span>
       </div>
     </div>
   </div>
@@ -71,21 +77,17 @@
   <section class="hero">
     <div class="wrap hero-grid">
       <div class="hero-copy">
-        <p class="kicker">Aggiornamento automatico · ogni 20 minuti</p>
-        <h1 class="hero-title">Quello che succede in Palestina, mentre succede.</h1>
-        <p class="hero-dek">
-          Un sito indipendente e pro-Palestina. Legge solo le testate della whitelist,
-          riassume in italiano e ti lascia sempre il link all'articolo originale.
-          La critica al governo israeliano si basa su atti, rapporti e dati: non su insulti.
-        </p>
+        <p class="kicker" data-i18n="hero_kicker">Aggiornamento automatico · ogni 20 minuti</p>
+        <h1 class="hero-title" data-i18n="hero_title">Quello che succede in Palestina, mentre succede.</h1>
+        <p class="hero-dek" data-i18n="hero_dek">Un sito indipendente e pro-Palestina. Legge solo le testate della whitelist, riassume e traduce, e ti lascia sempre il link all'articolo originale. La critica al governo israeliano si basa su atti, rapporti e dati: non su insulti.</p>
         <p class="update-pill" id="update-pill" role="status">
           <span class="update-dot" aria-hidden="true"></span>
-          <span id="update-text">Cerco l'ultimo aggiornamento…</span>
+          <span id="update-text" data-i18n="upd_checking">Cerco l'ultimo aggiornamento…</span>
         </p>
         <ul class="hero-stats" id="stats">
-          <li class="stat"><span class="stat-value" data-count="0">0</span><span class="stat-label">notizie</span></li>
-          <li class="stat"><span class="stat-value" data-count="0">0</span><span class="stat-label">fonti</span></li>
-          <li class="stat"><span class="stat-value" data-count="0">0</span><span class="stat-label">smentite</span></li>
+          <li class="stat"><span class="stat-value" data-count="0">0</span><span class="stat-label" data-i18n="stat_news">notizie</span></li>
+          <li class="stat"><span class="stat-value" data-count="0">0</span><span class="stat-label" data-i18n="stat_sources">fonti</span></li>
+          <li class="stat"><span class="stat-value" data-count="0">0</span><span class="stat-label" data-i18n="stat_checks">smentite</span></li>
         </ul>
       </div>
 
@@ -118,29 +120,29 @@
   <section class="section" id="notizie">
     <div class="wrap">
       <div class="section-head">
-        <h2 class="section-title">Le notizie</h2>
-        <p class="section-note">Titoli e riassunti sono nostri; ogni scheda porta al pezzo originale della testata.</p>
+        <h2 class="section-title" data-i18n="news_title">Le notizie</h2>
+        <p class="section-note" data-i18n="news_note">Titoli e riassunti sono nostri; ogni scheda porta al pezzo originale della testata.</p>
       </div>
 
       <div class="toolbar">
         <div class="search-field">
-          <label class="sr-only" for="search">Cerca nelle notizie</label>
-          <input id="search" type="search" placeholder="Cerca: Gaza, coloni, Onu…" autocomplete="off" />
+          <label class="sr-only" for="search" data-i18n="search_label">Cerca nelle notizie</label>
+          <input id="search" type="search" placeholder="Cerca: Gaza, coloni, Onu…" data-i18n-placeholder="search_placeholder" autocomplete="off" />
           <span class="search-count" id="search-count" role="status" aria-live="polite"></span>
         </div>
         <div class="sort-field">
-          <label class="sr-only" for="sort">Ordina</label>
+          <label class="sr-only" for="sort" data-i18n="sort_label">Ordina</label>
           <select id="sort">
-            <option value="recent">Più recenti</option>
-            <option value="important">Più importanti</option>
+            <option value="recent" data-i18n="sort_recent">Più recenti</option>
+            <option value="important" data-i18n="sort_important">Più importanti</option>
           </select>
         </div>
       </div>
 
-      <div class="chips" id="chips" role="group" aria-label="Filtra per categoria"></div>
+      <div class="chips" id="chips" role="group" aria-label="Filtra per categoria" data-i18n-aria="chips_label"></div>
 
       <div class="feed-grid" id="feed">
-        <p class="loading">Carico le notizie…</p>
+        <p class="loading" data-i18n="loading_news">Carico le notizie…</p>
       </div>
 
       <div class="feed-more">
@@ -152,11 +154,8 @@
   <section class="section section--check" id="smentite">
     <div class="wrap">
       <div class="section-head">
-        <h2 class="section-title">Smentite</h2>
-        <p class="section-note">
-          Affermazione → cosa risulta dalle fonti. Ogni scheda cita almeno due testate diverse.
-          Se le prove non bastano, scriviamo «non verificato» invece di inventare.
-        </p>
+        <h2 class="section-title" data-i18n="checks_title">Smentite</h2>
+        <p class="section-note" data-i18n="checks_note">Affermazione → cosa risulta dalle fonti. Ogni scheda cita almeno due testate diverse.</p>
       </div>
       <div class="check-list" id="factchecks">
         <p class="loading">Carico la rubrica…</p>
@@ -167,11 +166,11 @@
   <section class="section" id="cronologia">
     <div class="wrap">
       <div class="section-head">
-        <h2 class="section-title">Cronologia</h2>
-        <p class="section-note">Date e decisioni che servono per leggere le notizie di oggi.</p>
+        <h2 class="section-title" data-i18n="tl_title">Cronologia</h2>
+        <p class="section-note" data-i18n="tl_note">Date e decisioni che servono per leggere le notizie di oggi.</p>
       </div>
       <div class="timeline" id="timeline">
-        <p class="loading">Carico la cronologia…</p>
+        <p class="loading" data-i18n="tl_loading">Cronologia in preparazione.</p>
       </div>
     </div>
   </section>
@@ -179,11 +178,8 @@
   <section class="section" id="fonti">
     <div class="wrap">
       <div class="section-head">
-        <h2 class="section-title">Fonti</h2>
-        <p class="section-note">
-          Solo queste. Le testate con «feed attivo» vengono lette automaticamente; le altre restano
-          come fonti di consultazione e verifica.
-        </p>
+        <h2 class="section-title" data-i18n="src_title">Fonti</h2>
+        <p class="section-note" data-i18n="src_note">Solo queste. Le testate con «feed attivo» vengono lette automaticamente; le altre restano fonti di consultazione.</p>
       </div>
       <ul class="source-grid" id="sources">
         <li class="loading">Carico le fonti…</li>
@@ -197,26 +193,26 @@
   <div class="wrap footer-inner">
     <div class="footer-col">
       <p class="footer-brand">Anguria</p>
-      <p class="footer-small">Progetto editoriale indipendente, senza pubblicità e senza finanziamenti. Linea pro-Palestina, critica verso il governo israeliano e le sue decisioni, sulla base di fonti documentate.</p>
+      <p class="footer-small" data-i18n="foot_about">Progetto editoriale indipendente, senza pubblicità e senza finanziamenti.</p>
     </div>
     <div class="footer-col">
-      <p class="footer-label">Ultimo aggiornamento</p>
+      <p class="footer-label" data-i18n="foot_update">Ultimo aggiornamento</p>
       <p class="footer-value" id="footer-update">—</p>
-      <p class="footer-label">Prossimo controllo</p>
-      <p class="footer-small">Ogni 20 minuti, in automatico.</p>
+      <p class="footer-label" data-i18n="foot_next">Prossimo controllo</p>
+      <p class="footer-small" data-i18n="foot_next_val">Ogni 20 minuti, in automatico.</p>
     </div>
     <div class="footer-col">
-      <p class="footer-label">Nota sull'IA</p>
-      <p class="footer-small">I riassunti sono generati con intelligenza artificiale a partire dagli articoli delle fonti elencate. Il link all'originale è su ogni notizia: verificalo sempre.</p>
+      <p class="footer-label" data-i18n="foot_ai_label">Nota sull'IA</p>
+      <p class="footer-small" data-i18n="foot_ai_text">Riassunti e traduzioni sono generati con intelligenza artificiale. Verifica sempre l'articolo originale.</p>
     </div>
   </div>
   <div class="wrap footer-bottom">
-    <p class="footer-small">Titoli e riassunti sono redatti per Anguria. I contenuti degli articoli appartengono alle rispettive testate.</p>
+    <p class="footer-small" data-i18n="foot_rights">Titoli e riassunti sono redatti per Anguria. I contenuti degli articoli appartengono alle rispettive testate.</p>
   </div>
 </footer>
 
 <noscript>
-  <div class="wrap"><p class="loading">Questo sito carica le notizie da un file JSON: serve JavaScript attivo. Puoi comunque leggere le fonti elencate nella sezione «Fonti».</p></div>
+  <div class="wrap"><p class="loading">Questo sito carica le notizie da un file JSON: serve JavaScript attivo.</p></div>
 </noscript>
 
 <script src="assets/js/app.js" defer></script>

@@ -36,7 +36,7 @@ self.addEventListener('fetch', (event) => {
   if (url.origin !== self.location.origin) return;
 
   // I dati cambiano ogni 20 minuti: prima la rete, poi la cache.
-  if (url.pathname.indexOf('/data/') !== -1) {
+  if (url.pathname.indexOf('/data/') !== -1 || url.pathname.indexOf('/assets/i18n/') !== -1) {
     event.respondWith(
       fetch(request, { cache: 'no-store' })
         .then((response) => {

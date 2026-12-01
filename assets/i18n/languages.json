@@ -1,0 +1,16 @@
+[
+  { "code": "it", "name": "Italiano", "prompt": "Italian", "dir": "ltr" },
+  { "code": "en", "name": "English", "prompt": "English", "dir": "ltr" },
+  { "code": "ar", "name": "العربية", "prompt": "Arabic", "dir": "rtl" },
+  { "code": "fr", "name": "Français", "prompt": "French", "dir": "ltr" },
+  { "code": "es", "name": "Español", "prompt": "Spanish", "dir": "ltr" },
+  { "code": "de", "name": "Deutsch", "prompt": "German", "dir": "ltr" },
+  { "code": "pt", "name": "Português", "prompt": "Portuguese", "dir": "ltr" },
+  { "code": "tr", "name": "Türkçe", "prompt": "Turkish", "dir": "ltr" },
+  { "code": "ru", "name": "Русский", "prompt": "Russian", "dir": "ltr" },
+  { "code": "zh", "name": "中文", "prompt": "Simplified Chinese", "dir": "ltr" },
+  { "code": "hi", "name": "हिन्दी", "prompt": "Hindi", "dir": "ltr" },
+  { "code": "ur", "name": "اردو", "prompt": "Urdu", "dir": "rtl" },
+  { "code": "fa", "name": "فارسی", "prompt": "Persian (Farsi)", "dir": "rtl" },
+  { "code": "he", "name": "עברית", "prompt": "Hebrew", "dir": "rtl" }
+]
