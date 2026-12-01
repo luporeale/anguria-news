@@ -111,20 +111,64 @@ export function decodeEntities(input) {
     });
 }
 
+// Rimuove i tag rispettando le virgolette: dentro un attributo possono comparire
+// "<" e ">" (es. data-image-caption="&lt;p&gt;...&lt;/p&gt;") e un semplice /<[^>]*>/
+// lascerebbe a schermo pezzi di HTML.
+export function stripTags(input) {
+  const text = String(input || '');
+  let out = '';
+  let i = 0;
+  while (i < text.length) {
+    const ch = text[i];
+    if (ch !== '<') {
+      out += ch;
+      i += 1;
+      continue;
+    }
+    // cerca la fine del tag, senza fermarsi sui ">" dentro le virgolette
+    let j = i + 1;
+    let quote = '';
+    let closed = false;
+    const limit = Math.min(text.length, i + 4000);
+    while (j < limit) {
+      const c = text[j];
+      if (quote) {
+        if (c === quote) quote = '';
+      } else if (c === '"' || c === "'") {
+        quote = c;
+      } else if (c === '>') {
+        closed = true;
+        break;
+      }
+      j += 1;
+    }
+    if (!closed) {
+      // non è un tag: è un "<" qualsiasi, lo teniamo
+      out += ch;
+      i += 1;
+      continue;
+    }
+    out += ' ';
+    i = j + 1;
+  }
+  return out;
+}
+
 export function stripHtml(html) {
   let out = String(html || '');
   out = out.replace(/<(script|style)\b[\s\S]*?<\/\1>/gi, ' ');
   out = out.replace(/<!--[\s\S]*?-->/g, ' ');
+  out = stripTags(out);
   out = out.replace(/<br\s*\/?>/gi, ' ');
-  out = out.replace(/<\/(p|div|li|h[1-6])>/gi, ' ');
-  out = out.replace(/<[^>]*>/g, ' ');
   return out.replace(/\s+/g, ' ').trim();
 }
 
-// Decodifica prima e ripulisce dopo: molti feed incapsulano l'HTML come testo
-// (es. `&lt;p&gt;`), quindi l'ordine conta.
+// Decodifica e ripulisce in due passaggi: molti feed incapsulano l'HTML come
+// testo (`&lt;p&gt;`), quindi dopo la decodifica possono comparire nuovi tag.
 export function cleanText(html) {
-  return stripHtml(decodeEntities(String(html || ''))).replace(/\s+/g, ' ').trim();
+  let text = stripTags(decodeEntities(String(html || '')));
+  text = stripTags(decodeEntities(text));
+  return text.replace(/\s+/g, ' ').trim();
 }
 
 export function truncate(text, max) {

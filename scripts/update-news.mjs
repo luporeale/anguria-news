@@ -377,6 +377,17 @@ async function main() {
   const feedSources = sources.filter((source) => source.feed);
   const previousItems = Array.isArray(news.items) ? news.items : [];
 
+  // Ripulisce eventuali residui di HTML finiti nei testi (alcuni feed sono molto
+  // sporchi): vale anche per le notizie già pubblicate.
+  for (const item of previousItems) {
+    if (typeof item.excerpt === 'string' && item.excerpt) {
+      item.excerpt = truncate(cleanText(item.excerpt), 300);
+    }
+    if (item.ai === false && typeof item.summary === 'string') {
+      item.summary = truncate(cleanText(item.summary), 300);
+    }
+  }
+
   const today = now.slice(0, 10);
   if (state.day !== today) {
     state.day = today;

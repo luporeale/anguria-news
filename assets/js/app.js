@@ -174,11 +174,12 @@
 
   function animateCount(el, target) {
     target = Number(target) || 0;
-    // Il valore finale viene scritto subito: se requestAnimationFrame non parte
+    // Il valore finale viene scritto subito: se i frame non arrivano
     // (scheda in background, risparmio energetico) il numero resta corretto.
     el.textContent = String(target);
     el.setAttribute('data-count', String(target));
-    if (reduceMotion) return;
+    if (reduceMotion || document.hidden) return;
+
     var dur = 900;
     var t0 = null;
     function step(t) {
@@ -191,6 +192,11 @@
     }
     el.textContent = '0';
     requestAnimationFrame(step);
+
+    // Rete di sicurezza: comunque vada, dopo un secondo e mezzo il numero è giusto.
+    window.setTimeout(function () {
+      el.textContent = String(target);
+    }, 1500);
   }
 
   /* ---------- Filtri ---------- */
