@@ -1,12 +1,12 @@
 {
   "meta": {
     "site": "Anguria",
-    "updatedAt": "2026-12-01T07:59:02.463Z",
-    "lastCheck": "2026-12-01T07:38:29.699Z",
-    "lastUpdate": "2026-12-01T07:38:29.699Z",
+    "updatedAt": "2026-12-01T09:27:01.500Z",
+    "lastCheck": "2026-12-01T09:27:01.500Z",
+    "lastUpdate": "2026-12-01T09:27:01.500Z",
     "aiEnabled": false,
     "model": "gemini-2.5-flash-lite",
-    "totalItems": 47,
+    "totalItems": 51,
     "categories": [
       "Gaza",
       "Cisgiordania",
@@ -21,7 +21,7 @@
         "name": "Al Jazeera English",
         "ok": true,
         "received": 25,
-        "kept": 3,
+        "kept": 4,
         "error": null
       },
       {
@@ -37,7 +37,7 @@
         "name": "Middle East Monitor",
         "ok": true,
         "received": 50,
-        "kept": 23,
+        "kept": 24,
         "error": null
       },
       {
@@ -45,7 +45,7 @@
         "name": "Anadolu Agency",
         "ok": true,
         "received": 30,
-        "kept": 5,
+        "kept": 6,
         "error": null
       },
       {
@@ -75,6 +75,70 @@
     ]
   },
   "items": [
+    {
+      "id": "16aa1a050375",
+      "title": "Israel’s Eisenkot calls church attacks in West Bank 'acts of terrorism that inflame the region'",
+      "summary": "Premier-designate Gadi Eisenkot condemns arson, vandalism targeting Christian sites, urges security establishment to ‘restore order’",
+      "original_title": "Israel’s Eisenkot calls church attacks in West Bank 'acts of terrorism that inflame the region'",
+      "source_id": "anadolu",
+      "source": "Anadolu Agency",
+      "url": "https://www.aa.com.tr/en/middle-east/israel-s-eisenkot-calls-church-attacks-in-west-bank-acts-of-terrorism-that-inflame-the-region/4143741",
+      "published": "2026-12-01T09:25:07.000Z",
+      "category": "Cisgiordania",
+      "tags": [],
+      "importance": 3,
+      "ai": false,
+      "kind": "notizia",
+      "excerpt": "Premier-designate Gadi Eisenkot condemns arson, vandalism targeting Christian sites, urges security establishment to ‘restore order’"
+    },
+    {
+      "id": "2e5caa3c4542",
+      "title": "Why Russia and China’s Eyes Are Not on Palestine",
+      "summary": "Every year, the International Day of Solidarity with the Palestinian People produces a familiar ritual: statements of support from capitals across the world. Few, however, illustrate the gap between rhetoric and reality more clearly than the messages issued by Russia and China. Both powers have…",
+      "original_title": "Why Russia and China’s Eyes Are Not on Palestine",
+      "source_id": "memo",
+      "source": "Middle East Monitor",
+      "url": "https://www.middleeastmonitor.com/20261201-why-russia-and-chinas-eyes-are-not-on-palestine",
+      "published": "2026-12-01T09:19:25.000Z",
+      "category": "Diritti umani",
+      "tags": [],
+      "importance": 3,
+      "ai": false,
+      "kind": "notizia",
+      "excerpt": "Every year, the International Day of Solidarity with the Palestinian People produces a familiar ritual: statements of support from capitals across the world. Few, however, illustrate the gap between rhetoric and reality more clearly than the messages issued by Russia and China. Both powers have…"
+    },
+    {
+      "id": "00bef7ab3038",
+      "title": "US ambassador calls for arrest of Israeli ‘terrorists’ behind church attacks in West Bank",
+      "summary": "‘Attacks last nite on 2 churches in Taybeh and Aboud by Israeli terrorists cannot go unanswered,’ says Mike Huckabee",
+      "original_title": "US ambassador calls for arrest of Israeli ‘terrorists’ behind church attacks in West Bank",
+      "source_id": "anadolu",
+      "source": "Anadolu Agency",
+      "url": "https://www.aa.com.tr/en/middle-east/us-ambassador-calls-for-arrest-of-israeli-terrorists-behind-church-attacks-in-west-bank/4143707",
+      "published": "2026-12-01T09:08:28.000Z",
+      "category": "Cisgiordania",
+      "tags": [],
+      "importance": 3,
+      "ai": false,
+      "kind": "notizia",
+      "excerpt": "‘Attacks last nite on 2 churches in Taybeh and Aboud by Israeli terrorists cannot go unanswered,’ says Mike Huckabee"
+    },
+    {
+      "id": "576f50f3dc9f",
+      "title": "What does Spain’s shift to the right mean for the pro-Palestine movement?",
+      "summary": "A change in Spain's government policy on Palestine could be a challenge. But it could also present an opportunity.",
+      "original_title": "What does Spain’s shift to the right mean for the pro-Palestine movement?",
+      "source_id": "aljazeera-en",
+      "source": "Al Jazeera English",
+      "url": "https://www.aljazeera.com/opinions/2026/12/1/what-does-spains-shift-to-the-right-mean-for-the-pro-palestine-movement",
+      "published": "2026-12-01T08:58:38.000Z",
+      "category": "Diritti umani",
+      "tags": [],
+      "importance": 3,
+      "ai": false,
+      "kind": "notizia",
+      "excerpt": "A change in Spain's government policy on Palestine could be a challenge. But it could also present an opportunity."
+    },
     {
       "id": "63e3ab7ae18f",
       "title": "Israeli occupiers set fire to church, vehicles in West Bank attacks",
