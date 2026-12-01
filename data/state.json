@@ -1,15 +1,6 @@
 {
-  "day": "2026-11-30",
+  "day": "2026-12-01",
   "calls": 0,
   "lastFactcheckAt": null,
-  "pending": [
-    {
-      "sourceId": "mondoweiss",
-      "sourceName": "Mondoweiss",
-      "url": "https://mondoweiss.net/2026/11/why-the-uk-jewish-network-for-palestine-is-applying-for-the-de-proscription-of-hamas",
-      "title": "Why the UK Jewish Network for Palestine is applying for the de-proscription of Hamas",
-      "excerpt": "Allegations of ‘terrorism’ have been one of the main weapons used by British and Western governments to attack Palestine solidarity, resistance, and liberation movements. This is true of the UK case against Hamas, and we must challenge it.",
-      "published": "2026-11-28T14:00:00.000Z"
-    }
-  ]
+  "pending": []
 }
