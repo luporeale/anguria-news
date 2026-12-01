@@ -4,6 +4,116 @@
   "lastFactcheckAt": null,
   "pending": [
     {
+      "sourceId": "anadolu",
+      "sourceName": "Anadolu Agency",
+      "url": "https://www.aa.com.tr/en/middle-east/-explainer-a-path-to-peace-or-prolonged-occupation-what-foreign-troops-could-mean-for-gaza/4144254",
+      "title": "EXPLAINER – A path to peace or prolonged occupation? What foreign troops could mean for Gaza",
+      "excerpt": "Israel approves initial deployment of US-backed force, limiting its mission to disarming Hamas despite broader UN mandate",
+      "published": "2026-12-01T14:28:55.000Z",
+      "image": "",
+      "author": "",
+      "backfill": true
+    },
+    {
+      "sourceId": "mee",
+      "sourceName": "Middle East Eye",
+      "url": "https://www.middleeasteye.net/opinion/how-ai-limits-what-we-can-say-about-palestine",
+      "title": "How AI limits what we can say about Palestine",
+      "excerpt": "How AI limits what we can say about Palestine Submitted by Shereen Fernandez on Tue, 12/01/2026 - 05:08 As Big Tech hands content moderation to machines built on the ideologies of their makers, speech on Gaza is erased and Islamophobia is embedded in everyday tools Activists hold a banner bearing…",
+      "published": "2026-12-01T14:28:28.000Z",
+      "image": "",
+      "author": "",
+      "backfill": true
+    },
+    {
+      "sourceId": "anadolu",
+      "sourceName": "Anadolu Agency",
+      "url": "https://www.aa.com.tr/en/middle-east/-israel-transfers-palestinian-prisoner-to-new-death-row-wing-with-red-uniforms/4144242",
+      "title": "Israel transfers Palestinian prisoner to new ‘death row’ wing with red uniforms",
+      "excerpt": "Military prosecutors seek death penalty for Qadri Samara, who has yet to be sentenced",
+      "published": "2026-12-01T14:21:39.000Z",
+      "image": "",
+      "author": "",
+      "backfill": true
+    },
+    {
+      "sourceId": "anadolu",
+      "sourceName": "Anadolu Agency",
+      "url": "https://www.aa.com.tr/en/middle-east/-qatar-says-continuing-mediation-efforts-to-revive-stalled-talks-between-us-iran/4144231",
+      "title": "Qatar says continuing mediation efforts to revive stalled talks between US, Iran",
+      "excerpt": "Doha calls for pressure on Israel to fulfill its commitments under 2nd phase of Gaza ceasefire deal",
+      "published": "2026-12-01T14:14:14.000Z",
+      "image": "",
+      "author": "",
+      "backfill": true
+    },
+    {
+      "sourceId": "memo",
+      "sourceName": "Middle East Monitor",
+      "url": "https://www.middleeastmonitor.com/20261201-al-hayya-calls-for-stronger-international-advocacy-says-israeli-threats-and-assassinations-will-not-deter-palestinian-struggle",
+      "title": "Al-Hayya calls for stronger international advocacy, says Israeli threats and assassinations will not deter Palestinian struggle",
+      "excerpt": "Khalil al-Hayya, head of Hamas’s Political Bureau, on Monday called for the establishment of an effective international political, legal and media front to strengthen support for the Palestinian cause across political and diplomatic arenas. Speaking at the Ruwwad (Pioneers) conference, Al-Hayya…",
+      "published": "2026-12-01T14:10:30.000Z",
+      "image": "",
+      "author": "",
+      "backfill": true
+    },
+    {
+      "sourceId": "mee",
+      "sourceName": "Middle East Eye",
+      "url": "https://www.middleeasteye.net/news/us-rights-group-asks-icc-prosecute-trump-and-rubio-over-israeli-crimes-and-sanctions",
+      "title": "US group urges ICC to seek Trump and Rubio arrest warrants over Israel's crimes and court sanctions",
+      "excerpt": "US group urges ICC to seek Trump and Rubio arrest warrants over Israel's crimes and court sanctions Submitted by Sondos Asem on Tue, 12/01/2026 - 14:00 Dawn alleges that US support enabled Israel's crimes in Palestine and that sanctions on ICC officials amount to offences against court US President…",
+      "published": "2026-12-01T14:03:17.000Z",
+      "image": "",
+      "author": "",
+      "backfill": true
+    },
+    {
+      "sourceId": "mondoweiss",
+      "sourceName": "Mondoweiss",
+      "url": "https://mondoweiss.net/2026/12/how-the-machine-tested-on-palestinians-is-now-being-turned-on-americas-immigrants",
+      "title": "How the machine tested on Palestinians is now being turned on America’s immigrants",
+      "excerpt": "A new report documents how the tools ICE now uses to surveil, detain, and warehouse immigrants were originally developed to target Muslims after 9/11.",
+      "published": "2026-12-01T14:00:00.000Z",
+      "image": "",
+      "author": "",
+      "backfill": true
+    },
+    {
+      "sourceId": "aljazeera-en",
+      "sourceName": "Al Jazeera English",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/1/what-palestinians-in-gaza-say-about-the-stabilisation-force",
+      "title": "What Palestinians in Gaza say about the ‘stabilisation’ force",
+      "excerpt": "Al Jazeera asked Palestinians in Gaza what they think about the proposed deployment of foreign troops.",
+      "published": "2026-12-01T13:42:27.000Z",
+      "image": "",
+      "author": "",
+      "backfill": true
+    },
+    {
+      "sourceId": "anadolu",
+      "sourceName": "Anadolu Agency",
+      "url": "https://www.aa.com.tr/en/europe/-french-presidential-candidate-urges-support-for-palestinian-christians-after-israeli-occupier-attacks/4144162",
+      "title": "French presidential candidate urges support for Palestinian Christians after Israeli occupier attacks",
+      "excerpt": "Jean-Luc Melenchon accuses France’s political right of hypocrisy over silence on attacks on Christian places of worship",
+      "published": "2026-12-01T13:35:02.000Z",
+      "image": "",
+      "author": "",
+      "backfill": true
+    },
+    {
+      "sourceId": "anadolu",
+      "sourceName": "Anadolu Agency",
+      "url": "https://www.aa.com.tr/en/world/4-palestinians-killed-in-fresh-israeli-attacks-in-gaza-amid-ceasefire-violations/4144152",
+      "title": "4 Palestinians killed in fresh Israeli attacks in Gaza amid ceasefire violations",
+      "excerpt": "At least 1,727 Palestinians killed, 6,230 injured by Israeli fire since ceasefire, according to Gaza’s Health Ministry",
+      "published": "2026-12-01T13:21:30.000Z",
+      "image": "",
+      "author": "",
+      "backfill": true
+    },
+    {
       "sourceId": "aljazeera-en",
       "sourceName": "Al Jazeera English",
       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/1/a-tent-in-gaza-offers-children-with-autism-a-space-to-learn-and-connect",
@@ -619,6 +729,106 @@
       "author": "Tareq S. Hajjaj"
     },
     {
+      "sourceId": "anadolu",
+      "sourceName": "Anadolu Agency",
+      "url": "https://www.aa.com.tr/en/americas/us-does-not-want-occupied-west-bank-to-become-another-regional-flashpoint-rubio/4144594",
+      "title": "US does not want occupied West Bank to become another regional flashpoint: Rubio",
+      "excerpt": "Top US diplomat says Washington has raised concerns with Tel Aviv following attacks by Israeli occupiers on Christian religious sites in region",
+      "published": "2026-12-01T19:40:10.000Z",
+      "image": "",
+      "author": ""
+    },
+    {
+      "sourceId": "memo",
+      "sourceName": "Middle East Monitor",
+      "url": "https://www.middleeastmonitor.com/20261201-jerusalem-church-leaders-urge-global-action-after-israeli-occupiers-attack-churches-in-west-bank",
+      "title": "Jerusalem church leaders urge global action after Israeli occupiers attack churches in West Bank",
+      "excerpt": "The patriarchs and heads of churches in Jerusalem called on the international community Tuesday to protect Christian places of worship in the occupied West Bank and hold those responsible accountable after Israeli occupiers attacked two churches and a monastery, Anadolu reports. In a joint statement, the church leaders said they had learned “with outrage and horror” of the early morning attacks, which they described as part of a “mounting wave of coordinated settler violence and lawlessness across the West Bank.” The leaders said the attackers tried to set fire to the Latin parish church in Aboud, northwest of Ramallah, spray-painted its walls and torched the parish priest’s car. In Taybeh, east of Ramallah, attackers set fire to St. George’s Melkite […]",
+      "published": "2026-12-01T19:24:28.000Z",
+      "image": "https://www.middleeastmonitor.com/wp-content/uploads/2026/12/AA-20261201-43229895-43229881-ISRAELI_SETTLERS_SET_FIRE_TO_A_CHURCH_IN_THE_WEST_BANK-1-1.jpg",
+      "author": "EditorMehdi"
+    },
+    {
+      "sourceId": "memo",
+      "sourceName": "Middle East Monitor",
+      "url": "https://www.middleeastmonitor.com/20261201-un-regrets-costa-ricas-decision-to-deny-entry-to-special-rapporteur-francesca-albanese",
+      "title": "UN regrets Costa Rica’s decision to deny entry to special rapporteur Francesca Albanese",
+      "excerpt": "The UN on Tuesday expressed regret over Costa Rica’s decision to deny entry to Francesca Albanese, the UN special rapporteur on the occupied Palestinian territory, as well as the authorities’ handling of the incident, Anadolu reports. Responding to a question about reports that Albanese was held at an airport in San Jose for 50 hours and prevented from attending a university ceremony to receive an honorary degree, UN spokesperson Stephane Dujarric pointed to an earlier statement by the UN human rights chief. “Obviously, every country has a right to control its borders, but we regret the decision by Costa Rica to deny her entry,” Dujarric told reporters. Asked about alleged terrorism-related grounds for the decision, Dujarric reiterated the world body’s […]",
+      "published": "2026-12-01T19:22:42.000Z",
+      "image": "https://www.middleeastmonitor.com/wp-content/uploads/2026/11/AA-20261128-43210484-43210473-UN_SPECIAL_RAPPORTEUR_FRANCESCA_ALBANESE_ARRIVES_AT_MEXICO_CITY_INTERNATIONAL_AIRPORT.jpg",
+      "author": "EditorMehdi"
+    },
+    {
+      "sourceId": "memo",
+      "sourceName": "Middle East Monitor",
+      "url": "https://www.middleeastmonitor.com/20261201-switzerland-condemns-all-forms-of-violence-in-occupied-west-bank-after-israeli-attacks-on-churches",
+      "title": "Switzerland condemns ‘all forms’ of violence in occupied West Bank after Israeli attacks on churches",
+      "excerpt": "Switzerland on Tuesday condemned “all forms” of Israeli occupier violence following overnight attacks targeting two churches and a monastery in the occupied West Bank, calling for accountability, Anadolu reports. “Switzerland condemns all forms of violence in the occupied West Bank and is deeply concerned by persistent settler violence, including the recent attacks on Christian places of worship,” the Swiss Foreign Ministry said on the US social media platform X. It called on Israeli authorities to “prevent further violence and hold those responsible accountable.” The statement followed overnight attacks by Israeli occupiers on two churches and a monastery in the occupied West Bank. Local sources told Anadolu that occupiers set fire to a Catholic church in Taybeh, a predominantly Christian town […]",
+      "published": "2026-12-01T19:11:05.000Z",
+      "image": "https://www.middleeastmonitor.com/wp-content/uploads/2026/12/AA-20261201-43233699-43233685-ILLEGAL_ISRAELI_SETTLERS_SET_FIRE_TO_A_CATHOLIC_CHURCH_IN_THE_WEST_BANK-1-1.jpg",
+      "author": "EditorMehdi"
+    },
+    {
+      "sourceId": "memo",
+      "sourceName": "Middle East Monitor",
+      "url": "https://www.middleeastmonitor.com/20261201-palestinians-cannot-celebrate-a-ceasefire-while-mourning-their-children-envoy-tells-un",
+      "title": "Palestinians ‘cannot celebrate a ceasefire while mourning their children,’ envoy tells UN",
+      "excerpt": "Palestine’s UN envoy said Tuesday that the question of Palestine is not an agenda item for his people but “the difference between life and death,” as the UN General Assembly convened to consider a draft resolution on the Palestinian question, Anadolu reports. “The peaceful settlement of the question of Palestine has been on the UN agenda since its inception, and you refer to that in your opening statement, but for the Palestinian people, it is not an item on an agenda,” Riyad Mansour told the assembly. The session comes amid continued Israeli attacks in the Gaza Strip and settlement expansion in the occupied West Bank. The resolution has not yet been put to a vote. “The world recognizes the state […]",
+      "published": "2026-12-01T19:05:14.000Z",
+      "image": "https://www.middleeastmonitor.com/wp-content/uploads/2026/11/AA-20261123-43161566-43161564-EXHIBITION_ON_GAZA_OPENS_AT_UN_HEADQUARTERS-1.jpg",
+      "author": "EditorMehdi"
+    },
+    {
+      "sourceId": "memo",
+      "sourceName": "Middle East Monitor",
+      "url": "https://www.middleeastmonitor.com/20261201-un-shocked-and-appalled-by-israeli-occupier-attacks-on-churches-in-west-bank",
+      "title": "UN ‘shocked and appalled’ by Israeli occupier attacks on churches in West Bank",
+      "excerpt": "The UN on Tuesday expressed outrage over attacks by Israeli occupiers on two churches and a monastery in the occupied West Bank, calling for a full investigation and accountability for the perpetrators, Anadolu reports. “We are, of course, shocked and appalled by attacks reportedly carried out by Israeli settlers on two churches and a monastery in the West Bank,” UN spokesperson Stephane Dujarric told reporters. “The secretary-general condemns all attacks against places of worship anywhere in the world. People of every faith must be able to worship without fear,” Dujarric said. He urged the attacks to be fully investigated and the perpetrators held to account. Turning to the situation in the Gaza Strip, Dujarric said the UN and its humanitarian […]",
+      "published": "2026-12-01T18:56:27.000Z",
+      "image": "https://www.middleeastmonitor.com/wp-content/uploads/2026/11/AA-20260917-42490221-42490204-UN_SECRETARYGENERAL_ANTONIO_GUTERRES_HOLDS_PRESS_BRIEFING_AHEAD_OF_UN_GENERAL_ASSEMBLY.jpg",
+      "author": "EditorMehdi"
+    },
+    {
+      "sourceId": "aljazeera-en",
+      "sourceName": "Al Jazeera English",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/1/pastors-defiant-message-after-israeli-settlers-attack-his-church",
+      "title": "Pastor’s defiant message after Israeli settlers attack his church",
+      "excerpt": "Israeli settler group ‘Hilltop Youth’ set fire to a Palestinian church. The pastor spoke to Al Jazeera about the attack.",
+      "published": "2026-12-01T18:16:19.000Z",
+      "image": "",
+      "author": ""
+    },
+    {
+      "sourceId": "anadolu",
+      "sourceName": "Anadolu Agency",
+      "url": "https://www.aa.com.tr/en/middle-east/priests-against-genocide-condemns-attacks-on-christian-churches-in-occupied-west-bank/4144509",
+      "title": "'Priests Against Genocide' condemns attacks on Christian churches in occupied West Bank",
+      "excerpt": "Group says attacks not isolated incidents but part of an ongoing campaign of violence against Palestinians, including both Christians and Muslims",
+      "published": "2026-12-01T18:09:42.000Z",
+      "image": "",
+      "author": ""
+    },
+    {
+      "sourceId": "aljazeera-en",
+      "sourceName": "Al Jazeera English",
+      "url": "https://www.aljazeera.com/news/2026/12/1/israeli-attacks-kill-five-in-gaza-as-uk-urges-entry-of-more-aid",
+      "title": "Israeli attacks kill four in Gaza as UK urges entry of more aid",
+      "excerpt": "UK foreign secretary urges Israel to lift aid restrictions, citing 'avoidable' humanitarian crisis in Gaza.",
+      "published": "2026-12-01T18:07:44.000Z",
+      "image": "",
+      "author": ""
+    },
+    {
+      "sourceId": "anadolu",
+      "sourceName": "Anadolu Agency",
+      "url": "https://www.aa.com.tr/en/europe/france-strongly-condemns-attacks-on-west-bank-churches/4144500",
+      "title": "France 'strongly' condemns attacks on West Bank churches",
+      "excerpt": "'Israeli authorities must take all necessary measures to put an end to this criminal violence,' Foreign Ministry says",
+      "published": "2026-12-01T18:01:30.000Z",
+      "image": "",
+      "author": ""
+    },
+    {
       "sourceId": "memo",
       "sourceName": "Middle East Monitor",
       "url": "https://www.middleeastmonitor.com/20261201-7-european-countries-pledge-17-4m-to-evacuate-gaza-children-for-medical-care",
@@ -721,116 +931,6 @@
       "title": "Israeli settler attacks on churches in the West Bank: What we know",
       "excerpt": "US ambassador condemns settler attacks on churches as terrorism, as Israeli pogroms continue unabated.",
       "published": "2026-12-01T14:52:25.000Z",
-      "image": "",
-      "author": "",
-      "backfill": true
-    },
-    {
-      "sourceId": "anadolu",
-      "sourceName": "Anadolu Agency",
-      "url": "https://www.aa.com.tr/en/middle-east/-explainer-a-path-to-peace-or-prolonged-occupation-what-foreign-troops-could-mean-for-gaza/4144254",
-      "title": "EXPLAINER – A path to peace or prolonged occupation? What foreign troops could mean for Gaza",
-      "excerpt": "Israel approves initial deployment of US-backed force, limiting its mission to disarming Hamas despite broader UN mandate",
-      "published": "2026-12-01T14:28:55.000Z",
-      "image": "",
-      "author": "",
-      "backfill": true
-    },
-    {
-      "sourceId": "mee",
-      "sourceName": "Middle East Eye",
-      "url": "https://www.middleeasteye.net/opinion/how-ai-limits-what-we-can-say-about-palestine",
-      "title": "How AI limits what we can say about Palestine",
-      "excerpt": "How AI limits what we can say about Palestine Submitted by Shereen Fernandez on Tue, 12/01/2026 - 05:08 As Big Tech hands content moderation to machines built on the ideologies of their makers, speech on Gaza is erased and Islamophobia is embedded in everyday tools Activists hold a banner bearing…",
-      "published": "2026-12-01T14:28:28.000Z",
-      "image": "",
-      "author": "",
-      "backfill": true
-    },
-    {
-      "sourceId": "anadolu",
-      "sourceName": "Anadolu Agency",
-      "url": "https://www.aa.com.tr/en/middle-east/-israel-transfers-palestinian-prisoner-to-new-death-row-wing-with-red-uniforms/4144242",
-      "title": "Israel transfers Palestinian prisoner to new ‘death row’ wing with red uniforms",
-      "excerpt": "Military prosecutors seek death penalty for Qadri Samara, who has yet to be sentenced",
-      "published": "2026-12-01T14:21:39.000Z",
-      "image": "",
-      "author": "",
-      "backfill": true
-    },
-    {
-      "sourceId": "anadolu",
-      "sourceName": "Anadolu Agency",
-      "url": "https://www.aa.com.tr/en/middle-east/-qatar-says-continuing-mediation-efforts-to-revive-stalled-talks-between-us-iran/4144231",
-      "title": "Qatar says continuing mediation efforts to revive stalled talks between US, Iran",
-      "excerpt": "Doha calls for pressure on Israel to fulfill its commitments under 2nd phase of Gaza ceasefire deal",
-      "published": "2026-12-01T14:14:14.000Z",
-      "image": "",
-      "author": "",
-      "backfill": true
-    },
-    {
-      "sourceId": "memo",
-      "sourceName": "Middle East Monitor",
-      "url": "https://www.middleeastmonitor.com/20261201-al-hayya-calls-for-stronger-international-advocacy-says-israeli-threats-and-assassinations-will-not-deter-palestinian-struggle",
-      "title": "Al-Hayya calls for stronger international advocacy, says Israeli threats and assassinations will not deter Palestinian struggle",
-      "excerpt": "Khalil al-Hayya, head of Hamas’s Political Bureau, on Monday called for the establishment of an effective international political, legal and media front to strengthen support for the Palestinian cause across political and diplomatic arenas. Speaking at the Ruwwad (Pioneers) conference, Al-Hayya…",
-      "published": "2026-12-01T14:10:30.000Z",
-      "image": "",
-      "author": "",
-      "backfill": true
-    },
-    {
-      "sourceId": "mee",
-      "sourceName": "Middle East Eye",
-      "url": "https://www.middleeasteye.net/news/us-rights-group-asks-icc-prosecute-trump-and-rubio-over-israeli-crimes-and-sanctions",
-      "title": "US group urges ICC to seek Trump and Rubio arrest warrants over Israel's crimes and court sanctions",
-      "excerpt": "US group urges ICC to seek Trump and Rubio arrest warrants over Israel's crimes and court sanctions Submitted by Sondos Asem on Tue, 12/01/2026 - 14:00 Dawn alleges that US support enabled Israel's crimes in Palestine and that sanctions on ICC officials amount to offences against court US President…",
-      "published": "2026-12-01T14:03:17.000Z",
-      "image": "",
-      "author": "",
-      "backfill": true
-    },
-    {
-      "sourceId": "mondoweiss",
-      "sourceName": "Mondoweiss",
-      "url": "https://mondoweiss.net/2026/12/how-the-machine-tested-on-palestinians-is-now-being-turned-on-americas-immigrants",
-      "title": "How the machine tested on Palestinians is now being turned on America’s immigrants",
-      "excerpt": "A new report documents how the tools ICE now uses to surveil, detain, and warehouse immigrants were originally developed to target Muslims after 9/11.",
-      "published": "2026-12-01T14:00:00.000Z",
-      "image": "",
-      "author": "",
-      "backfill": true
-    },
-    {
-      "sourceId": "aljazeera-en",
-      "sourceName": "Al Jazeera English",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/1/what-palestinians-in-gaza-say-about-the-stabilisation-force",
-      "title": "What Palestinians in Gaza say about the ‘stabilisation’ force",
-      "excerpt": "Al Jazeera asked Palestinians in Gaza what they think about the proposed deployment of foreign troops.",
-      "published": "2026-12-01T13:42:27.000Z",
-      "image": "",
-      "author": "",
-      "backfill": true
-    },
-    {
-      "sourceId": "anadolu",
-      "sourceName": "Anadolu Agency",
-      "url": "https://www.aa.com.tr/en/europe/-french-presidential-candidate-urges-support-for-palestinian-christians-after-israeli-occupier-attacks/4144162",
-      "title": "French presidential candidate urges support for Palestinian Christians after Israeli occupier attacks",
-      "excerpt": "Jean-Luc Melenchon accuses France’s political right of hypocrisy over silence on attacks on Christian places of worship",
-      "published": "2026-12-01T13:35:02.000Z",
-      "image": "",
-      "author": "",
-      "backfill": true
-    },
-    {
-      "sourceId": "anadolu",
-      "sourceName": "Anadolu Agency",
-      "url": "https://www.aa.com.tr/en/world/4-palestinians-killed-in-fresh-israeli-attacks-in-gaza-amid-ceasefire-violations/4144152",
-      "title": "4 Palestinians killed in fresh Israeli attacks in Gaza amid ceasefire violations",
-      "excerpt": "At least 1,727 Palestinians killed, 6,230 injured by Israeli fire since ceasefire, according to Gaza’s Health Ministry",
-      "published": "2026-12-01T13:21:30.000Z",
       "image": "",
       "author": "",
       "backfill": true
