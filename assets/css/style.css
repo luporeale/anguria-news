@@ -294,6 +294,9 @@ select {
 .ticker-viewport {
   flex: 1;
   overflow: hidden;
+  /* Il nastro scorre sempre verso sinistra, anche nelle lingue RTL:
+     altrimenti il contenuto finisce fuori dallo spazio visibile. */
+  direction: ltr;
   mask-image: linear-gradient(90deg, transparent, #000 4%, #000 96%, transparent);
 }
 
@@ -303,6 +306,7 @@ select {
   gap: 0;
   width: max-content;
   padding: 0.42rem 0;
+  direction: ltr;
   animation: marquee 60s linear infinite;
 }
 
@@ -320,6 +324,8 @@ select {
   color: var(--text-soft);
   white-space: nowrap;
   text-decoration: none;
+  /* ogni titolo segue la direzione della propria lingua */
+  unicode-bidi: plaintext;
 }
 
 .ticker-item strong {
@@ -1391,4 +1397,36 @@ html[lang='ru'] :is(h1, h2, .brand-name, .footer-brand, .stat-value, .tl-year, .
     border-left: 0;
     border-inline-start: 1px solid var(--rule);
   }
+}
+
+
+/* Menu a tendina con una freccia nostra: quella di sistema su iOS si vede male. */
+.lang-select,
+.sort-field select {
+  appearance: none;
+  -webkit-appearance: none;
+  background-image: url("data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 8'%3E%3Cpath d='M1 1.5 6 6.5l5-5' fill='none' stroke='%23888f8a' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 0.55rem center;
+  background-size: 9px 6px;
+  padding-right: 1.5rem;
+}
+
+html[dir='rtl'] .lang-select,
+html[dir='rtl'] .sort-field select {
+  background-position: left 0.55rem center;
+  padding-right: 0.6rem;
+  padding-left: 1.5rem;
+}
+
+.lang-select,
+.lang-select option,
+.sort-field select,
+.sort-field select option {
+  color: var(--text);
+}
+
+.lang-select,
+.sort-field select {
+  color: var(--text-soft);
 }

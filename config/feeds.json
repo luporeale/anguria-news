@@ -33,8 +33,7 @@
       "kind": "testata",
       "lang": "en",
       "site": "https://www.aa.com.tr/en",
-      "feed": "https://www.aa.com.tr/en/rss/default?cat=world",
-      "note": "Feed internazionale: il filtro tiene solo le notizie su Palestina e Gaza."
+      "feed": "https://www.aa.com.tr/en/rss/default?cat=world"
     },
     {
       "id": "palestine-chronicle",
@@ -62,7 +61,7 @@
     },
     {
       "id": "wafa",
-      "name": "WAFA (agenzia di stampa palestinese)",
+      "name": "WAFA",
       "kind": "testata",
       "lang": "en",
       "site": "https://english.wafa.ps/",
@@ -80,7 +79,7 @@
     },
     {
       "id": "ocha",
-      "name": "OCHA / ONU — Ufficio per il coordinamento degli affari umanitari (oPt)",
+      "name": "OCHA oPt",
       "kind": "organismo",
       "lang": "en",
       "site": "https://www.ochaopt.org/",

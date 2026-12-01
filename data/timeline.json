@@ -5,28 +5,28 @@
       "year": "1948",
       "title": "La Nakba: espulsione di oltre 700.000 palestinesi",
       "text": "Con la nascita di Israele, più di 700.000 palestinesi vengono espulsi o fuggono dalle loro case. L'Onu chiede il ritorno dei rifugiati con la risoluzione 194.",
-      "source": { "name": "ONU — UNRWA", "url": "https://www.unrwa.org/who-we-are" }
+      "source": { "name": "UNRWA", "url": "https://www.unrwa.org/who-we-are" }
     },
     {
       "id": "e1967",
       "year": "1967",
       "title": "Occupazione di Cisgiordania, Gaza e Gerusalemme Est",
       "text": "Dopo la guerra dei Sei giorni Israele occupa Cisgiordania, Striscia di Gaza e Gerusalemme Est. Il Consiglio di sicurezza dell'Onu chiede il ritiro con la risoluzione 242.",
-      "source": { "name": "ONU — questione di Palestina", "url": "https://www.un.org/unispal/" }
+      "source": { "name": "UNISPAL", "url": "https://www.un.org/unispal/" }
     },
     {
       "id": "e1993",
       "year": "1993-95",
       "title": "Accordi di Oslo e Autorità palestinese",
       "text": "Israele e OLP si riconoscono e nasce l'Autorità palestinese, con autogoverno parziale in parti di Cisgiordania e Gaza, in attesa di uno Stato che non è mai nato.",
-      "source": { "name": "ONU — Peacemaker", "url": "https://peacemaker.un.org/" }
+      "source": { "name": "UN Peacemaker", "url": "https://peacemaker.un.org/" }
     },
     {
       "id": "e2007",
       "year": "2007",
       "title": "Blocco della Striscia di Gaza",
       "text": "Dopo le elezioni del 2006 e la presa di Gaza da parte di Hamas, Israele impone un blocco durissimo su persone e merci. Onu e Ong lo descrivono come punizione collettiva.",
-      "source": { "name": "OCHA — Gaza", "url": "https://www.ochaopt.org/" }
+      "source": { "name": "OCHA oPt", "url": "https://www.ochaopt.org/" }
     },
     {
       "id": "e2023",
@@ -40,14 +40,14 @@
       "year": "2024",
       "title": "La Corte internazionale: occupazione illegale, misure contro il genocidio",
       "text": "A luglio la Corte internazionale di giustizia dichiara illegale l'occupazione israeliana dei territori palestinesi. Nel caso Sudafrica c. Israele aveva già ordinato misure per prevenire atti di genocidio a Gaza.",
-      "source": { "name": "ICJ — parere consultivo", "url": "https://www.icj-cij.org/case/186" }
+      "source": { "name": "ICJ", "url": "https://www.icj-cij.org/case/186" }
     },
     {
       "id": "e2024icc",
       "year": "2024",
       "title": "La Corte penale internazionale e i mandati d'arresto",
       "text": "La CPI emette mandati d'arresto per crimini di guerra e crimini contro l'umanità contro il premier israeliano Benjamin Netanyahu e l'ex ministro Yoav Gallant, e contro un dirigente di Hamas.",
-      "source": { "name": "CPI — comunicati", "url": "https://www.icc-cpi.int/news" }
+      "source": { "name": "ICC", "url": "https://www.icc-cpi.int/news" }
     },
     {
       "id": "e2025",
