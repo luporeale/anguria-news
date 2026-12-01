@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-01T11:50:23.693Z",
+  "fetchedAt": "2026-12-01T13:54:09.881Z",
   "model": "gemini-2.5-flash-lite",
   "aiEnabled": false,
   "feeds": [
@@ -8,7 +8,7 @@
       "name": "Al Jazeera English",
       "ok": true,
       "received": 25,
-      "kept": 5,
+      "kept": 6,
       "error": null
     },
     {
@@ -24,7 +24,7 @@
       "name": "Middle East Monitor",
       "ok": true,
       "received": 50,
-      "kept": 27,
+      "kept": 26,
       "error": null
     },
     {
@@ -32,7 +32,7 @@
       "name": "Anadolu Agency",
       "ok": true,
       "received": 30,
-      "kept": 8,
+      "kept": 9,
       "error": null
     },
     {

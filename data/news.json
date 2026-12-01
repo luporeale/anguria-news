@@ -1,12 +1,12 @@
 {
   "meta": {
     "site": "Anguria",
-    "updatedAt": "2026-12-01T11:50:23.693Z",
-    "lastCheck": "2026-12-01T11:50:23.693Z",
-    "lastUpdate": "2026-12-01T11:50:23.693Z",
+    "updatedAt": "2026-12-01T13:54:09.881Z",
+    "lastCheck": "2026-12-01T13:54:09.881Z",
+    "lastUpdate": "2026-12-01T13:54:09.881Z",
     "aiEnabled": false,
     "model": "gemini-2.5-flash-lite",
-    "totalItems": 62,
+    "totalItems": 68,
     "categories": [
       "Gaza",
       "Cisgiordania",
@@ -21,7 +21,7 @@
         "name": "Al Jazeera English",
         "ok": true,
         "received": 25,
-        "kept": 5,
+        "kept": 6,
         "error": null
       },
       {
@@ -37,7 +37,7 @@
         "name": "Middle East Monitor",
         "ok": true,
         "received": 50,
-        "kept": 27,
+        "kept": 26,
         "error": null
       },
       {
@@ -45,7 +45,7 @@
         "name": "Anadolu Agency",
         "ok": true,
         "received": 30,
-        "kept": 8,
+        "kept": 9,
         "error": null
       },
       {
@@ -75,6 +75,102 @@
     ]
   },
   "items": [
+    {
+      "id": "e674d37d958c",
+      "title": "French presidential candidate urges support for Palestinian Christians after Israeli occupier attacks",
+      "summary": "Jean-Luc Melenchon accuses France’s political right of hypocrisy over silence on attacks on Christian places of worship",
+      "original_title": "French presidential candidate urges support for Palestinian Christians after Israeli occupier attacks",
+      "source_id": "anadolu",
+      "source": "Anadolu Agency",
+      "url": "https://www.aa.com.tr/en/europe/-french-presidential-candidate-urges-support-for-palestinian-christians-after-israeli-occupier-attacks/4144162",
+      "published": "2026-12-01T13:35:02.000Z",
+      "category": "Diritti umani",
+      "tags": [],
+      "importance": 3,
+      "ai": false,
+      "kind": "notizia",
+      "excerpt": "Jean-Luc Melenchon accuses France’s political right of hypocrisy over silence on attacks on Christian places of worship"
+    },
+    {
+      "id": "c4d126a7c143",
+      "title": "4 Palestinians killed in fresh Israeli attacks in Gaza amid ceasefire violations",
+      "summary": "At least 1,727 Palestinians killed, 6,230 injured by Israeli fire since ceasefire, according to Gaza’s Health Ministry",
+      "original_title": "4 Palestinians killed in fresh Israeli attacks in Gaza amid ceasefire violations",
+      "source_id": "anadolu",
+      "source": "Anadolu Agency",
+      "url": "https://www.aa.com.tr/en/world/4-palestinians-killed-in-fresh-israeli-attacks-in-gaza-amid-ceasefire-violations/4144152",
+      "published": "2026-12-01T13:21:30.000Z",
+      "category": "Diplomazia",
+      "tags": [],
+      "importance": 3,
+      "ai": false,
+      "kind": "notizia",
+      "excerpt": "At least 1,727 Palestinians killed, 6,230 injured by Israeli fire since ceasefire, according to Gaza’s Health Ministry"
+    },
+    {
+      "id": "f3aac4c1fb5d",
+      "title": "A tent in Gaza offers children with autism a space to learn and connect",
+      "summary": "A tent in Deir el-Balah is offering children with autism a space to learn and connect.",
+      "original_title": "A tent in Gaza offers children with autism a space to learn and connect",
+      "source_id": "aljazeera-en",
+      "source": "Al Jazeera English",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/1/a-tent-in-gaza-offers-children-with-autism-a-space-to-learn-and-connect",
+      "published": "2026-12-01T13:13:22.000Z",
+      "category": "Diritti umani",
+      "tags": [],
+      "importance": 3,
+      "ai": false,
+      "kind": "notizia",
+      "excerpt": "A tent in Deir el-Balah is offering children with autism a space to learn and connect."
+    },
+    {
+      "id": "fa1976d64728",
+      "title": "Palestinian president orders restoration of church, mosque torched by Israeli occupiers in West Bank",
+      "summary": "Mahmoud Abbas calls for urgent international action to protect Muslim, Christian holy sites",
+      "original_title": "Palestinian president orders restoration of church, mosque torched by Israeli occupiers in West Bank",
+      "source_id": "anadolu",
+      "source": "Anadolu Agency",
+      "url": "https://www.aa.com.tr/en/middle-east/palestinian-president-orders-restoration-of-church-mosque-torched-by-israeli-occupiers-in-west-bank/4144136",
+      "published": "2026-12-01T13:07:51.000Z",
+      "category": "Cisgiordania",
+      "tags": [],
+      "importance": 3,
+      "ai": false,
+      "kind": "notizia",
+      "excerpt": "Mahmoud Abbas calls for urgent international action to protect Muslim, Christian holy sites"
+    },
+    {
+      "id": "8c5b591a5821",
+      "title": "Israeli settlers torch churches and target Christian communities in West Bank",
+      "summary": "Israeli settlers torch churches and target Christian communities in West Bank Israeli settlers targeted two churches in Palestinian Christian towns near Ramallah early on Tuesday, setting one ablaze and attempting to burn down another in attacks that also saw vehicles torched. The attacks took…",
+      "original_title": "Israeli settlers torch churches and target Christian communities in West Bank",
+      "source_id": "mee",
+      "source": "Middle East Eye",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-settlers-torch-churches-and-target-christian-communities-west",
+      "published": "2026-12-01T12:07:40.000Z",
+      "category": "Cisgiordania",
+      "tags": [],
+      "importance": 3,
+      "ai": false,
+      "kind": "notizia",
+      "excerpt": "Israeli settlers torch churches and target Christian communities in West Bank Israeli settlers targeted two churches in Palestinian Christian towns near Ramallah early on Tuesday, setting one ablaze and attempting to burn down another in attacks that also saw vehicles torched. The attacks took…"
+    },
+    {
+      "id": "d82b93fe9e04",
+      "title": "Israeli settlers set fire to three churches in West Bank",
+      "summary": "Israeli settlers have attacked a church pastor and set fire to three churches and a mosque in the occupied West Bank.",
+      "original_title": "Israeli settlers set fire to three churches in West Bank",
+      "source_id": "aljazeera-en",
+      "source": "Al Jazeera English",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/1/israeli-settlers-set-fire-to-three-churches-in-west-bank",
+      "published": "2026-12-01T12:00:20.000Z",
+      "category": "Cisgiordania",
+      "tags": [],
+      "importance": 3,
+      "ai": false,
+      "kind": "notizia",
+      "excerpt": "Israeli settlers have attacked a church pastor and set fire to three churches and a mosque in the occupied West Bank."
+    },
     {
       "id": "b37da20ad174",
       "title": "Israel kills two Palestinians in Khan Younis",
