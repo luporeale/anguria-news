@@ -4,6 +4,61 @@
   "lastFactcheckAt": null,
   "pending": [
     {
+      "sourceId": "mee",
+      "sourceName": "Middle East Eye",
+      "url": "https://www.middleeasteye.net/news/surge-turkish-imported-goods-israel-2026",
+      "title": "Israel saw a surge in Turkish imported goods in 2026",
+      "excerpt": "Israel saw a surge in Turkish imported goods in 2026 Submitted by Nadav Rapaport on Tue, 12/01/2026 - 15:03 Despite publicly frosty relations, trade between the two countries rose by 25 percent over ten months An election billboard by the Likud Party depicting (L-R) Iran's Mojtaba Khamenei, New…",
+      "published": "2026-12-01T15:29:49.000Z",
+      "image": "",
+      "author": "",
+      "backfill": true
+    },
+    {
+      "sourceId": "mee",
+      "sourceName": "Middle East Eye",
+      "url": "https://www.middleeasteye.net/news/israeli-elections-israels-opposition-moves-form-government-and-agree-divide-cabinet-posts",
+      "title": "Israel’s opposition moves to form government and agrees to divide cabinet posts",
+      "excerpt": "Israel’s opposition moves to form government and agrees to divide cabinet posts Submitted by Elis Gjevori on Tue, 12/01/2026 - 13:49 Three of the four parties in Eisenkot’s bloc ruled out governing with Palestinian parties, even though their backing could prove essential to oust Netanyahu Israeli…",
+      "published": "2026-12-01T15:19:18.000Z",
+      "image": "",
+      "author": "",
+      "backfill": true
+    },
+    {
+      "sourceId": "memo",
+      "sourceName": "Middle East Monitor",
+      "url": "https://www.middleeastmonitor.com/20261201-protesters-in-milan-rally-against-screening-of-film-by-israeli-army-reservists",
+      "title": "Protesters in Milan rally against screening of film by Israeli army reservists",
+      "excerpt": "Pro-Palestinian demonstrators in Milan protested on Monday, against the screening of the film Naza: The Real Story at the Lombardy Regional Government headquarters, Anadolu reports. The film was made in response to Naza, a documentary on the genocide in Gaza. Its directors and producers, Ariel…",
+      "published": "2026-12-01T15:13:08.000Z",
+      "image": "",
+      "author": "",
+      "backfill": true
+    },
+    {
+      "sourceId": "mee",
+      "sourceName": "Middle East Eye",
+      "url": "https://www.middleeasteye.net/news/israeli-group-promoted-illegal-settlements-uk-photos-and-recordings-reveal",
+      "title": "UK: Photos and recordings reveal Israeli group Shivat Zion promoted illegal settlements",
+      "excerpt": "UK: Photos and recordings reveal Israeli group Shivat Zion promoted illegal settlements Submitted by Imran Mulla on Tue, 12/01/2026 - 11:52 MEE speaks to activists who infiltrated Shivat Zion event which promoted illegal West Bank settlements Palestinians and Israeli forces stand on opposite sides…",
+      "published": "2026-12-01T15:04:48.000Z",
+      "image": "",
+      "author": "",
+      "backfill": true
+    },
+    {
+      "sourceId": "aljazeera-en",
+      "sourceName": "Al Jazeera English",
+      "url": "https://www.aljazeera.com/news/2026/12/1/israeli-settler-attacks-on-churches-in-the-occupied-west-bank-what-we-know",
+      "title": "Israeli settler attacks on churches in the West Bank: What we know",
+      "excerpt": "US ambassador condemns settler attacks on churches as terrorism, as Israeli pogroms continue unabated.",
+      "published": "2026-12-01T14:52:25.000Z",
+      "image": "",
+      "author": "",
+      "backfill": true
+    },
+    {
       "sourceId": "anadolu",
       "sourceName": "Anadolu Agency",
       "url": "https://www.aa.com.tr/en/middle-east/-explainer-a-path-to-peace-or-prolonged-occupation-what-foreign-troops-could-mean-for-gaza/4144254",
@@ -729,6 +784,56 @@
       "author": "Tareq S. Hajjaj"
     },
     {
+      "sourceId": "mee",
+      "sourceName": "Middle East Eye",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/south-africa-approved-deal-israeli-oil-firm-bankrolls-army-charity",
+      "title": "South Africa approved deal with Israeli oil firm that bankrolls army charity",
+      "excerpt": "South Africa approved deal with Israeli oil firm that bankrolls army charity An Israeli oil and gas company cleared by South Africa to take over offshore exploration near the Namibian maritime border donated over $145,000 in 2024 to the nonprofit arm of an Israeli infantry brigade accused of war crimes in Gaza. The discovery of Navitas Petroleum’s donation to the Givati Brigade Association, an official nonprofit funded primarily by Israel’s Ministry of Defence, comes as activists renew their push for Pretoria to reconsider its decision to allow the Israeli company to explore for oil and gas off South Africa’s west coast. Activists say the decision to award Navitas exploration rights places South Africa at risk of being complicit in Israel's war crimes in Gaza - for which Pretoria has taken Israel to the International Court of Justice (ICJ) with the charge of genocide - and categorically",
+      "published": "2026-12-01T21:24:57.000Z",
+      "image": "",
+      "author": "Fleur Hargreaves"
+    },
+    {
+      "sourceId": "aljazeera-en",
+      "sourceName": "Al Jazeera English",
+      "url": "https://www.aljazeera.com/news/2026/12/1/us-advocacy-group-refers-trump-and-rubio-to-icc-over-gaza-sanctions",
+      "title": "US advocacy group refers Trump and Rubio to ICC over Gaza, sanctions",
+      "excerpt": "Washington, DC-based group submits evidence to ICC it says shows US aided war crimes, sought to subvert justice.",
+      "published": "2026-12-01T21:13:49.000Z",
+      "image": "",
+      "author": ""
+    },
+    {
+      "sourceId": "aljazeera-en",
+      "sourceName": "Al Jazeera English",
+      "url": "https://www.aljazeera.com/news/2026/12/1/can-a-progressive-born-in-gaza-unseat-pro-israel-senator-john-fetterman",
+      "title": "Can a progressive born in Gaza unseat pro-Israel Senator John Fetterman?",
+      "excerpt": "Building on momentum from the 2026 midterm election, Ahmed Moor has launched an early bid for Senate in the 2028 race.",
+      "published": "2026-12-01T21:06:24.000Z",
+      "image": "",
+      "author": ""
+    },
+    {
+      "sourceId": "mee",
+      "sourceName": "Middle East Eye",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/two-palestinians-injured-israeli-drone-strike-vehicle-northwest-gaza",
+      "title": "Israeli drone strike on vehicle northwest of Gaza City wounds two Palestinians",
+      "excerpt": "Israeli drone strike on vehicle northwest of Gaza City wounds two Palestinians Two Palestinians were injured on Tuesday in an Israeli drone strike targeting a vehicle in al-Shati refugee camp, northwest of Gaza City, Wafa news reported. It added that Israeli naval boats also shot live ammunition off the coast of Gaza City. This comes after five Palestinians were killed by Israeli gunfire and shelling in several areas across Gaza on Tuesday.",
+      "published": "2026-12-01T19:48:42.000Z",
+      "image": "",
+      "author": "Fleur Hargreaves"
+    },
+    {
+      "sourceId": "mee",
+      "sourceName": "Middle East Eye",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/staunch-israel-ally-chuck-schumer-retains-control-senate-democrats",
+      "title": "Staunch Israel ally Chuck Schumer retains control of Senate Democrats",
+      "excerpt": "Staunch Israel ally Chuck Schumer retains control of Senate Democrats New York Senator Chuck Schumer survived a leadership vote in the Democratic caucus on Tuesday to retain control of his party in the Senate. When the 120th Congress is sworn in on 3 January, 75-year-old Schumer will become US Senate Majority Leader, leading 55 other Democrats in the 100-member upper chamber. He defeated progressive Maryland Senator Chris Van Hollen - one of the most vocal proponents of Palestinian rights - who threw his hat into the ring last month after calls for change from voters. It all followed a stunning rebuke of the Republican Party and President Donald Trump in the midterm elections on 3 November. For his part, Trump welcomed his old friend's retention of Democratic leadership. \"He did a good job and I think he deserves it,\" the president told reporters at the White House. The Democratic Majori",
+      "published": "2026-12-01T19:42:54.000Z",
+      "image": "",
+      "author": "Fleur Hargreaves"
+    },
+    {
       "sourceId": "anadolu",
       "sourceName": "Anadolu Agency",
       "url": "https://www.aa.com.tr/en/americas/us-does-not-want-occupied-west-bank-to-become-another-regional-flashpoint-rubio/4144594",
@@ -876,61 +981,6 @@
       "title": "Italian premier expresses 'strongest condemnation' over West Bank church attacks",
       "excerpt": "'These acts of terrorism and all forms of incitement to religious hatred cannot go unanswered,' says Giorgia Meloni",
       "published": "2026-12-01T15:33:28.000Z",
-      "image": "",
-      "author": "",
-      "backfill": true
-    },
-    {
-      "sourceId": "mee",
-      "sourceName": "Middle East Eye",
-      "url": "https://www.middleeasteye.net/news/surge-turkish-imported-goods-israel-2026",
-      "title": "Israel saw a surge in Turkish imported goods in 2026",
-      "excerpt": "Israel saw a surge in Turkish imported goods in 2026 Submitted by Nadav Rapaport on Tue, 12/01/2026 - 15:03 Despite publicly frosty relations, trade between the two countries rose by 25 percent over ten months An election billboard by the Likud Party depicting (L-R) Iran's Mojtaba Khamenei, New…",
-      "published": "2026-12-01T15:29:49.000Z",
-      "image": "",
-      "author": "",
-      "backfill": true
-    },
-    {
-      "sourceId": "mee",
-      "sourceName": "Middle East Eye",
-      "url": "https://www.middleeasteye.net/news/israeli-elections-israels-opposition-moves-form-government-and-agree-divide-cabinet-posts",
-      "title": "Israel’s opposition moves to form government and agrees to divide cabinet posts",
-      "excerpt": "Israel’s opposition moves to form government and agrees to divide cabinet posts Submitted by Elis Gjevori on Tue, 12/01/2026 - 13:49 Three of the four parties in Eisenkot’s bloc ruled out governing with Palestinian parties, even though their backing could prove essential to oust Netanyahu Israeli…",
-      "published": "2026-12-01T15:19:18.000Z",
-      "image": "",
-      "author": "",
-      "backfill": true
-    },
-    {
-      "sourceId": "memo",
-      "sourceName": "Middle East Monitor",
-      "url": "https://www.middleeastmonitor.com/20261201-protesters-in-milan-rally-against-screening-of-film-by-israeli-army-reservists",
-      "title": "Protesters in Milan rally against screening of film by Israeli army reservists",
-      "excerpt": "Pro-Palestinian demonstrators in Milan protested on Monday, against the screening of the film Naza: The Real Story at the Lombardy Regional Government headquarters, Anadolu reports. The film was made in response to Naza, a documentary on the genocide in Gaza. Its directors and producers, Ariel…",
-      "published": "2026-12-01T15:13:08.000Z",
-      "image": "",
-      "author": "",
-      "backfill": true
-    },
-    {
-      "sourceId": "mee",
-      "sourceName": "Middle East Eye",
-      "url": "https://www.middleeasteye.net/news/israeli-group-promoted-illegal-settlements-uk-photos-and-recordings-reveal",
-      "title": "UK: Photos and recordings reveal Israeli group Shivat Zion promoted illegal settlements",
-      "excerpt": "UK: Photos and recordings reveal Israeli group Shivat Zion promoted illegal settlements Submitted by Imran Mulla on Tue, 12/01/2026 - 11:52 MEE speaks to activists who infiltrated Shivat Zion event which promoted illegal West Bank settlements Palestinians and Israeli forces stand on opposite sides…",
-      "published": "2026-12-01T15:04:48.000Z",
-      "image": "",
-      "author": "",
-      "backfill": true
-    },
-    {
-      "sourceId": "aljazeera-en",
-      "sourceName": "Al Jazeera English",
-      "url": "https://www.aljazeera.com/news/2026/12/1/israeli-settler-attacks-on-churches-in-the-occupied-west-bank-what-we-know",
-      "title": "Israeli settler attacks on churches in the West Bank: What we know",
-      "excerpt": "US ambassador condemns settler attacks on churches as terrorism, as Israeli pogroms continue unabated.",
-      "published": "2026-12-01T14:52:25.000Z",
       "image": "",
       "author": "",
       "backfill": true
