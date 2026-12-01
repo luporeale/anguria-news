@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-01T07:38:29.699Z",
+  "fetchedAt": "2026-12-01T07:59:02.463Z",
   "model": "gemini-2.5-flash-lite",
   "aiEnabled": false,
   "feeds": [
@@ -8,7 +8,7 @@
       "name": "Al Jazeera English",
       "ok": true,
       "received": 25,
-      "kept": 4,
+      "kept": 3,
       "error": null
     },
     {
