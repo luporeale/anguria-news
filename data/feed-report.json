@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-01T04:24:23.002Z",
+  "fetchedAt": "2026-12-01T06:51:34.121Z",
   "model": "gemini-2.5-flash-lite",
   "aiEnabled": false,
   "feeds": [
@@ -16,7 +16,7 @@
       "name": "Middle East Eye",
       "ok": true,
       "received": 20,
-      "kept": 6,
+      "kept": 7,
       "error": null
     },
     {
