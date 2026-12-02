@@ -4,6 +4,16 @@
   "lastFactcheckAt": null,
   "pending": [
     {
+      "sourceId": "anadolu",
+      "sourceName": "Anadolu Agency",
+      "url": "https://www.aa.com.tr/en/europe/france-strongly-condemns-attacks-on-west-bank-churches/4144500",
+      "title": "France 'strongly' condemns attacks on West Bank churches",
+      "excerpt": "'Israeli authorities must take all necessary measures to put an end to this criminal violence,' Foreign Ministry says",
+      "published": "2026-12-01T18:01:30.000Z",
+      "image": "",
+      "author": ""
+    },
+    {
       "sourceId": "memo",
       "sourceName": "Middle East Monitor",
       "url": "https://www.middleeastmonitor.com/20261201-7-european-countries-pledge-17-4m-to-evacuate-gaza-children-for-medical-care",
@@ -888,6 +898,16 @@
     {
       "sourceId": "mee",
       "sourceName": "Middle East Eye",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/spains-far-right-surge-praised-israel",
+      "title": "Spain’s Far-Right surge praised by Israel",
+      "excerpt": "Spain’s Far-Right surge praised by Israel Social media is a storm with footage of Nazi salutes as the far-right surges in Spain. Prime Minister Pedro Sanchez has conceded defeat after a right wing coalition prepares to replace his government. And while Israeli far right leaders celebrate the victory of the right in Spain, churches have been attacked across the occupied West Bank by Israeli settlers. Although Israeli politicians across the spectrum have condemned the attacks, many still question their role in the surging violence across Palestinian territories. Middle East Eye's James Schneider and Tamara Himani break it all down.",
+      "published": "2026-12-02T03:48:43.000Z",
+      "image": "",
+      "author": "Mera Aladam"
+    },
+    {
+      "sourceId": "mee",
+      "sourceName": "Middle East Eye",
       "url": "https://www.middleeasteye.net/live-blog/live-blog-update/watch-gaza-school-builds-flood-barrier-cooking-pots-ahead-winter-storm",
       "title": "Watch: Gaza school builds flood barrier from cooking pots ahead of winter storm",
       "excerpt": "Watch: Gaza school builds flood barrier from cooking pots ahead of winter storm Old, damaged cooking pots from World Central Kitchen have been repurposed into a makeshift retaining wall at the Ilham and Amal Secondary School in al-Mawasi, west of Khan Younis in southern Gaza. The school, which consists of tents serving as classrooms for displaced Palestinian students, is using the barrier to protect against flooding, soil erosion and rainwater runoff. The initiative comes as a powerful winter storm approaches, raising fears of a repeat of an earlier storm that flooded the school and damaged classrooms. Working with limited resources, school administrators have taken steps to protect students from the incoming rain and cold. A school for displaced Palestinian students in southern Gaza has repurposed damaged cooking pots from World Central Kitchen to build a makeshift wall protecting its c",
@@ -1072,16 +1092,6 @@
       "title": "Israeli attacks kill four in Gaza as UK urges entry of more aid",
       "excerpt": "UK foreign secretary urges Israel to lift aid restrictions, citing 'avoidable' humanitarian crisis in Gaza.",
       "published": "2026-12-01T18:07:44.000Z",
-      "image": "",
-      "author": ""
-    },
-    {
-      "sourceId": "anadolu",
-      "sourceName": "Anadolu Agency",
-      "url": "https://www.aa.com.tr/en/europe/france-strongly-condemns-attacks-on-west-bank-churches/4144500",
-      "title": "France 'strongly' condemns attacks on West Bank churches",
-      "excerpt": "'Israeli authorities must take all necessary measures to put an end to this criminal violence,' Foreign Ministry says",
-      "published": "2026-12-01T18:01:30.000Z",
       "image": "",
       "author": ""
     }
