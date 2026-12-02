@@ -1,8 +1,118 @@
 {
-  "day": "2026-12-01",
+  "day": "2026-12-02",
   "calls": 0,
   "lastFactcheckAt": null,
   "pending": [
+    {
+      "sourceId": "aljazeera-en",
+      "sourceName": "Al Jazeera English",
+      "url": "https://www.aljazeera.com/news-analysis/2026/12/1/what-would-it-take-for-palestinians-to-vote-before-september-2027",
+      "title": "What would it take for Palestinians to vote before September 2027?",
+      "excerpt": "PA says it is ready to hold earlier elections, but Israeli restrictions and displacement in Gaza pose obstacles.",
+      "published": "2026-12-01T22:06:06.000Z",
+      "image": "",
+      "author": ""
+    },
+    {
+      "sourceId": "mee",
+      "sourceName": "Middle East Eye",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/south-africa-approved-deal-israeli-oil-firm-bankrolls-army-charity",
+      "title": "South Africa approved deal with Israeli oil firm that bankrolls army charity",
+      "excerpt": "South Africa approved deal with Israeli oil firm that bankrolls army charity An Israeli oil and gas company cleared by South Africa to take over offshore exploration near the Namibian maritime border donated over $145,000 in 2024 to the nonprofit arm of an Israeli infantry brigade accused of war crimes in Gaza. The discovery of Navitas Petroleum’s donation to the Givati Brigade Association, an official nonprofit funded primarily by Israel’s Ministry of Defence, comes as activists renew their push for Pretoria to reconsider its decision to allow the Israeli company to explore for oil and gas off South Africa’s west coast. Activists say the decision to award Navitas exploration rights places South Africa at risk of being complicit in Israel's war crimes in Gaza - for which Pretoria has taken Israel to the International Court of Justice (ICJ) with the charge of genocide - and categorically",
+      "published": "2026-12-01T21:24:57.000Z",
+      "image": "",
+      "author": "Fleur Hargreaves"
+    },
+    {
+      "sourceId": "aljazeera-en",
+      "sourceName": "Al Jazeera English",
+      "url": "https://www.aljazeera.com/news/2026/12/1/us-advocacy-group-refers-trump-and-rubio-to-icc-over-gaza-sanctions",
+      "title": "US advocacy group refers Trump and Rubio to ICC over Gaza, sanctions",
+      "excerpt": "Washington, DC-based group submits evidence to ICC it says shows US aided war crimes, sought to subvert justice.",
+      "published": "2026-12-01T21:13:49.000Z",
+      "image": "",
+      "author": ""
+    },
+    {
+      "sourceId": "aljazeera-en",
+      "sourceName": "Al Jazeera English",
+      "url": "https://www.aljazeera.com/news/2026/12/1/can-a-progressive-born-in-gaza-unseat-pro-israel-senator-john-fetterman",
+      "title": "Can a progressive born in Gaza unseat pro-Israel Senator John Fetterman?",
+      "excerpt": "Building on momentum from the 2026 midterm election, Ahmed Moor has launched an early bid for Senate in the 2028 race.",
+      "published": "2026-12-01T21:06:24.000Z",
+      "image": "",
+      "author": ""
+    },
+    {
+      "sourceId": "mee",
+      "sourceName": "Middle East Eye",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/two-palestinians-injured-israeli-drone-strike-vehicle-northwest-gaza",
+      "title": "Israeli drone strike on vehicle northwest of Gaza City wounds two Palestinians",
+      "excerpt": "Israeli drone strike on vehicle northwest of Gaza City wounds two Palestinians Two Palestinians were injured on Tuesday in an Israeli drone strike targeting a vehicle in al-Shati refugee camp, northwest of Gaza City, Wafa news reported. It added that Israeli naval boats also shot live ammunition off the coast of Gaza City. This comes after five Palestinians were killed by Israeli gunfire and shelling in several areas across Gaza on Tuesday.",
+      "published": "2026-12-01T19:48:42.000Z",
+      "image": "",
+      "author": "Fleur Hargreaves"
+    },
+    {
+      "sourceId": "mee",
+      "sourceName": "Middle East Eye",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/staunch-israel-ally-chuck-schumer-retains-control-senate-democrats",
+      "title": "Staunch Israel ally Chuck Schumer retains control of Senate Democrats",
+      "excerpt": "Staunch Israel ally Chuck Schumer retains control of Senate Democrats New York Senator Chuck Schumer survived a leadership vote in the Democratic caucus on Tuesday to retain control of his party in the Senate. When the 120th Congress is sworn in on 3 January, 75-year-old Schumer will become US Senate Majority Leader, leading 55 other Democrats in the 100-member upper chamber. He defeated progressive Maryland Senator Chris Van Hollen - one of the most vocal proponents of Palestinian rights - who threw his hat into the ring last month after calls for change from voters. It all followed a stunning rebuke of the Republican Party and President Donald Trump in the midterm elections on 3 November. For his part, Trump welcomed his old friend's retention of Democratic leadership. \"He did a good job and I think he deserves it,\" the president told reporters at the White House. The Democratic Majori",
+      "published": "2026-12-01T19:42:54.000Z",
+      "image": "",
+      "author": "Fleur Hargreaves"
+    },
+    {
+      "sourceId": "anadolu",
+      "sourceName": "Anadolu Agency",
+      "url": "https://www.aa.com.tr/en/americas/us-does-not-want-occupied-west-bank-to-become-another-regional-flashpoint-rubio/4144594",
+      "title": "US does not want occupied West Bank to become another regional flashpoint: Rubio",
+      "excerpt": "Top US diplomat says Washington has raised concerns with Tel Aviv following attacks by Israeli occupiers on Christian religious sites in region",
+      "published": "2026-12-01T19:40:10.000Z",
+      "image": "",
+      "author": ""
+    },
+    {
+      "sourceId": "memo",
+      "sourceName": "Middle East Monitor",
+      "url": "https://www.middleeastmonitor.com/20261201-jerusalem-church-leaders-urge-global-action-after-israeli-occupiers-attack-churches-in-west-bank",
+      "title": "Jerusalem church leaders urge global action after Israeli occupiers attack churches in West Bank",
+      "excerpt": "The patriarchs and heads of churches in Jerusalem called on the international community Tuesday to protect Christian places of worship in the occupied West Bank and hold those responsible accountable after Israeli occupiers attacked two churches and a monastery, Anadolu reports. In a joint statement, the church leaders said they had learned “with outrage and horror” of the early morning attacks, which they described as part of a “mounting wave of coordinated settler violence and lawlessness across the West Bank.” The leaders said the attackers tried to set fire to the Latin parish church in Aboud, northwest of Ramallah, spray-painted its walls and torched the parish priest’s car. In Taybeh, east of Ramallah, attackers set fire to St. George’s Melkite […]",
+      "published": "2026-12-01T19:24:28.000Z",
+      "image": "https://www.middleeastmonitor.com/wp-content/uploads/2026/12/AA-20261201-43229895-43229881-ISRAELI_SETTLERS_SET_FIRE_TO_A_CHURCH_IN_THE_WEST_BANK-1-1.jpg",
+      "author": "EditorMehdi"
+    },
+    {
+      "sourceId": "memo",
+      "sourceName": "Middle East Monitor",
+      "url": "https://www.middleeastmonitor.com/20261201-un-regrets-costa-ricas-decision-to-deny-entry-to-special-rapporteur-francesca-albanese",
+      "title": "UN regrets Costa Rica’s decision to deny entry to special rapporteur Francesca Albanese",
+      "excerpt": "The UN on Tuesday expressed regret over Costa Rica’s decision to deny entry to Francesca Albanese, the UN special rapporteur on the occupied Palestinian territory, as well as the authorities’ handling of the incident, Anadolu reports. Responding to a question about reports that Albanese was held at an airport in San Jose for 50 hours and prevented from attending a university ceremony to receive an honorary degree, UN spokesperson Stephane Dujarric pointed to an earlier statement by the UN human rights chief. “Obviously, every country has a right to control its borders, but we regret the decision by Costa Rica to deny her entry,” Dujarric told reporters. Asked about alleged terrorism-related grounds for the decision, Dujarric reiterated the world body’s […]",
+      "published": "2026-12-01T19:22:42.000Z",
+      "image": "https://www.middleeastmonitor.com/wp-content/uploads/2026/11/AA-20261128-43210484-43210473-UN_SPECIAL_RAPPORTEUR_FRANCESCA_ALBANESE_ARRIVES_AT_MEXICO_CITY_INTERNATIONAL_AIRPORT.jpg",
+      "author": "EditorMehdi"
+    },
+    {
+      "sourceId": "memo",
+      "sourceName": "Middle East Monitor",
+      "url": "https://www.middleeastmonitor.com/20261201-switzerland-condemns-all-forms-of-violence-in-occupied-west-bank-after-israeli-attacks-on-churches",
+      "title": "Switzerland condemns ‘all forms’ of violence in occupied West Bank after Israeli attacks on churches",
+      "excerpt": "Switzerland on Tuesday condemned “all forms” of Israeli occupier violence following overnight attacks targeting two churches and a monastery in the occupied West Bank, calling for accountability, Anadolu reports. “Switzerland condemns all forms of violence in the occupied West Bank and is deeply concerned by persistent settler violence, including the recent attacks on Christian places of worship,” the Swiss Foreign Ministry said on the US social media platform X. It called on Israeli authorities to “prevent further violence and hold those responsible accountable.” The statement followed overnight attacks by Israeli occupiers on two churches and a monastery in the occupied West Bank. Local sources told Anadolu that occupiers set fire to a Catholic church in Taybeh, a predominantly Christian town […]",
+      "published": "2026-12-01T19:11:05.000Z",
+      "image": "https://www.middleeastmonitor.com/wp-content/uploads/2026/12/AA-20261201-43233699-43233685-ILLEGAL_ISRAELI_SETTLERS_SET_FIRE_TO_A_CATHOLIC_CHURCH_IN_THE_WEST_BANK-1-1.jpg",
+      "author": "EditorMehdi"
+    },
+    {
+      "sourceId": "memo",
+      "sourceName": "Middle East Monitor",
+      "url": "https://www.middleeastmonitor.com/20261201-palestinians-cannot-celebrate-a-ceasefire-while-mourning-their-children-envoy-tells-un",
+      "title": "Palestinians ‘cannot celebrate a ceasefire while mourning their children,’ envoy tells UN",
+      "excerpt": "Palestine’s UN envoy said Tuesday that the question of Palestine is not an agenda item for his people but “the difference between life and death,” as the UN General Assembly convened to consider a draft resolution on the Palestinian question, Anadolu reports. “The peaceful settlement of the question of Palestine has been on the UN agenda since its inception, and you refer to that in your opening statement, but for the Palestinian people, it is not an item on an agenda,” Riyad Mansour told the assembly. The session comes amid continued Israeli attacks in the Gaza Strip and settlement expansion in the occupied West Bank. The resolution has not yet been put to a vote. “The world recognizes the state […]",
+      "published": "2026-12-01T19:05:14.000Z",
+      "image": "https://www.middleeastmonitor.com/wp-content/uploads/2026/11/AA-20261123-43161566-43161564-EXHIBITION_ON_GAZA_OPENS_AT_UN_HEADQUARTERS-1.jpg",
+      "author": "EditorMehdi"
+    },
     {
       "sourceId": "memo",
       "sourceName": "Middle East Monitor",
@@ -938,12 +1048,122 @@
     {
       "sourceId": "memo",
       "sourceName": "Middle East Monitor",
+      "url": "https://www.middleeastmonitor.com/20261202-rain-threatens-nearly-1000-displacement-sites-in-gaza-as-storm-hits",
+      "title": "Rain threatens nearly 1,000 displacement sites in Gaza as storm hits",
+      "excerpt": "A winter storm accompanied by rain, strong winds, and thunderstorms has been affecting the Gaza Strip since early Wednesday, raising fears for hundreds of thousands of displaced Palestinians living in tents and shelters that lack basic protection, Anadolu reports. An Anadolu Agency correspondent reported rainfall in several parts of the enclave from early morning, accompanied by strong winds, thunder, and lightning. The storm comes as Gaza’s infrastructure, rainwater drainage, and sewage networks have largely collapsed after more than three years of Israel’s genocidal war, while supplies of shelter materials, relief items, and winter essentials remain severely limited. Local authorities and aid organizations are struggling to respond to emergencies because of shortages of equipment and machinery, which they say are difficult […]",
+      "published": "2026-12-02T10:18:57.000Z",
+      "image": "https://www.middleeastmonitor.com/wp-content/uploads/2026/12/AA-20261202-43239437-43239435-PALESTINIANS_STRUGGLE_TO_KEEP_WARM_IN_GAZA-1-1.jpg",
+      "author": "EditorMehdi"
+    },
+    {
+      "sourceId": "anadolu",
+      "sourceName": "Anadolu Agency",
+      "url": "https://www.aa.com.tr/en/europe/eu-commissioner-strongly-condemns-occupier-arson-attacks-on-west-bank-churches/4145167",
+      "title": "EU commissioner strongly condemns occupier arson attacks on West Bank churches",
+      "excerpt": "‘Accountability and respect for international law are essential to a just and lasting peace,’ Dubravka Suica says",
+      "published": "2026-12-02T09:59:54.000Z",
+      "image": "",
+      "author": ""
+    },
+    {
+      "sourceId": "mee",
+      "sourceName": "Middle East Eye",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/20000-tents-sheltering-displaced-palestinians-flooded-heavy-rains-across",
+      "title": "20,000 tents sheltering displaced Palestinians flooded in heavy rains across Gaza",
+      "excerpt": "20,000 tents sheltering displaced Palestinians flooded in heavy rains across Gaza Tens of thousands of tents have been inundated with rain water in Gaza, as the second storm in less than a month battered the enclave on Wednesday. Wafa news agency reports that an estimated 20,000 tents have been flooded or damaged in northern Gaza's Deir el-Balah, and the al-Mawasi area in the Strip's south. Emergency teams warned that over 2,000 buildings damaged by Israeli bombardment are at risk of collapse as the storm gathers strength. They added that they have received around 25 distress calls since early today, and that they were doing their best to respond to them, but hampered by limited resources. Concerns are mounting as the enclave braces itself for renewed extreme weather, and Israeli authorities continue to bar the entry of life-saving shelter aid into the Strip. Meanwhile, only 12,000 doses",
+      "published": "2026-12-02T09:51:54.000Z",
+      "image": "",
+      "author": "Katherine Hearst"
+    },
+    {
+      "sourceId": "anadolu",
+      "sourceName": "Anadolu Agency",
+      "url": "https://www.aa.com.tr/en/middle-east/gaza-storm-floods-20-000-tents-sheltering-displaced-palestinians-government-says/4145130",
+      "title": "Gaza storm floods 20,000 tents sheltering displaced Palestinians, government says",
+      "excerpt": "Government Media Office warns storm threatens displaced Palestinians",
+      "published": "2026-12-02T09:46:22.000Z",
+      "image": "",
+      "author": ""
+    },
+    {
+      "sourceId": "memo",
+      "sourceName": "Middle East Monitor",
+      "url": "https://www.middleeastmonitor.com/20261202-sources-european-entities-press-palestinian-ministry-of-education-to-adopt-pre-prepared-curricula-and-textbooks",
+      "title": "Sources: European entities press Palestinian Ministry of Education to adopt pre-prepared curricula and textbooks",
+      "excerpt": "Informed sources within the Palestinian Ministry of Education have revealed efforts by European entities to pressure the ministry into adopting and distributing externally prepared curricula and textbooks in Palestinian schools without modifications. Speaking to Quds Press on condition of anonymity, the sources said the European parties had prepared a set of textbooks and educational materials and requested that the Palestinian Authority’s Ministry of Education commit to their use and distribution without altering their content. According to the sources, the demands have sparked internal debate within the ministry over the nature of the proposed curricula and how their adoption could be justified to teaching staff and the broader Palestinian public. READ: Palestinian Education Ministry says more than 90% of Gaza schools destroyed […]",
+      "published": "2026-12-02T09:46:21.000Z",
+      "image": "https://www.middleeastmonitor.com/wp-content/uploads/2026/11/photo_2026-11-26_08-20-41.jpg",
+      "author": "EditorMehdi"
+    },
+    {
+      "sourceId": "mee",
+      "sourceName": "Middle East Eye",
+      "url": "https://www.middleeasteye.net/opinion/political-cartoonist-news-caricatures-muslims-islamophobia",
+      "title": "As a political cartoonist, I'm shocked by how the algorithm dehumanises Muslims",
+      "excerpt": "As a political cartoonist, I'm shocked by how the algorithm dehumanises Muslims Submitted by Khalid Albaih on Thu, 11/19/2026 - 18:00 My job is to simplify and exaggerate. From Gaza and Sudan to Belfast, the distorted image of Muslims pushed by algorithms, influencers and politicians has become a licence to kill Protesters raise a banner that reads \"islamophobia, fascist gangrene\" during a rally in Paris on 11 May, 2025 (AFP) Off I have not been drawing many cartoons lately. The news beat me to it. Reality itself has been gradually, fully cartoonified. As a political cartoonist , my job is to create a focus frame on an issue, to strip away the noise, use and exaggerate stereotypes, embellish identity tags and give people a take that grabs their attention in a minute flat, or two if you are slow. A cartoon is about making a piece of news simple, not because it is simple. The cartoonificat",
+      "published": "2026-12-02T09:31:24.000Z",
+      "image": "",
+      "author": "Khalid Albaih"
+    },
+    {
+      "sourceId": "memo",
+      "sourceName": "Middle East Monitor",
+      "url": "https://www.middleeastmonitor.com/20261202-vatican-condemns-israeli-settler-attacks-on-west-bank-churches",
+      "title": "Vatican condemns Israeli settler attacks on West Bank churches",
+      "excerpt": "The Vatican on Tuesday condemned attacks by Israeli settlers on churches in the occupied West Bank, warning that growing hostility towards Christians threatens their continued presence in the Holy Land. Vatican Secretary of State Cardinal Pietro Parolin told Italian state broadcaster RAI, according to Reuters: “We totally condemn such acts. These actions are incomprehensible, as is the continued targeting of the Christian community.” “We sincerely hope that these acts will stop and that it will be possible to put an end to them,” he added. Parolin said the attacks are part of a broader pattern of hostility towards Palestinians in the West Bank, where settler violence has escalated in recent years. He described the attacks as extremely serious because places […]",
+      "published": "2026-12-02T09:22:29.000Z",
+      "image": "https://www.middleeastmonitor.com/wp-content/uploads/2026/12/AA-20261201-43233699-43233694-ILLEGAL_ISRAELI_SETTLERS_SET_FIRE_TO_A_CATHOLIC_CHURCH_IN_THE_WEST_BANK-1.jpg",
+      "author": "EditorMehdi"
+    },
+    {
+      "sourceId": "memo",
+      "sourceName": "Middle East Monitor",
+      "url": "https://www.middleeastmonitor.com/20261202-netanyahu-steps-up-attacks-on-arab-leaders-urges-opposition-to-block-alternative-government",
+      "title": "Netanyahu steps up attacks on Arab leaders, urges opposition to block alternative government",
+      "excerpt": "Israeli caretaker Prime Minister Benjamin Netanyahu stepped up his attacks on Arab political leaders on Tuesday evening, accusing them of seeking to establish a Palestinian state “on the ruins of the Jewish state”. He urged members of the opposing political camp to prevent the formation of a government led by Gadi Eisenkot and backed by Arab parties, while renewing his offer to form a unity government involving his Likud party and ultra-Orthodox parties. Netanyahu’s remarks came in a recorded speech broadcast during a demonstration attended by around 2,000 people outside the Knesset in Jerusalem. The protest was held in response to his call to oppose the formation of a government backed by Arab parties without Likud’s participation. The demonstration featured […]",
+      "published": "2026-12-02T08:12:35.000Z",
+      "image": "https://www.middleeastmonitor.com/wp-content/uploads/2026/10/AA-20261028-42885364-42885362-ISRAELI_PRIME_MINISTER_BENJAMIN_NETANYAHU.jpg",
+      "author": "EditorMehdi"
+    },
+    {
+      "sourceId": "memo",
+      "sourceName": "Middle East Monitor",
+      "url": "https://www.middleeastmonitor.com/20261202-board-of-peace-asks-israel-to-hand-over-withheld-palestinian-tax-revenues-to-fund-gaza-reconstruction-israeli-media-reports",
+      "title": "Board of Peace asks Israel to hand over withheld Palestinian tax revenues to fund Gaza reconstruction, Israeli media reports",
+      "excerpt": "The Board of Peace has asked Israel to hand over Palestinian tax revenues it is withholding to help finance the reconstruction of the Gaza Strip, Israel’s public broadcaster Kan reported on Tuesday, amid difficulties the Board is facing in securing the necessary funding from the international community. Kan said the Board of Peace had formally approached Israel, requesting the release of frozen tax revenues belonging to the Palestinian Authority (PA) to finance Gaza’s reconstruction. The request concerns hundreds of millions of shekels each month, meaning that the total amount withheld by Israel runs into several billion shekels, the broadcaster said. READ: 7 European countries pledge $17.4M to evacuate Gaza children for medical care Citing unnamed informed sources, Kan said the “reason […]",
+      "published": "2026-12-02T08:07:51.000Z",
+      "image": "https://www.middleeastmonitor.com/wp-content/uploads/2026/11/AA-20261117-43108296-43108271-DISPLACED_PALESTINIANS_STRUGGLE_TO_KEEP_WARM_AMID_DESTRUCTION_IN_JABALIA.jpg",
+      "author": "EditorMehdi"
+    },
+    {
+      "sourceId": "memo",
+      "sourceName": "Middle East Monitor",
+      "url": "https://www.middleeastmonitor.com/20261202-egypt-condemns-israeli-settlers-for-setting-fire-to-two-palestinian-churches",
+      "title": "Egypt condemns Israeli settlers for setting fire to two Palestinian churches",
+      "excerpt": "Egypt has strongly condemned Israeli settlers for setting fire to two churches in the occupied West Bank, warning that attacks on places of worship fuel religious tensions and undermine prospects for peace and stability in the region. In a statement, the Egyptian Foreign Ministry said the attacks on churches in the towns of Taybeh and Aboud constitute a flagrant violation of the sanctity of places of worship and international law. It added that they came amid a worrying rise in settler violence against Palestinians, their property and Islamic and Christian holy sites. Cairo warned that continued attacks on places of worship could provoke outrage among millions of people worldwide, fuel religious tensions and widen the scope of the escalation, while […]",
+      "published": "2026-12-02T07:51:00.000Z",
+      "image": "https://www.middleeastmonitor.com/wp-content/uploads/2026/12/AA-20261201-43233699-43233684-ILLEGAL_ISRAELI_SETTLERS_SET_FIRE_TO_A_CATHOLIC_CHURCH_IN_THE_WEST_BANK-1.jpg",
+      "author": "EditorMehdi"
+    },
+    {
+      "sourceId": "memo",
+      "sourceName": "Middle East Monitor",
       "url": "https://www.middleeastmonitor.com/20261202-the-genocide-that-continued-through-the-ceasefire",
       "title": "The genocide that continued through the ceasefire",
       "excerpt": "There is a word for a truce that kills. The UN Independent International Commission of Inquiry found it in October 2026, on the eve of Israel’s election: genocidal acts had continued in Gaza through the October 2025 ceasefire, with Israeli authorities continuing “to commit genocidal acts with the genocidal intent to destroy, in whole or in part, the Palestinians in Gaza”. The guns paused. The genocide did not. Between the truce announced on 10th October 2025 and the end of September 2026, Israeli airstrikes, artillery and gunfire killed 1,431 Palestinians in Gaza, including 300 children. Israeli military control expanded from 53 to at least 60 per cent of the Strip, compressing a displaced population into shrinking, flood-prone zones. The “Yellow […]",
       "published": "2026-12-02T07:44:36.000Z",
       "image": "https://www.middleeastmonitor.com/wp-content/uploads/2026/11/AA-20261127-43202473-43202460-PALESTINIAN_LOSES_LIFE_IN_ISRAELI_DRONE_STRIKE_IN_NORTHERN_GAZA.jpg",
       "author": "EditorMehdi"
+    },
+    {
+      "sourceId": "aljazeera-en",
+      "sourceName": "Al Jazeera English",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/2/gaza-storm-live-enclave-facing-worsening-humanitarian-situation",
+      "title": "Gaza storm live: Enclave facing worsening humanitarian situation",
+      "excerpt": "A winter storm deepens Gaza's crisis, leaving displaced families struggling with tents amid relentless war impacts.",
+      "published": "2026-12-02T07:42:12.000Z",
+      "image": "",
+      "author": ""
     },
     {
       "sourceId": "anadolu",
@@ -1024,116 +1244,6 @@
       "published": "2026-12-01T22:10:07.000Z",
       "image": "",
       "author": "Fleur Hargreaves"
-    },
-    {
-      "sourceId": "aljazeera-en",
-      "sourceName": "Al Jazeera English",
-      "url": "https://www.aljazeera.com/news-analysis/2026/12/1/what-would-it-take-for-palestinians-to-vote-before-september-2027",
-      "title": "What would it take for Palestinians to vote before September 2027?",
-      "excerpt": "PA says it is ready to hold earlier elections, but Israeli restrictions and displacement in Gaza pose obstacles.",
-      "published": "2026-12-01T22:06:06.000Z",
-      "image": "",
-      "author": ""
-    },
-    {
-      "sourceId": "mee",
-      "sourceName": "Middle East Eye",
-      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/south-africa-approved-deal-israeli-oil-firm-bankrolls-army-charity",
-      "title": "South Africa approved deal with Israeli oil firm that bankrolls army charity",
-      "excerpt": "South Africa approved deal with Israeli oil firm that bankrolls army charity An Israeli oil and gas company cleared by South Africa to take over offshore exploration near the Namibian maritime border donated over $145,000 in 2024 to the nonprofit arm of an Israeli infantry brigade accused of war crimes in Gaza. The discovery of Navitas Petroleum’s donation to the Givati Brigade Association, an official nonprofit funded primarily by Israel’s Ministry of Defence, comes as activists renew their push for Pretoria to reconsider its decision to allow the Israeli company to explore for oil and gas off South Africa’s west coast. Activists say the decision to award Navitas exploration rights places South Africa at risk of being complicit in Israel's war crimes in Gaza - for which Pretoria has taken Israel to the International Court of Justice (ICJ) with the charge of genocide - and categorically",
-      "published": "2026-12-01T21:24:57.000Z",
-      "image": "",
-      "author": "Fleur Hargreaves"
-    },
-    {
-      "sourceId": "aljazeera-en",
-      "sourceName": "Al Jazeera English",
-      "url": "https://www.aljazeera.com/news/2026/12/1/us-advocacy-group-refers-trump-and-rubio-to-icc-over-gaza-sanctions",
-      "title": "US advocacy group refers Trump and Rubio to ICC over Gaza, sanctions",
-      "excerpt": "Washington, DC-based group submits evidence to ICC it says shows US aided war crimes, sought to subvert justice.",
-      "published": "2026-12-01T21:13:49.000Z",
-      "image": "",
-      "author": ""
-    },
-    {
-      "sourceId": "aljazeera-en",
-      "sourceName": "Al Jazeera English",
-      "url": "https://www.aljazeera.com/news/2026/12/1/can-a-progressive-born-in-gaza-unseat-pro-israel-senator-john-fetterman",
-      "title": "Can a progressive born in Gaza unseat pro-Israel Senator John Fetterman?",
-      "excerpt": "Building on momentum from the 2026 midterm election, Ahmed Moor has launched an early bid for Senate in the 2028 race.",
-      "published": "2026-12-01T21:06:24.000Z",
-      "image": "",
-      "author": ""
-    },
-    {
-      "sourceId": "mee",
-      "sourceName": "Middle East Eye",
-      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/two-palestinians-injured-israeli-drone-strike-vehicle-northwest-gaza",
-      "title": "Israeli drone strike on vehicle northwest of Gaza City wounds two Palestinians",
-      "excerpt": "Israeli drone strike on vehicle northwest of Gaza City wounds two Palestinians Two Palestinians were injured on Tuesday in an Israeli drone strike targeting a vehicle in al-Shati refugee camp, northwest of Gaza City, Wafa news reported. It added that Israeli naval boats also shot live ammunition off the coast of Gaza City. This comes after five Palestinians were killed by Israeli gunfire and shelling in several areas across Gaza on Tuesday.",
-      "published": "2026-12-01T19:48:42.000Z",
-      "image": "",
-      "author": "Fleur Hargreaves"
-    },
-    {
-      "sourceId": "mee",
-      "sourceName": "Middle East Eye",
-      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/staunch-israel-ally-chuck-schumer-retains-control-senate-democrats",
-      "title": "Staunch Israel ally Chuck Schumer retains control of Senate Democrats",
-      "excerpt": "Staunch Israel ally Chuck Schumer retains control of Senate Democrats New York Senator Chuck Schumer survived a leadership vote in the Democratic caucus on Tuesday to retain control of his party in the Senate. When the 120th Congress is sworn in on 3 January, 75-year-old Schumer will become US Senate Majority Leader, leading 55 other Democrats in the 100-member upper chamber. He defeated progressive Maryland Senator Chris Van Hollen - one of the most vocal proponents of Palestinian rights - who threw his hat into the ring last month after calls for change from voters. It all followed a stunning rebuke of the Republican Party and President Donald Trump in the midterm elections on 3 November. For his part, Trump welcomed his old friend's retention of Democratic leadership. \"He did a good job and I think he deserves it,\" the president told reporters at the White House. The Democratic Majori",
-      "published": "2026-12-01T19:42:54.000Z",
-      "image": "",
-      "author": "Fleur Hargreaves"
-    },
-    {
-      "sourceId": "anadolu",
-      "sourceName": "Anadolu Agency",
-      "url": "https://www.aa.com.tr/en/americas/us-does-not-want-occupied-west-bank-to-become-another-regional-flashpoint-rubio/4144594",
-      "title": "US does not want occupied West Bank to become another regional flashpoint: Rubio",
-      "excerpt": "Top US diplomat says Washington has raised concerns with Tel Aviv following attacks by Israeli occupiers on Christian religious sites in region",
-      "published": "2026-12-01T19:40:10.000Z",
-      "image": "",
-      "author": ""
-    },
-    {
-      "sourceId": "memo",
-      "sourceName": "Middle East Monitor",
-      "url": "https://www.middleeastmonitor.com/20261201-jerusalem-church-leaders-urge-global-action-after-israeli-occupiers-attack-churches-in-west-bank",
-      "title": "Jerusalem church leaders urge global action after Israeli occupiers attack churches in West Bank",
-      "excerpt": "The patriarchs and heads of churches in Jerusalem called on the international community Tuesday to protect Christian places of worship in the occupied West Bank and hold those responsible accountable after Israeli occupiers attacked two churches and a monastery, Anadolu reports. In a joint statement, the church leaders said they had learned “with outrage and horror” of the early morning attacks, which they described as part of a “mounting wave of coordinated settler violence and lawlessness across the West Bank.” The leaders said the attackers tried to set fire to the Latin parish church in Aboud, northwest of Ramallah, spray-painted its walls and torched the parish priest’s car. In Taybeh, east of Ramallah, attackers set fire to St. George’s Melkite […]",
-      "published": "2026-12-01T19:24:28.000Z",
-      "image": "https://www.middleeastmonitor.com/wp-content/uploads/2026/12/AA-20261201-43229895-43229881-ISRAELI_SETTLERS_SET_FIRE_TO_A_CHURCH_IN_THE_WEST_BANK-1-1.jpg",
-      "author": "EditorMehdi"
-    },
-    {
-      "sourceId": "memo",
-      "sourceName": "Middle East Monitor",
-      "url": "https://www.middleeastmonitor.com/20261201-un-regrets-costa-ricas-decision-to-deny-entry-to-special-rapporteur-francesca-albanese",
-      "title": "UN regrets Costa Rica’s decision to deny entry to special rapporteur Francesca Albanese",
-      "excerpt": "The UN on Tuesday expressed regret over Costa Rica’s decision to deny entry to Francesca Albanese, the UN special rapporteur on the occupied Palestinian territory, as well as the authorities’ handling of the incident, Anadolu reports. Responding to a question about reports that Albanese was held at an airport in San Jose for 50 hours and prevented from attending a university ceremony to receive an honorary degree, UN spokesperson Stephane Dujarric pointed to an earlier statement by the UN human rights chief. “Obviously, every country has a right to control its borders, but we regret the decision by Costa Rica to deny her entry,” Dujarric told reporters. Asked about alleged terrorism-related grounds for the decision, Dujarric reiterated the world body’s […]",
-      "published": "2026-12-01T19:22:42.000Z",
-      "image": "https://www.middleeastmonitor.com/wp-content/uploads/2026/11/AA-20261128-43210484-43210473-UN_SPECIAL_RAPPORTEUR_FRANCESCA_ALBANESE_ARRIVES_AT_MEXICO_CITY_INTERNATIONAL_AIRPORT.jpg",
-      "author": "EditorMehdi"
-    },
-    {
-      "sourceId": "memo",
-      "sourceName": "Middle East Monitor",
-      "url": "https://www.middleeastmonitor.com/20261201-switzerland-condemns-all-forms-of-violence-in-occupied-west-bank-after-israeli-attacks-on-churches",
-      "title": "Switzerland condemns ‘all forms’ of violence in occupied West Bank after Israeli attacks on churches",
-      "excerpt": "Switzerland on Tuesday condemned “all forms” of Israeli occupier violence following overnight attacks targeting two churches and a monastery in the occupied West Bank, calling for accountability, Anadolu reports. “Switzerland condemns all forms of violence in the occupied West Bank and is deeply concerned by persistent settler violence, including the recent attacks on Christian places of worship,” the Swiss Foreign Ministry said on the US social media platform X. It called on Israeli authorities to “prevent further violence and hold those responsible accountable.” The statement followed overnight attacks by Israeli occupiers on two churches and a monastery in the occupied West Bank. Local sources told Anadolu that occupiers set fire to a Catholic church in Taybeh, a predominantly Christian town […]",
-      "published": "2026-12-01T19:11:05.000Z",
-      "image": "https://www.middleeastmonitor.com/wp-content/uploads/2026/12/AA-20261201-43233699-43233685-ILLEGAL_ISRAELI_SETTLERS_SET_FIRE_TO_A_CATHOLIC_CHURCH_IN_THE_WEST_BANK-1-1.jpg",
-      "author": "EditorMehdi"
-    },
-    {
-      "sourceId": "memo",
-      "sourceName": "Middle East Monitor",
-      "url": "https://www.middleeastmonitor.com/20261201-palestinians-cannot-celebrate-a-ceasefire-while-mourning-their-children-envoy-tells-un",
-      "title": "Palestinians ‘cannot celebrate a ceasefire while mourning their children,’ envoy tells UN",
-      "excerpt": "Palestine’s UN envoy said Tuesday that the question of Palestine is not an agenda item for his people but “the difference between life and death,” as the UN General Assembly convened to consider a draft resolution on the Palestinian question, Anadolu reports. “The peaceful settlement of the question of Palestine has been on the UN agenda since its inception, and you refer to that in your opening statement, but for the Palestinian people, it is not an item on an agenda,” Riyad Mansour told the assembly. The session comes amid continued Israeli attacks in the Gaza Strip and settlement expansion in the occupied West Bank. The resolution has not yet been put to a vote. “The world recognizes the state […]",
-      "published": "2026-12-01T19:05:14.000Z",
-      "image": "https://www.middleeastmonitor.com/wp-content/uploads/2026/11/AA-20261123-43161566-43161564-EXHIBITION_ON_GAZA_OPENS_AT_UN_HEADQUARTERS-1.jpg",
-      "author": "EditorMehdi"
     }
   ],
   "langCursor": 0
