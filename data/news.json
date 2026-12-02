@@ -26,7 +26,7 @@
         "name": "Middle East Eye",
         "ok": true,
         "received": 20,
-        "kept": 9,
+        "kept": 12,
         "error": null
       },
       {
@@ -42,7 +42,7 @@
         "name": "Anadolu Agency",
         "ok": true,
         "received": 30,
-        "kept": 3,
+        "kept": 2,
         "error": null
       },
       {
@@ -70,8 +70,8 @@
         "error": "HTTP 403"
       }
     ],
-    "updatedAt": "2026-12-02T14:59:20.067Z",
-    "lastCheck": "2026-12-02T14:59:20.067Z",
+    "updatedAt": "2026-12-02T16:58:59.315Z",
+    "lastCheck": "2026-12-02T16:58:59.315Z",
     "lastUpdate": "2026-12-01T16:00:14.066Z"
   },
   "items": [
