@@ -4,6 +4,46 @@
   "lastFactcheckAt": null,
   "pending": [
     {
+      "sourceId": "anadolu",
+      "sourceName": "Anadolu Agency",
+      "url": "https://www.aa.com.tr/en/europe/sweden-urges-additional-eu-sanctions-on-extremist-settlers-after-west-bank-church-attacks/4145494",
+      "title": "Sweden urges additional EU sanctions on ‘extremist settlers’ after West Bank church attacks",
+      "excerpt": "Foreign minister condemns attacks on Christian communities, calls for accountability",
+      "published": "2026-12-02T12:50:47.000Z",
+      "image": "",
+      "author": ""
+    },
+    {
+      "sourceId": "aljazeera-en",
+      "sourceName": "Al Jazeera English",
+      "url": "https://www.aljazeera.com/features/2026/12/2/displaced-families-seek-shelter-from-another-storm-as-flooding-hits-gaza",
+      "title": "Displaced families seek shelter from another storm as flooding hits Gaza",
+      "excerpt": "Palestinians fear another night of flooding as heavy rain exposes the dangers of life in Gaza.",
+      "published": "2026-12-02T12:47:28.000Z",
+      "image": "",
+      "author": ""
+    },
+    {
+      "sourceId": "anadolu",
+      "sourceName": "Anadolu Agency",
+      "url": "https://www.aa.com.tr/en/europe/uks-top-cleric-denounces-outrageous-israeli-occupier-attacks-on-churches-in-west-bank/4145487",
+      "title": "UK's top cleric denounces 'outrageous' Israeli occupier attacks on churches in West Bank",
+      "excerpt": "'They are part of a terrifying campaign of settler harassment and violence being carried out against Palestinians in the West Bank,' says Archbishop of Canterbury Sarah Mullally",
+      "published": "2026-12-02T12:47:13.000Z",
+      "image": "",
+      "author": ""
+    },
+    {
+      "sourceId": "mee",
+      "sourceName": "Middle East Eye",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/hamas-calls-un-aid-agencies-push-entry-shelter-aid-gaza",
+      "title": "Hamas calls on UN, aid agencies to push for entry of shelter aid into Gaza",
+      "excerpt": "Hamas calls on UN, aid agencies to push for entry of shelter aid into Gaza Hamas has called on the UN and aid agencies to move to lift Israeli restrictions on shelter materials entering Gaza, as a fresh storm is sweeping through the enclave. In a statement, the movement urged the UN and relief agencies to “break their cycle of silence and inaction, and to move immediately to save what can still be saved”. “By exploiting the suffering of the displaced, and denying them their fundamental right to warm shelter, the occupation is committing a full-fledged war crime – a cynical, coercive tactic aimed at breaking the will of our people and deepening their tragedy,” the statement reads. Some 20,000 tents have already been swamped by torrential rains, with Palestinian aid workers warning that the latest storm is likely to damage twice the number of tents as the last storm earlier this month.",
+      "published": "2026-12-02T12:16:45.000Z",
+      "image": "",
+      "author": "Katherine Hearst"
+    },
+    {
       "sourceId": "memo",
       "sourceName": "Middle East Monitor",
       "url": "https://www.middleeastmonitor.com/20261202-the-30-second-400-bike-ad-americas-israel-first-chorus-didnt-want-you-to-see",
@@ -1336,6 +1376,46 @@
       "author": "Michael F. Brown"
     },
     {
+      "sourceId": "mee",
+      "sourceName": "Middle East Eye",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/naftali-bennett-crushes-possible-eisenkot-led-government-israeli-media",
+      "title": "Naftali Bennett crushes possible Eisenkot-led government, Israeli media reports",
+      "excerpt": "Naftali Bennett crushes possible Eisenkot-led government, Israeli media reports Naftali Bennett, leader of the opposition B'Yachad party and former Israeli prime minister, said on Wednesday that a government backed by the Arab-led Joint List was unacceptable. His stance makes the formation of an Eisenkot-led government dependent on the backing of the ultra-orthodox Haredi parties, which he also attacked in his statement. \"We will not support a 48-member minority government including the Joint List,\" Bennet said. \"We will not join forces with those who hate Israel and define the war on Gaza as a genocide,\" he added. Meanwhile, Bennett attacked the Haredim, describing them as \"draft dodgers\" and emphasising that ending their exemption from joining the Israeli army was a \"core promise\" of the Change Bloc, the coalition of opposition forces against Prime Minister Benjamin Netanyahu. On Tuesd",
+      "published": "2026-12-02T20:24:27.000Z",
+      "image": "",
+      "author": "Hossam Desouky"
+    },
+    {
+      "sourceId": "mee",
+      "sourceName": "Middle East Eye",
+      "url": "https://www.middleeasteye.net/news/israel-likely-committed-war-crimes-and-crimes-against-humanity-lebanon-un-finds",
+      "title": "Israel likely committed war crimes and crimes against humanity in Lebanon, UN finds",
+      "excerpt": "Israel likely committed war crimes and crimes against humanity in Lebanon, UN finds Submitted by Yasmine El-Sabawi on Wed, 12/02/2026 - 17:21 Investigators only examined the three-month period after the US and Israel launched their war on Iran earlier this year Ahmed Fakih mourns beside the grave of his son, killed in an Israeli strike, at a cemetery also damaged in an Israeli strike, in their town of Nabatieh al-Fawqa, southern Lebanon, on 29 November 2026 (Zohra Bensemra/Reuters) Off The United Nations said on Tuesday that Israel likely committed war crimes and crimes against humanity in its war on Lebanon. This follows the international body's assessment - twice - that Israel has done the same in Gaza. Israel's caretaker prime minister, Benjamin Netanyahu, remains the subject of an outstanding warrant for war crimes and crimes against humanity from the International Criminal Court, as",
+      "published": "2026-12-02T20:19:45.000Z",
+      "image": "",
+      "author": "Yasmine El-Sabawi"
+    },
+    {
+      "sourceId": "aljazeera-en",
+      "sourceName": "Al Jazeera English",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/2/israeli-authorities-demolish-settler-outposts-after-church-attacks",
+      "title": "Israeli authorities demolish settler outposts after church attacks",
+      "excerpt": "A rare Israeli crackdown on settler violence following attacks on Palestinian Christians was short-lived.",
+      "published": "2026-12-02T18:51:38.000Z",
+      "image": "",
+      "author": ""
+    },
+    {
+      "sourceId": "anadolu",
+      "sourceName": "Anadolu Agency",
+      "url": "https://www.aa.com.tr/en/world/russia-condemns-israeli-occupier-attacks-on-west-bank-churches/4145903",
+      "title": "Russia condemns Israeli occupier attacks on West Bank churches",
+      "excerpt": "Russian Foreign Ministry calls attacks ‘acts of vandalism and religious intolerance’",
+      "published": "2026-12-02T18:50:13.000Z",
+      "image": "",
+      "author": ""
+    },
+    {
       "sourceId": "aljazeera-en",
       "sourceName": "Al Jazeera English",
       "url": "https://www.aljazeera.com/video/inside-story/2026/12/2/will-condemnation-of-israeli-settler-attacks-change-anything-2",
@@ -1494,46 +1574,6 @@
       "published": "2026-12-02T13:00:23.000Z",
       "image": "",
       "author": ""
-    },
-    {
-      "sourceId": "anadolu",
-      "sourceName": "Anadolu Agency",
-      "url": "https://www.aa.com.tr/en/europe/sweden-urges-additional-eu-sanctions-on-extremist-settlers-after-west-bank-church-attacks/4145494",
-      "title": "Sweden urges additional EU sanctions on ‘extremist settlers’ after West Bank church attacks",
-      "excerpt": "Foreign minister condemns attacks on Christian communities, calls for accountability",
-      "published": "2026-12-02T12:50:47.000Z",
-      "image": "",
-      "author": ""
-    },
-    {
-      "sourceId": "aljazeera-en",
-      "sourceName": "Al Jazeera English",
-      "url": "https://www.aljazeera.com/features/2026/12/2/displaced-families-seek-shelter-from-another-storm-as-flooding-hits-gaza",
-      "title": "Displaced families seek shelter from another storm as flooding hits Gaza",
-      "excerpt": "Palestinians fear another night of flooding as heavy rain exposes the dangers of life in Gaza.",
-      "published": "2026-12-02T12:47:28.000Z",
-      "image": "",
-      "author": ""
-    },
-    {
-      "sourceId": "anadolu",
-      "sourceName": "Anadolu Agency",
-      "url": "https://www.aa.com.tr/en/europe/uks-top-cleric-denounces-outrageous-israeli-occupier-attacks-on-churches-in-west-bank/4145487",
-      "title": "UK's top cleric denounces 'outrageous' Israeli occupier attacks on churches in West Bank",
-      "excerpt": "'They are part of a terrifying campaign of settler harassment and violence being carried out against Palestinians in the West Bank,' says Archbishop of Canterbury Sarah Mullally",
-      "published": "2026-12-02T12:47:13.000Z",
-      "image": "",
-      "author": ""
-    },
-    {
-      "sourceId": "mee",
-      "sourceName": "Middle East Eye",
-      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/hamas-calls-un-aid-agencies-push-entry-shelter-aid-gaza",
-      "title": "Hamas calls on UN, aid agencies to push for entry of shelter aid into Gaza",
-      "excerpt": "Hamas calls on UN, aid agencies to push for entry of shelter aid into Gaza Hamas has called on the UN and aid agencies to move to lift Israeli restrictions on shelter materials entering Gaza, as a fresh storm is sweeping through the enclave. In a statement, the movement urged the UN and relief agencies to “break their cycle of silence and inaction, and to move immediately to save what can still be saved”. “By exploiting the suffering of the displaced, and denying them their fundamental right to warm shelter, the occupation is committing a full-fledged war crime – a cynical, coercive tactic aimed at breaking the will of our people and deepening their tragedy,” the statement reads. Some 20,000 tents have already been swamped by torrential rains, with Palestinian aid workers warning that the latest storm is likely to damage twice the number of tents as the last storm earlier this month.",
-      "published": "2026-12-02T12:16:45.000Z",
-      "image": "",
-      "author": "Katherine Hearst"
     }
   ],
   "langCursor": 0
