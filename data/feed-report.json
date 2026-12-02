@@ -7,7 +7,7 @@
       "name": "Al Jazeera English",
       "ok": true,
       "received": 25,
-      "kept": 4,
+      "kept": 3,
       "error": null
     },
     {
@@ -31,7 +31,7 @@
       "name": "Anadolu Agency",
       "ok": true,
       "received": 30,
-      "kept": 1,
+      "kept": 3,
       "error": null
     },
     {
@@ -53,11 +53,11 @@
     {
       "id": "electronic-intifada",
       "name": "The Electronic Intifada",
-      "ok": false,
-      "received": 0,
-      "kept": 0,
-      "error": "HTTP 403"
+      "ok": true,
+      "received": 20,
+      "kept": 9,
+      "error": null
     }
   ],
-  "fetchedAt": "2026-12-02T20:54:10.861Z"
+  "fetchedAt": "2026-12-02T22:35:58.409Z"
 }

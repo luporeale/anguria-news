@@ -4,6 +4,56 @@
   "lastFactcheckAt": null,
   "pending": [
     {
+      "sourceId": "mee",
+      "sourceName": "Middle East Eye",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/gazas-health-ministry-imposes-emergency-fuel-rationing-across-remaining",
+      "title": "Gaza's health ministry imposes emergency fuel rationing across remaining hospitals",
+      "excerpt": "Gaza's health ministry imposes emergency fuel rationing across remaining hospitals Gaza's health ministry has said it has imposed emergency fuel rationing across its remaining hospitals as supplies have ground to a halt. The measures- introduced after the World Health Organization announced that fuel deliveries had been stopped amid funding shortages- will see operating theatres running at 50 percent, with air conditioning, ventilation and sterilising equipment switched off. Oxygen stations will function at half capacity, with hours for laboratories and blood banks reduced. The ministry said the measures were “only an attempt to delay the catastrophic and dangerous consequences of the crisis” by five to six days, “after which hospitals will enter a state of complete paralysis unless there is urgent intervention”.",
+      "published": "2026-12-02T13:58:31.000Z",
+      "image": "",
+      "author": "Katherine Hearst"
+    },
+    {
+      "sourceId": "memo",
+      "sourceName": "Middle East Monitor",
+      "url": "https://www.middleeastmonitor.com/20261202-unesco-adds-kaak-al-quds-to-palestinian-cultural-heritage-list",
+      "title": "UNESCO adds Ka’ak Al-Quds to Palestinian cultural heritage list",
+      "excerpt": "UNESCO on Wednesday added Ka’ak Al-Quds, a traditional sesame-covered bread, to its Representative List of the Intangible Cultural Heritage of Humanity, recognizing a longstanding Palestinian culinary tradition and drawing a welcome from Palestinian officials, Anadolu reports. The UN Educational, Scientific and Cultural Organization lists it as inscribed in 2026 during the 21st session of its Intergovernmental Committee for the Safeguarding of the Intangible Cultural Heritage (21.COM), according to its website. The nomination was submitted by the State of Palestine under the title “Ka’ak Al-Quds, Jerusalem sesame bread.” In a post on the US social media platform X, UNESCO announced the inscription of “Jerusalem bagel, State of Palestine” on the list. The decision was taken during the committee’s 21st session in […]",
+      "published": "2026-12-02T13:56:32.000Z",
+      "image": "https://www.middleeastmonitor.com/wp-content/uploads/2026/12/thumbs_b_c_bf69503035be34e86aeb4b489ab7c3c9-1-1.jpg",
+      "author": "EditorMehdi"
+    },
+    {
+      "sourceId": "memo",
+      "sourceName": "Middle East Monitor",
+      "url": "https://www.middleeastmonitor.com/20261202-uk-charity-aiding-israels-illegal-colonisation-of-hebron-shuts-down-after-exposure",
+      "title": "UK charity aiding Israel’s illegal colonisation of Hebron shuts down after exposure",
+      "excerpt": "A British charity that sent nearly £200,000 ($268,000) to a religious school at the heart of plans to expand the illegal Israeli settlement in Hebron has stopped operating, The Guardian has revealed. The UK-registered charity, Friends of Yeshivat Shavei Hevron, bankrolled the Shavei Hevron religious school (yeshiva) in the occupied West Bank city for five years, from 2019 to 2024. In June, Israel approved a new dormitory for the school, a day after far-right Finance Minister Bezalel Smotrich tore up the Hebron Agreement and stripped the city’s Palestinian municipality of its planning powers. The charity stopped operating in August, a month after The Guardian first reported on its donations. The Charity Commission, which regulates charities in England and Wales, removed […]",
+      "published": "2026-12-02T13:33:52.000Z",
+      "image": "https://www.middleeastmonitor.com/wp-content/uploads/2026/11/AA-20261114-43078841-43078814-ISRAELI_SETTLERS_RAID_HEBRONS_OLD_CITY_UNDER_MILITARY_PROTECTION.jpg",
+      "author": "EditorMehdi"
+    },
+    {
+      "sourceId": "aljazeera-en",
+      "sourceName": "Al Jazeera English",
+      "url": "https://www.aljazeera.com/news/2026/12/2/unesco-recognises-jerusalem-bagel-as-palestinian-cultural-heritage",
+      "title": "UNESCO recognises Jerusalem bagel as Palestinian cultural heritage",
+      "excerpt": "Palestinian Foreign Ministry says the decision affirms the 'tangible and intangible Palestinian heritage of Jerusalem'.",
+      "published": "2026-12-02T13:04:46.000Z",
+      "image": "",
+      "author": ""
+    },
+    {
+      "sourceId": "aljazeera-en",
+      "sourceName": "Al Jazeera English",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/2/floods-in-gaza-leave-families-facing-harsh-tent-conditions",
+      "title": "Floods in Gaza leave families facing harsh tent conditions",
+      "excerpt": "Severe rainstorms have caused deep flooding among the tents of displaced Palestinians in Gaza.",
+      "published": "2026-12-02T13:00:23.000Z",
+      "image": "",
+      "author": ""
+    },
+    {
       "sourceId": "anadolu",
       "sourceName": "Anadolu Agency",
       "url": "https://www.aa.com.tr/en/europe/sweden-urges-additional-eu-sanctions-on-extremist-settlers-after-west-bank-church-attacks/4145494",
@@ -1376,6 +1426,46 @@
       "author": "Michael F. Brown"
     },
     {
+      "sourceId": "anadolu",
+      "sourceName": "Anadolu Agency",
+      "url": "https://www.aa.com.tr/en/world/king-charles-condemns-attacks-by-israeli-occupiers-on-west-bank-churches-texas-mosque-fires/4146025",
+      "title": "King Charles condemns attacks by Israeli occupiers on West Bank churches, Texas mosque fires",
+      "excerpt": "British monarch calls for protection of religious communities following incidents targeting religious sites",
+      "published": "2026-12-02T22:22:21.000Z",
+      "image": "",
+      "author": ""
+    },
+    {
+      "sourceId": "anadolu",
+      "sourceName": "Anadolu Agency",
+      "url": "https://www.aa.com.tr/en/world/bbc-announces-independent-review-of-coverage-of-israeli-palestinian-conflict/4146015",
+      "title": "BBC announces independent review of coverage of Israeli-Palestinian conflict",
+      "excerpt": "Former senior civil servant Jonathan Stephens will chair review, which will examine BBC coverage of Israel, Gaza, the occupied West Bank and hostilities in southern Lebanon over a two-year period",
+      "published": "2026-12-02T21:26:00.000Z",
+      "image": "",
+      "author": ""
+    },
+    {
+      "sourceId": "memo",
+      "sourceName": "Middle East Monitor",
+      "url": "https://www.middleeastmonitor.com/20261202-torture-lies-and-terror-anything-to-protect-israel-palestine-this-week",
+      "title": "Torture, Lies and Terror: Anything to Protect Israel | Palestine This Week",
+      "excerpt": "Israel’s security cabinet has approved a first deployment of the international stabilisation force in Gaza, just before Nickolay Mladenov reported to the UN Security Council. Mouin Rabbani calls it ‘a well-timed pantomime’. This week we ask who would send troops to Gaza when Israel says their only job is to disarm Hamas. We look at the attacks on churches and Christian villages in the occupied West Bank, and at a new report on confessions extracted by torture, published as Israel brings in its death penalty law. We also look at the coalition talks between Netanyahu and Gadi Eisenkot, and why Palestinian parties are kept out of power whoever wins. A UN tribunal has found that UNRWA sacked staff on Israeli […]",
+      "published": "2026-12-02T21:01:57.000Z",
+      "image": "https://www.middleeastmonitor.com/wp-content/uploads/2026/12/PalestineThisWeek-Cover-1.png",
+      "author": "Marwa A"
+    },
+    {
+      "sourceId": "aljazeera-en",
+      "sourceName": "Al Jazeera English",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/2/aje-onl-nf_guterres-highlights-ongoing-obstacles-to-gaza-peace-021226",
+      "title": "Guterres highlights ongoing obstacles to Gaza peace as term nears end",
+      "excerpt": "UN Secretary-General Antonio Guterres says that progress in Gaza remains difficult amid Israeli resistance.",
+      "published": "2026-12-02T20:56:13.000Z",
+      "image": "",
+      "author": ""
+    },
+    {
       "sourceId": "mee",
       "sourceName": "Middle East Eye",
       "url": "https://www.middleeasteye.net/live-blog/live-blog-update/naftali-bennett-crushes-possible-eisenkot-led-government-israeli-media",
@@ -1496,6 +1586,16 @@
       "author": "Imran Mulla"
     },
     {
+      "sourceId": "electronic-intifada",
+      "sourceName": "The Electronic Intifada",
+      "url": "https://electronicintifada.net/content/imtithals-story-i-pray-god-stands-me/51787",
+      "title": "Imtithal’s story: “I pray that God stands by me”",
+      "excerpt": "At a camp for displaced people in Gaza City, a woman approached and asked me to listen to her story. This is what she said.",
+      "published": "2026-12-02T15:04:23.000Z",
+      "image": "https://electronicintifada.net/sites/default/files/styles/mailchimp/public/2026-12/251126_nuseirat_hj_013.jpg?itok=0JbMoDTh",
+      "author": "Nour Abo Aisha"
+    },
+    {
       "sourceId": "aljazeera-en",
       "sourceName": "Al Jazeera English",
       "url": "https://www.aljazeera.com/gallery/2026/12/2/photos-thousands-displaced-in-gaza-as-winter-storm-wreaks-havoc",
@@ -1524,56 +1624,6 @@
       "published": "2026-12-02T14:28:29.000Z",
       "image": "https://www.middleeastmonitor.com/wp-content/uploads/2026/12/AA-20261201-43229895-43229883-ISRAELI_SETTLERS_SET_FIRE_TO_A_CHURCH_IN_THE_WEST_BANK-2-1.jpg",
       "author": "EditorMehdi"
-    },
-    {
-      "sourceId": "mee",
-      "sourceName": "Middle East Eye",
-      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/gazas-health-ministry-imposes-emergency-fuel-rationing-across-remaining",
-      "title": "Gaza's health ministry imposes emergency fuel rationing across remaining hospitals",
-      "excerpt": "Gaza's health ministry imposes emergency fuel rationing across remaining hospitals Gaza's health ministry has said it has imposed emergency fuel rationing across its remaining hospitals as supplies have ground to a halt. The measures- introduced after the World Health Organization announced that fuel deliveries had been stopped amid funding shortages- will see operating theatres running at 50 percent, with air conditioning, ventilation and sterilising equipment switched off. Oxygen stations will function at half capacity, with hours for laboratories and blood banks reduced. The ministry said the measures were “only an attempt to delay the catastrophic and dangerous consequences of the crisis” by five to six days, “after which hospitals will enter a state of complete paralysis unless there is urgent intervention”.",
-      "published": "2026-12-02T13:58:31.000Z",
-      "image": "",
-      "author": "Katherine Hearst"
-    },
-    {
-      "sourceId": "memo",
-      "sourceName": "Middle East Monitor",
-      "url": "https://www.middleeastmonitor.com/20261202-unesco-adds-kaak-al-quds-to-palestinian-cultural-heritage-list",
-      "title": "UNESCO adds Ka’ak Al-Quds to Palestinian cultural heritage list",
-      "excerpt": "UNESCO on Wednesday added Ka’ak Al-Quds, a traditional sesame-covered bread, to its Representative List of the Intangible Cultural Heritage of Humanity, recognizing a longstanding Palestinian culinary tradition and drawing a welcome from Palestinian officials, Anadolu reports. The UN Educational, Scientific and Cultural Organization lists it as inscribed in 2026 during the 21st session of its Intergovernmental Committee for the Safeguarding of the Intangible Cultural Heritage (21.COM), according to its website. The nomination was submitted by the State of Palestine under the title “Ka’ak Al-Quds, Jerusalem sesame bread.” In a post on the US social media platform X, UNESCO announced the inscription of “Jerusalem bagel, State of Palestine” on the list. The decision was taken during the committee’s 21st session in […]",
-      "published": "2026-12-02T13:56:32.000Z",
-      "image": "https://www.middleeastmonitor.com/wp-content/uploads/2026/12/thumbs_b_c_bf69503035be34e86aeb4b489ab7c3c9-1-1.jpg",
-      "author": "EditorMehdi"
-    },
-    {
-      "sourceId": "memo",
-      "sourceName": "Middle East Monitor",
-      "url": "https://www.middleeastmonitor.com/20261202-uk-charity-aiding-israels-illegal-colonisation-of-hebron-shuts-down-after-exposure",
-      "title": "UK charity aiding Israel’s illegal colonisation of Hebron shuts down after exposure",
-      "excerpt": "A British charity that sent nearly £200,000 ($268,000) to a religious school at the heart of plans to expand the illegal Israeli settlement in Hebron has stopped operating, The Guardian has revealed. The UK-registered charity, Friends of Yeshivat Shavei Hevron, bankrolled the Shavei Hevron religious school (yeshiva) in the occupied West Bank city for five years, from 2019 to 2024. In June, Israel approved a new dormitory for the school, a day after far-right Finance Minister Bezalel Smotrich tore up the Hebron Agreement and stripped the city’s Palestinian municipality of its planning powers. The charity stopped operating in August, a month after The Guardian first reported on its donations. The Charity Commission, which regulates charities in England and Wales, removed […]",
-      "published": "2026-12-02T13:33:52.000Z",
-      "image": "https://www.middleeastmonitor.com/wp-content/uploads/2026/11/AA-20261114-43078841-43078814-ISRAELI_SETTLERS_RAID_HEBRONS_OLD_CITY_UNDER_MILITARY_PROTECTION.jpg",
-      "author": "EditorMehdi"
-    },
-    {
-      "sourceId": "aljazeera-en",
-      "sourceName": "Al Jazeera English",
-      "url": "https://www.aljazeera.com/news/2026/12/2/unesco-recognises-jerusalem-bagel-as-palestinian-cultural-heritage",
-      "title": "UNESCO recognises Jerusalem bagel as Palestinian cultural heritage",
-      "excerpt": "Palestinian Foreign Ministry says the decision affirms the 'tangible and intangible Palestinian heritage of Jerusalem'.",
-      "published": "2026-12-02T13:04:46.000Z",
-      "image": "",
-      "author": ""
-    },
-    {
-      "sourceId": "aljazeera-en",
-      "sourceName": "Al Jazeera English",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/2/floods-in-gaza-leave-families-facing-harsh-tent-conditions",
-      "title": "Floods in Gaza leave families facing harsh tent conditions",
-      "excerpt": "Severe rainstorms have caused deep flooding among the tents of displaced Palestinians in Gaza.",
-      "published": "2026-12-02T13:00:23.000Z",
-      "image": "",
-      "author": ""
     }
   ],
   "langCursor": 0
