@@ -4,6 +4,106 @@
   "lastFactcheckAt": null,
   "pending": [
     {
+      "sourceId": "memo",
+      "sourceName": "Middle East Monitor",
+      "url": "https://www.middleeastmonitor.com/20261202-the-genocide-that-continued-through-the-ceasefire",
+      "title": "The genocide that continued through the ceasefire",
+      "excerpt": "There is a word for a truce that kills. The UN Independent International Commission of Inquiry found it in October 2026, on the eve of Israel’s election: genocidal acts had continued in Gaza through the October 2025 ceasefire, with Israeli authorities continuing “to commit genocidal acts with the genocidal intent to destroy, in whole or in part, the Palestinians in Gaza”. The guns paused. The genocide did not. Between the truce announced on 10th October 2025 and the end of September 2026, Israeli airstrikes, artillery and gunfire killed 1,431 Palestinians in Gaza, including 300 children. Israeli military control expanded from 53 to at least 60 per cent of the Strip, compressing a displaced population into shrinking, flood-prone zones. The “Yellow […]",
+      "published": "2026-12-02T07:44:36.000Z",
+      "image": "https://www.middleeastmonitor.com/wp-content/uploads/2026/11/AA-20261127-43202473-43202460-PALESTINIAN_LOSES_LIFE_IN_ISRAELI_DRONE_STRIKE_IN_NORTHERN_GAZA.jpg",
+      "author": "EditorMehdi"
+    },
+    {
+      "sourceId": "aljazeera-en",
+      "sourceName": "Al Jazeera English",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/2/gaza-storm-live-enclave-facing-worsening-humanitarian-situation",
+      "title": "Gaza storm live: Enclave facing worsening humanitarian situation",
+      "excerpt": "A winter storm deepens Gaza's crisis, leaving displaced families struggling with tents amid relentless war impacts.",
+      "published": "2026-12-02T07:42:12.000Z",
+      "image": "",
+      "author": ""
+    },
+    {
+      "sourceId": "anadolu",
+      "sourceName": "Anadolu Agency",
+      "url": "https://www.aa.com.tr/en/world/israeli-army-launches-operation-in-west-bank-after-occupiers-attack-churches/4144879",
+      "title": "Israeli army launches operation in West Bank after occupiers attack churches",
+      "excerpt": "Occupiers set fire to church, attempt to burn another; target monastery in occupied West Bank",
+      "published": "2026-12-02T07:37:07.000Z",
+      "image": "",
+      "author": ""
+    },
+    {
+      "sourceId": "aljazeera-en",
+      "sourceName": "Al Jazeera English",
+      "url": "https://www.aljazeera.com/news/2026/12/2/israeli-forces-launch-operation-targeting-six-illegal-west-bank-settlements",
+      "title": "Israeli forces launch operation targeting six illegal West Bank settlements",
+      "excerpt": "The operation targeting 'flashpoints of violence' comes a day after Israeli settlers attacked two Christian churches.",
+      "published": "2026-12-02T06:28:31.000Z",
+      "image": "",
+      "author": ""
+    },
+    {
+      "sourceId": "aljazeera-en",
+      "sourceName": "Al Jazeera English",
+      "url": "https://www.aljazeera.com/news/2026/12/2/israeli-landfill-closure-fuels-environmental-crisis-in-occupied-west-bank",
+      "title": "Israeli landfill closure fuels environmental crisis in occupied West Bank",
+      "excerpt": "Waste piled up for three weeks across Palestinian towns near Jerusalem, forcing residents to burn or bury rubbish.",
+      "published": "2026-12-02T05:52:42.000Z",
+      "image": "",
+      "author": ""
+    },
+    {
+      "sourceId": "mee",
+      "sourceName": "Middle East Eye",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/spains-far-right-surge-praised-israel",
+      "title": "Spain’s Far-Right surge praised by Israel",
+      "excerpt": "Spain’s Far-Right surge praised by Israel Social media is a storm with footage of Nazi salutes as the far-right surges in Spain. Prime Minister Pedro Sanchez has conceded defeat after a right wing coalition prepares to replace his government. And while Israeli far right leaders celebrate the victory of the right in Spain, churches have been attacked across the occupied West Bank by Israeli settlers. Although Israeli politicians across the spectrum have condemned the attacks, many still question their role in the surging violence across Palestinian territories. Middle East Eye's James Schneider and Tamara Himani break it all down.",
+      "published": "2026-12-02T03:48:43.000Z",
+      "image": "",
+      "author": "Mera Aladam"
+    },
+    {
+      "sourceId": "mee",
+      "sourceName": "Middle East Eye",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/watch-gaza-school-builds-flood-barrier-cooking-pots-ahead-winter-storm",
+      "title": "Watch: Gaza school builds flood barrier from cooking pots ahead of winter storm",
+      "excerpt": "Watch: Gaza school builds flood barrier from cooking pots ahead of winter storm Old, damaged cooking pots from World Central Kitchen have been repurposed into a makeshift retaining wall at the Ilham and Amal Secondary School in al-Mawasi, west of Khan Younis in southern Gaza. The school, which consists of tents serving as classrooms for displaced Palestinian students, is using the barrier to protect against flooding, soil erosion and rainwater runoff. The initiative comes as a powerful winter storm approaches, raising fears of a repeat of an earlier storm that flooded the school and damaged classrooms. Working with limited resources, school administrators have taken steps to protect students from the incoming rain and cold. A school for displaced Palestinian students in southern Gaza has repurposed damaged cooking pots from World Central Kitchen to build a makeshift wall protecting its c",
+      "published": "2026-12-02T00:37:06.000Z",
+      "image": "",
+      "author": "Mera Aladam"
+    },
+    {
+      "sourceId": "aljazeera-en",
+      "sourceName": "Al Jazeera English",
+      "url": "https://www.aljazeera.com/news/2026/12/2/un-general-assembly-backs-end-to-israels-unlawful-presence-in-palestine",
+      "title": "UN General Assembly backs end to Israel’s ‘unlawful presence’ in Palestine",
+      "excerpt": "UN backs resolutions reaffirming Palestinian self-determination and opposing Israel’s occupation of the Syrian Golan.",
+      "published": "2026-12-02T00:18:17.000Z",
+      "image": "",
+      "author": ""
+    },
+    {
+      "sourceId": "mee",
+      "sourceName": "Middle East Eye",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-arabia-qatar-egypt-jordan-kuwait-france-condemn-israeli-settler",
+      "title": "Saudi Arabia, Qatar, Egypt, Jordan, Kuwait, France condemn Israeli settler attacks on Palestinians",
+      "excerpt": "Saudi Arabia, Qatar, Egypt, Jordan, Kuwait, France condemn Israeli settler attacks on Palestinians The Saudi Arabian Ministry of Foreign Affairs condemned the escalating crimes committed by Israeli settlers against Palestinians in the occupied West Bank following the latest attack targeting two churches in Palestinian Christian towns near Ramallah early on Tuesday. In a statement, Egypt's foreign ministry also warned of the grave danger posed by continued attacks on places of worship, noting that they provoke the sentiments of millions around the world, fuel religious tensions, and undermine prospects for achieving peace and stability in the region. The Qatari Ministry of Foreign Affairs asserted that these attacks constitute a blatant violation of international laws, charters, and resolutions that guarantee the protection of places of worship. The Kuwaiti foreign ministry held Israeli a",
+      "published": "2026-12-01T22:35:30.000Z",
+      "image": "",
+      "author": "Fleur Hargreaves"
+    },
+    {
+      "sourceId": "mee",
+      "sourceName": "Middle East Eye",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/fuel-shortages-threaten-life-saving-operations-gaza-says-who-chief",
+      "title": "Fuel shortages threaten 'life saving operations' in Gaza, says WHO chief",
+      "excerpt": "Fuel shortages threaten 'life saving operations' in Gaza, says WHO chief Director general of the World Health Organisation (WHO) Tedros Adhanom Ghebreyesus warned on Tuesday that fuel shortages could have severe impacts on critical health services in Gaza. “Fuel shortages threaten to shut down critical life-saving health operations in Gaza, while hospitals and health facilities are struggling to keep essential services running,” the WHO chief said in a post on X. “Without urgent fuel deliveries, life support, intensive care and maternal health services are at risk of shutting down,” he added, highlighting Israel's restrictions on fuel and energy supplies as responsible and the lack of funding for compounding the crisis. Fuel shortages threaten to shut down critical life-saving health operations in #Gaza, while hospitals and health facilities are struggling to keep essential services runn",
+      "published": "2026-12-01T22:10:07.000Z",
+      "image": "",
+      "author": "Fleur Hargreaves"
+    },
+    {
       "sourceId": "aljazeera-en",
       "sourceName": "Al Jazeera English",
       "url": "https://www.aljazeera.com/news-analysis/2026/12/1/what-would-it-take-for-palestinians-to-vote-before-september-2027",
@@ -1046,6 +1146,96 @@
       "author": "Michael F. Brown"
     },
     {
+      "sourceId": "mee",
+      "sourceName": "Middle East Eye",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/hamas-calls-un-aid-agencies-push-entry-shelter-aid-gaza",
+      "title": "Hamas calls on UN, aid agencies to push for entry of shelter aid into Gaza",
+      "excerpt": "Hamas calls on UN, aid agencies to push for entry of shelter aid into Gaza Hamas has called on the UN and aid agencies to move to lift Israeli restrictions on shelter materials entering Gaza, as a fresh storm is sweeping through the enclave. In a statement, the movement urged the UN and relief agencies to “break their cycle of silence and inaction, and to move immediately to save what can still be saved”. “By exploiting the suffering of the displaced, and denying them their fundamental right to warm shelter, the occupation is committing a full-fledged war crime – a cynical, coercive tactic aimed at breaking the will of our people and deepening their tragedy,” the statement reads. Some 20,000 tents have already been swamped by torrential rains, with Palestinian aid workers warning that the latest storm is likely to damage twice the number of tents as the last storm earlier this month.",
+      "published": "2026-12-02T12:16:45.000Z",
+      "image": "",
+      "author": "Katherine Hearst"
+    },
+    {
+      "sourceId": "memo",
+      "sourceName": "Middle East Monitor",
+      "url": "https://www.middleeastmonitor.com/20261202-the-30-second-400-bike-ad-americas-israel-first-chorus-didnt-want-you-to-see",
+      "title": "The 30-second, $400 bike ad America’s Israel-first chorus didn’t want you to see",
+      "excerpt": "The most revealing aspect of NBC’s decision to stop airing an advertisement opposing American military aid to Israel is not that a television network succumbed to political pressure. It is what the controversy exposes about managing the political discourse and the machinery protecting Israel from public accountability. The advertisement, produced by the Institute for Middle East Understanding (IMEU) Policy Project (NoMoreforIsrael), made an ingenuous and effective point. It juxtaposed an American girl saving $400 over a year to buy a bicycle with Meral al-Babli, a nine-year-old amputee Palestinian girl from Gaza. The narrator explained that, every three seconds, American taxpayers send $400 to fund Israel’s war machine. Just 30 seconds: no polemic, no complicated geopolitical argument, no ideological manifesto. A […]",
+      "published": "2026-12-02T12:15:11.000Z",
+      "image": "https://www.middleeastmonitor.com/wp-content/uploads/2025/08/AA-20250806-38754416-38754406-PROPALESTINIAN_DEMONSTRATORS_PROTEST_NBC_AND_FOX_NEWS.jpg",
+      "author": "EditorMehdi"
+    },
+    {
+      "sourceId": "mee",
+      "sourceName": "Middle East Eye",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/three-hospitalised-after-building-collapses-gaza-city-amid-heavy-rain",
+      "title": "Three hospitalised after building collapses in Gaza City amid heavy rain",
+      "excerpt": "Three hospitalised after building collapses in Gaza City amid heavy rain Three Palestinians have been transferred to hospitals for treatment for injuries sustained after a damaged building collapsed amid heavy rains in Gaza City, Al Jazeera reports. The building, which had been damaged in previous Israeli bombardment, collapsed on Wednesday amid a storm in the Sheikh Ajlin neighborhood, southwest of Gaza City, according to Wafa news agency. Some 20,000 tents have been flooded or damaged in the second storm to batter the enclave in less than a month. NGOs have warned that the number of tents flooded in the upcoming storm is set to double this time. Meanwhile, rainwater has inundated the emergency and radiology departments in Nasser Hospital forcing them to halt services.",
+      "published": "2026-12-02T12:04:44.000Z",
+      "image": "",
+      "author": "Katherine Hearst"
+    },
+    {
+      "sourceId": "aljazeera-en",
+      "sourceName": "Al Jazeera English",
+      "url": "https://www.aljazeera.com/news/2026/12/2/pope-leo-condemns-racist-settler-attacks-on-palestinian-churches",
+      "title": "Pope Leo condemns ‘racist’ settler attacks on Palestinian churches",
+      "excerpt": "Roman Catholic church leader says Palestinians should have the right to live in peace, with dignity in their own land.",
+      "published": "2026-12-02T11:56:59.000Z",
+      "image": "",
+      "author": ""
+    },
+    {
+      "sourceId": "anadolu",
+      "sourceName": "Anadolu Agency",
+      "url": "https://www.aa.com.tr/en/turkiye/palestinian-singer-saint-levant-to-perform-in-istanbul-on-dec-10/4145367",
+      "title": "Palestinian singer Saint Levant to perform in Istanbul on Dec. 10",
+      "excerpt": "Singer-songwriter to bring multilingual repertoire and stage production inspired by 1990s Levantine cabaret culture to Türkiye's Volkswagen Arena",
+      "published": "2026-12-02T11:32:11.000Z",
+      "image": "",
+      "author": ""
+    },
+    {
+      "sourceId": "mee",
+      "sourceName": "Middle East Eye",
+      "url": "https://www.middleeasteye.net/news/tens-thousands-tents-flooded-gaza-intense-rainfall",
+      "title": "Tens of thousands of tents flooded in Gaza by intense rainfall",
+      "excerpt": "Tens of thousands of tents flooded in Gaza by intense rainfall Submitted by Alex MacDonald on Wed, 12/02/2026 - 10:29 Israel's blockade on aid entering the enclave has exacerbated a spiralling humanitarian crisis A Palestinian man walks along a street lined with destroyed buildings during rainy weather in Gaza City on 2 December 2026 (Omar al-Qattaa/AFP) Off Tens of thousands of tents have been flooded in the Gaza Strip after the enclave was hit by intense rainfall, exacerbating the already dire humanitarian situation caused by Israel's siege of the Palestinian territory. Wafa news agency reports that an estimated 20,000 tents have been flooded or damaged in northern Gaza's Deir al-Balah, and al-Mawasi in the besieged territory's south. Emergency teams warned that over 2,000 buildings damaged by Israeli bombardment are at risk of collapse as the storm gathers strength. They added that th",
+      "published": "2026-12-02T11:24:30.000Z",
+      "image": "",
+      "author": "Alex MacDonald"
+    },
+    {
+      "sourceId": "anadolu",
+      "sourceName": "Anadolu Agency",
+      "url": "https://www.aa.com.tr/en/world/-racist-and-anti-christian-pope-condemns-israeli-occupier-attacks-on-west-bank-churches/4145331",
+      "title": "‘Racist and anti-Christian’: Pope condemns Israeli occupier attacks on West Bank churches",
+      "excerpt": "Pontiff calls for Palestinians' right to live in peace, dignity in their own land to be recognized, guaranteed",
+      "published": "2026-12-02T11:09:32.000Z",
+      "image": "",
+      "author": ""
+    },
+    {
+      "sourceId": "memo",
+      "sourceName": "Middle East Monitor",
+      "url": "https://www.middleeastmonitor.com/20261202-doctors-without-borders-warns-aid-restrictions-in-gaza-are-fuelling-disease-as-winter-sets-in",
+      "title": "Doctors Without Borders warns aid restrictions in Gaza are fuelling disease as winter sets in",
+      "excerpt": "Doctors Without Borders (Médecins Sans Frontières – MSF) warned Tuesday of deteriorating health conditions in the Gaza Strip as restrictions on the entry of essential supplies and shelter materials continue, leaving displaced Palestinians exposed to harsh winter conditions and increasing the spread of disease, particularly among children. In a statement, the humanitarian organization said the ongoing Israeli blockade has forced Palestinians into catastrophic living and health conditions, warning that inadequate tents and shelters expose families to preventable illnesses, injuries and deaths. Felipe Ribeiro, MSF’s program coordinator in Palestine, said essential supplies, including tents, tarpaulins and blankets, are available, but the necessary permits for their entry into Gaza are not being granted. READ: Doctors Without Borders denounces Israeli strike on Gaza clinic […]",
+      "published": "2026-12-02T10:38:25.000Z",
+      "image": "https://www.middleeastmonitor.com/wp-content/uploads/2026/12/AA-20261202-43240410-43240378-WINTER_WEATHER_WORSENS_LIVING_CONDITIONS_FOR_DISPLACED_PALESTINIANS_IN_GAZA-1.jpg",
+      "author": "EditorMehdi"
+    },
+    {
+      "sourceId": "mee",
+      "sourceName": "Middle East Eye",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/gazas-government-instructs-emergency-teams-not-leave-posts-under-any",
+      "title": "Gaza's government instructs emergency teams not to leave posts 'under any circumstances'",
+      "excerpt": "Gaza's government instructs emergency teams not to leave posts 'under any circumstances' Gaza's government has issued an alert calling for emergency staff to not leave their posts \"under any circumstances\" as a storm batters the enclave. The strip's Winter Emergency Commitee raised readiness to its highest level across all governorates, warning that the total rainfall could reach around 135mm. The committee instructed central and sub-operations rooms to stay in session “permanently and continuously” for the duration of the storm. It added that it was in direct contact with the UN Humanitarian Office (Ocha) and the Egyptian and Qatari committees “to accelerate urgent relief and technical interventions”. It further reported that its teams are working “at maximum possible capacity” to keep roads open and pump away pooled rainwater. Meanwhile, Gaza officials have called on the international",
+      "published": "2026-12-02T10:30:50.000Z",
+      "image": "",
+      "author": "Katherine Hearst"
+    },
+    {
       "sourceId": "memo",
       "sourceName": "Middle East Monitor",
       "url": "https://www.middleeastmonitor.com/20261202-rain-threatens-nearly-1000-displacement-sites-in-gaza-as-storm-hits",
@@ -1054,6 +1244,16 @@
       "published": "2026-12-02T10:18:57.000Z",
       "image": "https://www.middleeastmonitor.com/wp-content/uploads/2026/12/AA-20261202-43239437-43239435-PALESTINIANS_STRUGGLE_TO_KEEP_WARM_IN_GAZA-1-1.jpg",
       "author": "EditorMehdi"
+    },
+    {
+      "sourceId": "aljazeera-en",
+      "sourceName": "Al Jazeera English",
+      "url": "https://www.aljazeera.com/news/2026/12/2/winter-storm-exposes-gazas-fragile-shelters-risks-meningitis-outbreak",
+      "title": "Winter storm exposes Gaza’s fragile shelters, risks meningitis outbreak",
+      "excerpt": "Displaced Palestinians face harsh winter with torn tarpaulins as at least 20,000 tents are flooded.",
+      "published": "2026-12-02T10:10:35.000Z",
+      "image": "",
+      "author": ""
     },
     {
       "sourceId": "anadolu",
@@ -1144,106 +1344,6 @@
       "published": "2026-12-02T07:51:00.000Z",
       "image": "https://www.middleeastmonitor.com/wp-content/uploads/2026/12/AA-20261201-43233699-43233684-ILLEGAL_ISRAELI_SETTLERS_SET_FIRE_TO_A_CATHOLIC_CHURCH_IN_THE_WEST_BANK-1.jpg",
       "author": "EditorMehdi"
-    },
-    {
-      "sourceId": "memo",
-      "sourceName": "Middle East Monitor",
-      "url": "https://www.middleeastmonitor.com/20261202-the-genocide-that-continued-through-the-ceasefire",
-      "title": "The genocide that continued through the ceasefire",
-      "excerpt": "There is a word for a truce that kills. The UN Independent International Commission of Inquiry found it in October 2026, on the eve of Israel’s election: genocidal acts had continued in Gaza through the October 2025 ceasefire, with Israeli authorities continuing “to commit genocidal acts with the genocidal intent to destroy, in whole or in part, the Palestinians in Gaza”. The guns paused. The genocide did not. Between the truce announced on 10th October 2025 and the end of September 2026, Israeli airstrikes, artillery and gunfire killed 1,431 Palestinians in Gaza, including 300 children. Israeli military control expanded from 53 to at least 60 per cent of the Strip, compressing a displaced population into shrinking, flood-prone zones. The “Yellow […]",
-      "published": "2026-12-02T07:44:36.000Z",
-      "image": "https://www.middleeastmonitor.com/wp-content/uploads/2026/11/AA-20261127-43202473-43202460-PALESTINIAN_LOSES_LIFE_IN_ISRAELI_DRONE_STRIKE_IN_NORTHERN_GAZA.jpg",
-      "author": "EditorMehdi"
-    },
-    {
-      "sourceId": "aljazeera-en",
-      "sourceName": "Al Jazeera English",
-      "url": "https://www.aljazeera.com/news/liveblog/2026/12/2/gaza-storm-live-enclave-facing-worsening-humanitarian-situation",
-      "title": "Gaza storm live: Enclave facing worsening humanitarian situation",
-      "excerpt": "A winter storm deepens Gaza's crisis, leaving displaced families struggling with tents amid relentless war impacts.",
-      "published": "2026-12-02T07:42:12.000Z",
-      "image": "",
-      "author": ""
-    },
-    {
-      "sourceId": "anadolu",
-      "sourceName": "Anadolu Agency",
-      "url": "https://www.aa.com.tr/en/world/israeli-army-launches-operation-in-west-bank-after-occupiers-attack-churches/4144879",
-      "title": "Israeli army launches operation in West Bank after occupiers attack churches",
-      "excerpt": "Occupiers set fire to church, attempt to burn another; target monastery in occupied West Bank",
-      "published": "2026-12-02T07:37:07.000Z",
-      "image": "",
-      "author": ""
-    },
-    {
-      "sourceId": "aljazeera-en",
-      "sourceName": "Al Jazeera English",
-      "url": "https://www.aljazeera.com/news/2026/12/2/israeli-forces-launch-operation-targeting-six-illegal-west-bank-settlements",
-      "title": "Israeli forces launch operation targeting six illegal West Bank settlements",
-      "excerpt": "The operation targeting 'flashpoints of violence' comes a day after Israeli settlers attacked two Christian churches.",
-      "published": "2026-12-02T06:28:31.000Z",
-      "image": "",
-      "author": ""
-    },
-    {
-      "sourceId": "aljazeera-en",
-      "sourceName": "Al Jazeera English",
-      "url": "https://www.aljazeera.com/news/2026/12/2/israeli-landfill-closure-fuels-environmental-crisis-in-occupied-west-bank",
-      "title": "Israeli landfill closure fuels environmental crisis in occupied West Bank",
-      "excerpt": "Waste piled up for three weeks across Palestinian towns near Jerusalem, forcing residents to burn or bury rubbish.",
-      "published": "2026-12-02T05:52:42.000Z",
-      "image": "",
-      "author": ""
-    },
-    {
-      "sourceId": "mee",
-      "sourceName": "Middle East Eye",
-      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/spains-far-right-surge-praised-israel",
-      "title": "Spain’s Far-Right surge praised by Israel",
-      "excerpt": "Spain’s Far-Right surge praised by Israel Social media is a storm with footage of Nazi salutes as the far-right surges in Spain. Prime Minister Pedro Sanchez has conceded defeat after a right wing coalition prepares to replace his government. And while Israeli far right leaders celebrate the victory of the right in Spain, churches have been attacked across the occupied West Bank by Israeli settlers. Although Israeli politicians across the spectrum have condemned the attacks, many still question their role in the surging violence across Palestinian territories. Middle East Eye's James Schneider and Tamara Himani break it all down.",
-      "published": "2026-12-02T03:48:43.000Z",
-      "image": "",
-      "author": "Mera Aladam"
-    },
-    {
-      "sourceId": "mee",
-      "sourceName": "Middle East Eye",
-      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/watch-gaza-school-builds-flood-barrier-cooking-pots-ahead-winter-storm",
-      "title": "Watch: Gaza school builds flood barrier from cooking pots ahead of winter storm",
-      "excerpt": "Watch: Gaza school builds flood barrier from cooking pots ahead of winter storm Old, damaged cooking pots from World Central Kitchen have been repurposed into a makeshift retaining wall at the Ilham and Amal Secondary School in al-Mawasi, west of Khan Younis in southern Gaza. The school, which consists of tents serving as classrooms for displaced Palestinian students, is using the barrier to protect against flooding, soil erosion and rainwater runoff. The initiative comes as a powerful winter storm approaches, raising fears of a repeat of an earlier storm that flooded the school and damaged classrooms. Working with limited resources, school administrators have taken steps to protect students from the incoming rain and cold. A school for displaced Palestinian students in southern Gaza has repurposed damaged cooking pots from World Central Kitchen to build a makeshift wall protecting its c",
-      "published": "2026-12-02T00:37:06.000Z",
-      "image": "",
-      "author": "Mera Aladam"
-    },
-    {
-      "sourceId": "aljazeera-en",
-      "sourceName": "Al Jazeera English",
-      "url": "https://www.aljazeera.com/news/2026/12/2/un-general-assembly-backs-end-to-israels-unlawful-presence-in-palestine",
-      "title": "UN General Assembly backs end to Israel’s ‘unlawful presence’ in Palestine",
-      "excerpt": "UN backs resolutions reaffirming Palestinian self-determination and opposing Israel’s occupation of the Syrian Golan.",
-      "published": "2026-12-02T00:18:17.000Z",
-      "image": "",
-      "author": ""
-    },
-    {
-      "sourceId": "mee",
-      "sourceName": "Middle East Eye",
-      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-arabia-qatar-egypt-jordan-kuwait-france-condemn-israeli-settler",
-      "title": "Saudi Arabia, Qatar, Egypt, Jordan, Kuwait, France condemn Israeli settler attacks on Palestinians",
-      "excerpt": "Saudi Arabia, Qatar, Egypt, Jordan, Kuwait, France condemn Israeli settler attacks on Palestinians The Saudi Arabian Ministry of Foreign Affairs condemned the escalating crimes committed by Israeli settlers against Palestinians in the occupied West Bank following the latest attack targeting two churches in Palestinian Christian towns near Ramallah early on Tuesday. In a statement, Egypt's foreign ministry also warned of the grave danger posed by continued attacks on places of worship, noting that they provoke the sentiments of millions around the world, fuel religious tensions, and undermine prospects for achieving peace and stability in the region. The Qatari Ministry of Foreign Affairs asserted that these attacks constitute a blatant violation of international laws, charters, and resolutions that guarantee the protection of places of worship. The Kuwaiti foreign ministry held Israeli a",
-      "published": "2026-12-01T22:35:30.000Z",
-      "image": "",
-      "author": "Fleur Hargreaves"
-    },
-    {
-      "sourceId": "mee",
-      "sourceName": "Middle East Eye",
-      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/fuel-shortages-threaten-life-saving-operations-gaza-says-who-chief",
-      "title": "Fuel shortages threaten 'life saving operations' in Gaza, says WHO chief",
-      "excerpt": "Fuel shortages threaten 'life saving operations' in Gaza, says WHO chief Director general of the World Health Organisation (WHO) Tedros Adhanom Ghebreyesus warned on Tuesday that fuel shortages could have severe impacts on critical health services in Gaza. “Fuel shortages threaten to shut down critical life-saving health operations in Gaza, while hospitals and health facilities are struggling to keep essential services running,” the WHO chief said in a post on X. “Without urgent fuel deliveries, life support, intensive care and maternal health services are at risk of shutting down,” he added, highlighting Israel's restrictions on fuel and energy supplies as responsible and the lack of funding for compounding the crisis. Fuel shortages threaten to shut down critical life-saving health operations in #Gaza, while hospitals and health facilities are struggling to keep essential services runn",
-      "published": "2026-12-01T22:10:07.000Z",
-      "image": "",
-      "author": "Fleur Hargreaves"
     }
   ],
   "langCursor": 0
