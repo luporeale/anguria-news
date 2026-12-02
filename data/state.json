@@ -4,6 +4,36 @@
   "lastFactcheckAt": null,
   "pending": [
     {
+      "sourceId": "memo",
+      "sourceName": "Middle East Monitor",
+      "url": "https://www.middleeastmonitor.com/20261202-the-30-second-400-bike-ad-americas-israel-first-chorus-didnt-want-you-to-see",
+      "title": "The 30-second, $400 bike ad America’s Israel-first chorus didn’t want you to see",
+      "excerpt": "The most revealing aspect of NBC’s decision to stop airing an advertisement opposing American military aid to Israel is not that a television network succumbed to political pressure. It is what the controversy exposes about managing the political discourse and the machinery protecting Israel from public accountability. The advertisement, produced by the Institute for Middle East Understanding (IMEU) Policy Project (NoMoreforIsrael), made an ingenuous and effective point. It juxtaposed an American girl saving $400 over a year to buy a bicycle with Meral al-Babli, a nine-year-old amputee Palestinian girl from Gaza. The narrator explained that, every three seconds, American taxpayers send $400 to fund Israel’s war machine. Just 30 seconds: no polemic, no complicated geopolitical argument, no ideological manifesto. A […]",
+      "published": "2026-12-02T12:15:11.000Z",
+      "image": "https://www.middleeastmonitor.com/wp-content/uploads/2025/08/AA-20250806-38754416-38754406-PROPALESTINIAN_DEMONSTRATORS_PROTEST_NBC_AND_FOX_NEWS.jpg",
+      "author": "EditorMehdi"
+    },
+    {
+      "sourceId": "mee",
+      "sourceName": "Middle East Eye",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/three-hospitalised-after-building-collapses-gaza-city-amid-heavy-rain",
+      "title": "Three hospitalised after building collapses in Gaza City amid heavy rain",
+      "excerpt": "Three hospitalised after building collapses in Gaza City amid heavy rain Three Palestinians have been transferred to hospitals for treatment for injuries sustained after a damaged building collapsed amid heavy rains in Gaza City, Al Jazeera reports. The building, which had been damaged in previous Israeli bombardment, collapsed on Wednesday amid a storm in the Sheikh Ajlin neighborhood, southwest of Gaza City, according to Wafa news agency. Some 20,000 tents have been flooded or damaged in the second storm to batter the enclave in less than a month. NGOs have warned that the number of tents flooded in the upcoming storm is set to double this time. Meanwhile, rainwater has inundated the emergency and radiology departments in Nasser Hospital forcing them to halt services.",
+      "published": "2026-12-02T12:04:44.000Z",
+      "image": "",
+      "author": "Katherine Hearst"
+    },
+    {
+      "sourceId": "aljazeera-en",
+      "sourceName": "Al Jazeera English",
+      "url": "https://www.aljazeera.com/news/2026/12/2/pope-leo-condemns-racist-settler-attacks-on-palestinian-churches",
+      "title": "Pope Leo condemns ‘racist’ settler attacks on Palestinian churches",
+      "excerpt": "Roman Catholic church leader says Palestinians should have the right to live in peace, with dignity in their own land.",
+      "published": "2026-12-02T11:56:59.000Z",
+      "image": "",
+      "author": ""
+    },
+    {
       "sourceId": "anadolu",
       "sourceName": "Anadolu Agency",
       "url": "https://www.aa.com.tr/en/turkiye/palestinian-singer-saint-levant-to-perform-in-istanbul-on-dec-10/4145367",
@@ -1306,6 +1336,36 @@
       "author": "Michael F. Brown"
     },
     {
+      "sourceId": "aljazeera-en",
+      "sourceName": "Al Jazeera English",
+      "url": "https://www.aljazeera.com/video/inside-story/2026/12/2/will-condemnation-of-israeli-settler-attacks-change-anything-2",
+      "title": "Will condemnation of Israeli settler attacks change anything?",
+      "excerpt": "Three Palestinian Christian places of worship torched and vandalised in the occupied West Bank.",
+      "published": "2026-12-02T17:41:56.000Z",
+      "image": "",
+      "author": ""
+    },
+    {
+      "sourceId": "aljazeera-en",
+      "sourceName": "Al Jazeera English",
+      "url": "https://www.aljazeera.com/news/2026/12/2/who-is-naftali-bennett-and-why-is-he-key-to-eisenkots-bid-to-lead-israel",
+      "title": "Who is Naftali Bennett, and why is he key to Eisenkot’s bid to lead Israel?",
+      "excerpt": "Bennett, a right-winger who supports the annexation of Palestinian territory, is accused by critics of flip-flopping.",
+      "published": "2026-12-02T17:21:01.000Z",
+      "image": "",
+      "author": ""
+    },
+    {
+      "sourceId": "mee",
+      "sourceName": "Middle East Eye",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-settlers-arrested-jewish-terrorism-released-israeli-media",
+      "title": "Israeli settlers arrested for 'Jewish terrorism' released, Israeli media reports",
+      "excerpt": "Israeli settlers arrested for 'Jewish terrorism' released, Israeli media reports All the Israeli settlers arrested on Tuesday night by Israeli forces in its operation against \"Jewish terrorism\" got released on Wednesday, Israeli media reported. These arrests came as part of Operation Milestone, which Israeli forces launched on Tuesday night in six illegal settlement outposts in the occupied West Bank to fight \"extremist violence\" after the recent arson attacks by Israeli settlers on two churches. Israel's would-be prime minister Gadi Eisenkot called these attacks \"Jewish terrorism,\" while US Ambassador to Israel Mike Huckabee called the attackers \"Israeli terrorists.\"",
+      "published": "2026-12-02T17:08:55.000Z",
+      "image": "",
+      "author": "Hossam Desouky"
+    },
+    {
       "sourceId": "mee",
       "sourceName": "Middle East Eye",
       "url": "https://www.middleeasteye.net/news/michael-caine-cockney-who-stood-palestinian-children-gaza",
@@ -1474,36 +1534,6 @@
       "published": "2026-12-02T12:16:45.000Z",
       "image": "",
       "author": "Katherine Hearst"
-    },
-    {
-      "sourceId": "memo",
-      "sourceName": "Middle East Monitor",
-      "url": "https://www.middleeastmonitor.com/20261202-the-30-second-400-bike-ad-americas-israel-first-chorus-didnt-want-you-to-see",
-      "title": "The 30-second, $400 bike ad America’s Israel-first chorus didn’t want you to see",
-      "excerpt": "The most revealing aspect of NBC’s decision to stop airing an advertisement opposing American military aid to Israel is not that a television network succumbed to political pressure. It is what the controversy exposes about managing the political discourse and the machinery protecting Israel from public accountability. The advertisement, produced by the Institute for Middle East Understanding (IMEU) Policy Project (NoMoreforIsrael), made an ingenuous and effective point. It juxtaposed an American girl saving $400 over a year to buy a bicycle with Meral al-Babli, a nine-year-old amputee Palestinian girl from Gaza. The narrator explained that, every three seconds, American taxpayers send $400 to fund Israel’s war machine. Just 30 seconds: no polemic, no complicated geopolitical argument, no ideological manifesto. A […]",
-      "published": "2026-12-02T12:15:11.000Z",
-      "image": "https://www.middleeastmonitor.com/wp-content/uploads/2025/08/AA-20250806-38754416-38754406-PROPALESTINIAN_DEMONSTRATORS_PROTEST_NBC_AND_FOX_NEWS.jpg",
-      "author": "EditorMehdi"
-    },
-    {
-      "sourceId": "mee",
-      "sourceName": "Middle East Eye",
-      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/three-hospitalised-after-building-collapses-gaza-city-amid-heavy-rain",
-      "title": "Three hospitalised after building collapses in Gaza City amid heavy rain",
-      "excerpt": "Three hospitalised after building collapses in Gaza City amid heavy rain Three Palestinians have been transferred to hospitals for treatment for injuries sustained after a damaged building collapsed amid heavy rains in Gaza City, Al Jazeera reports. The building, which had been damaged in previous Israeli bombardment, collapsed on Wednesday amid a storm in the Sheikh Ajlin neighborhood, southwest of Gaza City, according to Wafa news agency. Some 20,000 tents have been flooded or damaged in the second storm to batter the enclave in less than a month. NGOs have warned that the number of tents flooded in the upcoming storm is set to double this time. Meanwhile, rainwater has inundated the emergency and radiology departments in Nasser Hospital forcing them to halt services.",
-      "published": "2026-12-02T12:04:44.000Z",
-      "image": "",
-      "author": "Katherine Hearst"
-    },
-    {
-      "sourceId": "aljazeera-en",
-      "sourceName": "Al Jazeera English",
-      "url": "https://www.aljazeera.com/news/2026/12/2/pope-leo-condemns-racist-settler-attacks-on-palestinian-churches",
-      "title": "Pope Leo condemns ‘racist’ settler attacks on Palestinian churches",
-      "excerpt": "Roman Catholic church leader says Palestinians should have the right to live in peace, with dignity in their own land.",
-      "published": "2026-12-02T11:56:59.000Z",
-      "image": "",
-      "author": ""
     }
   ],
   "langCursor": 0
