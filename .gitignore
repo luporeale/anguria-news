@@ -1,14 +1,34 @@
-# dipendenze (non usate: la pipeline è senza pacchetti esterni)
+# Dipendenze locali
 node_modules/
 
-# build locale del sito
+# Build e ambienti di sviluppo
 _site/
 .vercel/
-
-# sistema
 .DS_Store
 Thumbs.db
 
-# file temporanei
+# File temporanei
 *.tmp
 data/*.tmp
+
+# Credenziali e configurazioni locali
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*.keystore
+*.jks
+
+# Database, dump, log e backup locali
+*.sqlite
+*.sqlite3
+*.db
+*.dump
+*.bak
+*.backup
+*.log
+/backups/
+/exports/
