@@ -4,6 +4,26 @@
   "lastFactcheckAt": null,
   "pending": [
     {
+      "sourceId": "aljazeera-en",
+      "sourceName": "Al Jazeera English",
+      "url": "https://www.aljazeera.com/gallery/2026/12/2/photos-thousands-displaced-in-gaza-as-winter-storm-wreaks-havoc",
+      "title": "Photos: Winter storm, flooding brings misery to millions in besieged Gaza",
+      "excerpt": "More than 20,000 flooded tents in Gaza camps highlight urgent humanitarian crisis as winter storm intensifies.",
+      "published": "2026-12-02T14:45:00.000Z",
+      "image": "",
+      "author": ""
+    },
+    {
+      "sourceId": "mondoweiss",
+      "sourceName": "Mondoweiss",
+      "url": "https://mondoweiss.net/2026/12/trumps-board-of-peace-claims-gaza-plan-is-advancing-the-reality-on-the-ground-shows-otherwise",
+      "title": "Trump’s Board of Peace claims Gaza plan is advancing. The reality on the ground shows otherwise.",
+      "excerpt": "The so-called peace plan has been delayed by Israel's refusal to cooperate, as Israeli forces continue to attack the Gaza Strip and ban anyone from entering.",
+      "published": "2026-12-02T14:40:27.000Z",
+      "image": "",
+      "author": "Tareq S. Hajjaj"
+    },
+    {
       "sourceId": "memo",
       "sourceName": "Middle East Monitor",
       "url": "https://www.middleeastmonitor.com/20261202-two-texas-mosques-torched-hours-after-israeli-settlers-set-fire-to-palestinian-churches",
@@ -1438,6 +1458,26 @@
     {
       "sourceId": "mee",
       "sourceName": "Middle East Eye",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/congressman-joaquin-castro-calls-terrorist-designation-settler-groups",
+      "title": "Congressman Joaquin Castro calls for terrorist designation of settler groups",
+      "excerpt": "Congressman Joaquin Castro calls for terrorist designation of settler groups Democratic Congressman Joaquin Castro has urged the United States to designate organisations that plan acts of settler terrorism as Foreign Terrorist Organisations and sanction and prosecute them accordingly. In a post on X, he said: \"In the West Bank, settlers are brutally attacking Palestinians at an unprecedented scale and with total impunity. They have intimidated, beaten, and murdered Palestinians. They have taken their land, destroyed their homes, and set fire to their churches. This cannot continue.\" This is terrorism. The United States should designate any organizations that plan acts of settler terrorism as Foreign Terrorist Organizations, and sanction and prosecute them accordingly. In the West Bank, settlers are brutally attacking Palestinians at an unprecedented scale and with total impunity. They ha",
+      "published": "2026-12-03T02:45:19.000Z",
+      "image": "",
+      "author": "Hilal Saki"
+    },
+    {
+      "sourceId": "aljazeera-en",
+      "sourceName": "Al Jazeera English",
+      "url": "https://www.aljazeera.com/news/2026/12/3/bbc-launches-independent-review-of-its-coverage-of-israel-and-palestine",
+      "title": "BBC launches independent review of its coverage of Israel and Palestine",
+      "excerpt": "Five-member panel to spend a year assessing the BBC's reporting for accuracy, fairness and context.",
+      "published": "2026-12-03T02:41:59.000Z",
+      "image": "",
+      "author": ""
+    },
+    {
+      "sourceId": "mee",
+      "sourceName": "Middle East Eye",
       "url": "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-forces-raid-several-towns-west-bank-local-media-report-0",
       "title": "Israeli forces raid several towns in West Bank, local media report",
       "excerpt": "Israeli forces raid several towns in West Bank, local media report Israeli forces raided several towns in the occupied West Bank in the early hours of Thurday, local media reported. The raids included the towns of Husan, west of Beit Lahm, and Kafr Aqab, north of Jerusalem.",
@@ -1614,26 +1654,6 @@
       "published": "2026-12-02T15:04:23.000Z",
       "image": "https://electronicintifada.net/sites/default/files/styles/mailchimp/public/2026-12/251126_nuseirat_hj_013.jpg?itok=0JbMoDTh",
       "author": "Nour Abo Aisha"
-    },
-    {
-      "sourceId": "aljazeera-en",
-      "sourceName": "Al Jazeera English",
-      "url": "https://www.aljazeera.com/gallery/2026/12/2/photos-thousands-displaced-in-gaza-as-winter-storm-wreaks-havoc",
-      "title": "Photos: Winter storm, flooding brings misery to millions in besieged Gaza",
-      "excerpt": "More than 20,000 flooded tents in Gaza camps highlight urgent humanitarian crisis as winter storm intensifies.",
-      "published": "2026-12-02T14:45:00.000Z",
-      "image": "",
-      "author": ""
-    },
-    {
-      "sourceId": "mondoweiss",
-      "sourceName": "Mondoweiss",
-      "url": "https://mondoweiss.net/2026/12/trumps-board-of-peace-claims-gaza-plan-is-advancing-the-reality-on-the-ground-shows-otherwise",
-      "title": "Trump’s Board of Peace claims Gaza plan is advancing. The reality on the ground shows otherwise.",
-      "excerpt": "The so-called peace plan has been delayed by Israel's refusal to cooperate, as Israeli forces continue to attack the Gaza Strip and ban anyone from entering.",
-      "published": "2026-12-02T14:40:27.000Z",
-      "image": "",
-      "author": "Tareq S. Hajjaj"
     }
   ],
   "langCursor": 0
