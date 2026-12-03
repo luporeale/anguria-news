@@ -4,6 +4,16 @@
   "lastFactcheckAt": null,
   "pending": [
     {
+      "sourceId": "electronic-intifada",
+      "sourceName": "The Electronic Intifada",
+      "url": "https://electronicintifada.net/content/imtithals-story-i-pray-god-stands-me/51787",
+      "title": "Imtithal’s story: “I pray that God stands by me”",
+      "excerpt": "At a camp for displaced people in Gaza City, a woman approached and asked me to listen to her story. This is what she said.",
+      "published": "2026-12-02T15:04:23.000Z",
+      "image": "https://electronicintifada.net/sites/default/files/styles/mailchimp/public/2026-12/251126_nuseirat_hj_013.jpg?itok=0JbMoDTh",
+      "author": "Nour Abo Aisha"
+    },
+    {
       "sourceId": "aljazeera-en",
       "sourceName": "Al Jazeera English",
       "url": "https://www.aljazeera.com/gallery/2026/12/2/photos-thousands-displaced-in-gaza-as-winter-storm-wreaks-havoc",
@@ -1458,6 +1468,16 @@
     {
       "sourceId": "mee",
       "sourceName": "Middle East Eye",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/journalist-mona-chalabi-appointed-first-public-artist-new-york-mayors",
+      "title": "Journalist Mona Chalabi appointed first public artist in New York mayor's office",
+      "excerpt": "Journalist Mona Chalabi appointed first public artist in New York mayor's office Mona Chalabi, a Pulitzer Prize-winning artist and a staunch critic of Israel's genocide in Gaza, has been appointed as the first female artist to work within the New York mayor's office. \"We are thrilled to announce Pulitzer Prize-winning artist, illustrator, and data journalist @MonaChalabi as the first-ever Public Artist in Residence with the NYC Mayor’s Office!\" the New York City Department of Cultural Affairs said on X. Citing the Mayor’s Office, FastCompany reported that Chalabi’s role will be embedded in the Office of the Deputy Mayor for Economic Justice, where she’ll work with city agencies to “highlight the affordability crisis and what the city is doing to bring those costs down”. “City government makes decisions every day that shape whether New Yorkers can afford to live here, raise a family here,",
+      "published": "2026-12-03T05:00:44.000Z",
+      "image": "",
+      "author": "Hilal Saki"
+    },
+    {
+      "sourceId": "mee",
+      "sourceName": "Middle East Eye",
       "url": "https://www.middleeasteye.net/live-blog/live-blog-update/congressman-joaquin-castro-calls-terrorist-designation-settler-groups",
       "title": "Congressman Joaquin Castro calls for terrorist designation of settler groups",
       "excerpt": "Congressman Joaquin Castro calls for terrorist designation of settler groups Democratic Congressman Joaquin Castro has urged the United States to designate organisations that plan acts of settler terrorism as Foreign Terrorist Organisations and sanction and prosecute them accordingly. In a post on X, he said: \"In the West Bank, settlers are brutally attacking Palestinians at an unprecedented scale and with total impunity. They have intimidated, beaten, and murdered Palestinians. They have taken their land, destroyed their homes, and set fire to their churches. This cannot continue.\" This is terrorism. The United States should designate any organizations that plan acts of settler terrorism as Foreign Terrorist Organizations, and sanction and prosecute them accordingly. In the West Bank, settlers are brutally attacking Palestinians at an unprecedented scale and with total impunity. They ha",
@@ -1644,16 +1664,6 @@
       "published": "2026-12-02T15:24:19.000Z",
       "image": "",
       "author": "Imran Mulla"
-    },
-    {
-      "sourceId": "electronic-intifada",
-      "sourceName": "The Electronic Intifada",
-      "url": "https://electronicintifada.net/content/imtithals-story-i-pray-god-stands-me/51787",
-      "title": "Imtithal’s story: “I pray that God stands by me”",
-      "excerpt": "At a camp for displaced people in Gaza City, a woman approached and asked me to listen to her story. This is what she said.",
-      "published": "2026-12-02T15:04:23.000Z",
-      "image": "https://electronicintifada.net/sites/default/files/styles/mailchimp/public/2026-12/251126_nuseirat_hj_013.jpg?itok=0JbMoDTh",
-      "author": "Nour Abo Aisha"
     }
   ],
   "langCursor": 0
