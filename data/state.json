@@ -6,9 +6,79 @@
     {
       "sourceId": "anadolu",
       "sourceName": "Anadolu Agency",
+      "url": "https://www.aa.com.tr/en/middle-east/50-000-palestinians-suffer-permanent-disabilities-in-gaza-amid-israeli-blockade/4146453",
+      "title": "50,000 Palestinians suffer permanent disabilities in Gaza amid Israeli blockade",
+      "excerpt": "Most affected are children; rehabilitation services decline by 62% amid Israeli restrictions on medical supplies",
+      "published": "2026-12-03T09:33:50.000Z",
+      "image": "",
+      "author": ""
+    },
+    {
+      "sourceId": "anadolu",
+      "sourceName": "Anadolu Agency",
+      "url": "https://www.aa.com.tr/en/sports/galatasaray-vow-to-continue-supporting-palestine-despite-uefa-complaint/4146437",
+      "title": "Galatasaray vow to continue supporting Palestine despite UEFA complaint",
+      "excerpt": "Club President Dursun Ozbek says Palestine is Türkiye’s cause, describes complaint over supporters’ banners as surprising",
+      "published": "2026-12-03T09:25:38.000Z",
+      "image": "",
+      "author": ""
+    },
+    {
+      "sourceId": "aljazeera-en",
+      "sourceName": "Al Jazeera English",
+      "url": "https://www.aljazeera.com/news/2026/12/3/five-year-old-boy-drowns-in-gaza-as-winter-storm-floods-worsen",
+      "title": "Five-year-old boy drowns in Gaza as winter storm floods worsen",
+      "excerpt": "Thousands of tents have been flooded, forcing families to flee their shelters as harsh weather continues.",
+      "published": "2026-12-03T09:21:16.000Z",
+      "image": "",
+      "author": ""
+    },
+    {
+      "sourceId": "memo",
+      "sourceName": "Middle East Monitor",
+      "url": "https://www.middleeastmonitor.com/20261203-israel-orders-olive-trees-uprooted-across-208-dunums-in-occupied-west-bank",
+      "title": "Israel orders olive trees uprooted across 208 dunums in occupied West Bank",
+      "excerpt": "Israeli authorities on Wednesday issued a military order to remove wild vegetation and uproot olive trees from 207.8 dunums of land belonging to the towns of Deir al-Ghusun and Attil, north of Tulkarm in the occupied West Bank, under the pretext of taking “security measures”, the Colonization and Wall Resistance Commission said. In a statement, the commission said the order targets an agricultural strip running alongside Israel’s separation and expansion wall. The strip stretches for about two kilometres and includes parts of surveyed land blocks numbered 8657, 8664, 8654, 8655 and 8661, as well as two unsurveyed financial blocks, numbered 3 and 5. The commission said the order requires landowners or those in possession of the land to remove vegetation […]",
+      "published": "2026-12-03T09:03:05.000Z",
+      "image": "https://www.middleeastmonitor.com/wp-content/uploads/2026/11/AA-20261106-42987865-42987862-ISRAELI_FORCES_RAID_HEBRON_VILLAGE_DAMAGE_OLIVE_TREES_AND_DETAIN_A_JOURNALIST-scaled-e1794227404419.jpg",
+      "author": "Marwa A"
+    },
+    {
+      "sourceId": "memo",
+      "sourceName": "Middle East Monitor",
+      "url": "https://www.middleeastmonitor.com/20261203-israel-rejects-us-request-to-train-palestinian-police-force-for-gaza",
+      "title": "Israel rejects US request to train Palestinian police force for Gaza",
+      "excerpt": "Israel is refusing to approve the training of a Palestinian police force established by the Board of Peace for the Gaza Strip, despite a US request, Israeli public broadcaster Kan reported on Wednesday. The force is expected to operate in parts of the Gaza Strip that remain under Hamas control, in accordance with US President Donald Trump’s plan. Thousands of Palestinians who have joined the force are waiting to undergo training in Egypt, but Israel is refusing to allow them to travel there to complete it, according to the report. The report said the Board of Peace, established by Trump, had waited several months for Israeli approval of its plan to train the Palestinian police force, which is expected to […]",
+      "published": "2026-12-03T08:57:04.000Z",
+      "image": "https://www.middleeastmonitor.com/wp-content/uploads/2026/01/image-3-1.png",
+      "author": "Marwa A"
+    },
+    {
+      "sourceId": "anadolu",
+      "sourceName": "Anadolu Agency",
+      "url": "https://www.aa.com.tr/en/middle-east/israeli-occupiers-burn-palestinian-vehicle-steal-sheep-in-occupied-west-bank-/4146348",
+      "title": "Israeli occupiers burn Palestinian vehicle, steal sheep in occupied West Bank",
+      "excerpt": "Occupiers also damage sewage line in al-Jiftlik village in northern Jordan Valley, Palestinian rights group says",
+      "published": "2026-12-03T08:45:37.000Z",
+      "image": "",
+      "author": ""
+    },
+    {
+      "sourceId": "anadolu",
+      "sourceName": "Anadolu Agency",
       "url": "https://www.aa.com.tr/en/world/gaza-storm-floods-damages-22-500-tents-kills-5-year-old-boy-officials/4146266",
       "title": "Gaza storm floods, damages 22,500 tents, kills 5-year-old boy: Officials",
       "excerpt": "Government Media Office says tens of thousands of displaced Palestinians without adequate shelter as heavy rain, strong winds batter enclave",
+      "published": "2026-12-03T08:11:03.000Z",
+      "image": "",
+      "author": ""
+    },
+    {
+      "sourceId": "anadolu",
+      "sourceName": "Anadolu Agency",
+      "url": "https://www.aa.com.tr/en/world/gaza-low-pressure-system-kills-5-year-old-damages-nearly-5-000-displaced-families-shelters/4146266",
+      "title": "Gaza low-pressure system kills 5-year-old, damages nearly 5,000 displaced families’ shelters",
+      "excerpt": "Winter Emergency Committee reports damage at 67 displacement sites, camps; 3 people injured in partial building collapse",
       "published": "2026-12-03T08:11:03.000Z",
       "image": "",
       "author": ""
@@ -1736,6 +1806,76 @@
       "author": "Michael F. Brown"
     },
     {
+      "sourceId": "aljazeera-en",
+      "sourceName": "Al Jazeera English",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/3/isf-commander-troops-ready-to-quarterback-gazas",
+      "title": "ISF commander: Troops ready to ‘quarterback’ Gaza’s ‘demilitarisation’",
+      "excerpt": "ISF commander says troops are 'ready' to 'demilitarise' Gaza more than three years after Israel’s genocidal war began.",
+      "published": "2026-12-03T17:02:45.000Z",
+      "image": "",
+      "author": ""
+    },
+    {
+      "sourceId": "memo",
+      "sourceName": "Middle East Monitor",
+      "url": "https://www.middleeastmonitor.com/20261203-award-winning-gaza-documentary-naza-to-stream-free-worldwide-on-dec-7",
+      "title": "Award-winning Gaza documentary NAZA to stream free worldwide on Dec. 7",
+      "excerpt": "NAZA, an award-winning documentary examining the technological systems used by the Israeli military in it’s deadly attacks on Palestinians in the Gaza Strip, will be released online for free worldwide on Monday, Anadolu reports. The 80-minute film, directed by Israeli filmmakers Yuval Abraham and Rachel Szor and produced by the Guardian and JW Films, will be available through the Guardian’s website. It will carry subtitles in more than 20 languages, including Turkish, Arabic, Hebrew, English, French, Spanish, Chinese and Hindi. “We decided to release NAZA online because the killing in Gaza is ongoing and must stop,” Abraham and Szor said in a joint statement. Ensuring that the film reached as many people as possible was their responsibility, they said, adding […]",
+      "published": "2026-12-03T16:51:29.000Z",
+      "image": "https://www.middleeastmonitor.com/wp-content/uploads/2026/11/20261123_3_77052035_131430564_poster-1-1-1.jpg",
+      "author": "EditorMehdi"
+    },
+    {
+      "sourceId": "mee",
+      "sourceName": "Middle East Eye",
+      "url": "https://www.middleeasteye.net/news/inside-israeli-settler-siege-palestinian-family-umm-safa",
+      "title": "Inside the Israeli settler siege of a Palestinian family in Umm Safa",
+      "excerpt": "Inside the Israeli settler siege of a Palestinian family in Umm Safa Submitted by Mohammed Turkman on Thu, 12/03/2026 - 09:37 Settler sieges in the West Bank are part of a broader campaign to displace Palestinians and occupy their homes Israeli soldiers take position during an army raid in the village of Umm Safa, northwest of Ramallah in the Israeli-occupied West Bank, on 27 October 2026, following a reported attack by Israeli settlers (AFP) Off For members of the Abiyat family in the occupied West Bank village of Umm Safa, north of Ramallah, leaving their home has become a perilous undertaking. Israeli settlers are besieging the family’s house in the hope of replicating what happened to the Toubasi family in the neighbouring village of Jalud, who were forced to abandon their home months earlier after enduring a similar brutal siege. The siege began gradually after the war on Gaza broke",
+      "published": "2026-12-03T16:27:14.000Z",
+      "image": "",
+      "author": "Mohammed Turkman"
+    },
+    {
+      "sourceId": "aljazeera-en",
+      "sourceName": "Al Jazeera English",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/3/jerusalem-daily-child-drowns-after-heavy-rain-floods-gaza",
+      "title": "Jerusalem Daily: Child drowns after heavy rain floods Gaza",
+      "excerpt": "A five-year-old boy has drowned as heavy rains flood Gaza, leaving displaced Palestinians struggling to survive.",
+      "published": "2026-12-03T16:18:50.000Z",
+      "image": "",
+      "author": ""
+    },
+    {
+      "sourceId": "memo",
+      "sourceName": "Middle East Monitor",
+      "url": "https://www.middleeastmonitor.com/20261203-this-is-not-a-life-emmy-winning-palestinian-journalist-shrouq-aila-on-gaza",
+      "title": "‘This is not a life’: Emmy-winning Palestinian journalist Shrouq Aila on Gaza",
+      "excerpt": "Emmy-winning Palestinian journalist Shrouq Aila, who lost her husband in Israeli attacks on the Gaza Strip and was repeatedly displaced with her daughter, said she had been raising her child alone amid famine and bombardment, describing conditions in Gaza as no way to live, Anadolu reports. Describing herself as “a mother, a daughter and the wife of journalist Roshdi Sarraj, who was killed during the genocide,” the 32-year-old Aila told Anadolu that the inside of the tent was extremly hot during summer and that they experienced flooding on rainy days. “When it rains, we drown in the rain and floods. This is not a life,” Aila said. ‘Awards do not stop the rockets raining down on us’ Aila won the […]",
+      "published": "2026-12-03T16:16:26.000Z",
+      "image": "https://www.middleeastmonitor.com/wp-content/uploads/2026/12/thumbs_b_c_ff72d0e8663605df26a6c4282aa2a232-1-1.jpg",
+      "author": "EditorMehdi"
+    },
+    {
+      "sourceId": "mondoweiss",
+      "sourceName": "Mondoweiss",
+      "url": "https://mondoweiss.net/2026/12/twenty-years-of-bds-the-challenge-of-turning-solidarity-into-political-action",
+      "title": "Twenty years of BDS: the challenge of turning solidarity into political action",
+      "excerpt": "The BDS Movement's European Regional Conference mobilized hundreds of activists at a crucial moment in the struggle for Palestinian liberation.",
+      "published": "2026-12-03T16:00:39.000Z",
+      "image": "",
+      "author": "Marianna Lentini"
+    },
+    {
+      "sourceId": "memo",
+      "sourceName": "Middle East Monitor",
+      "url": "https://www.middleeastmonitor.com/20261203-sanchezs-defeat-a-compound-loss-for-the-palestinians",
+      "title": "Sanchez’s defeat: A compound loss for the Palestinians",
+      "excerpt": "The defeat of Pedro Sanchez’s government came as no surprise; many analysts had anticipated it for domestic reasons unrelated to its position on the Palestinian question. Yet the Palestinians appear to be among those hardest hit by its fall, suffering a compound loss. They have lost the backing of the government of the European Union’s fourth-largest economy, and with it an influential voice in their favour within the bloc, on a continent where most governments lean towards Israel. The government’s exit also comes amid the decline of the European left, which has generally been more sympathetic to the Palestinians. Sanchez’s government was not only bold in its stance on Palestine but also resolute in resisting Washington’s directives, particularly over involvement […]",
+      "published": "2026-12-03T15:58:38.000Z",
+      "image": "https://www.middleeastmonitor.com/wp-content/uploads/2026/11/AA-20261130-43223817-43223810-SANCHEZ_RESIGNS_AS_PARTY_SECRETARYGENERAL_AFTER_ELECTION_DEFEAT.jpg",
+      "author": "Marwa A"
+    },
+    {
       "sourceId": "memo",
       "sourceName": "Middle East Monitor",
       "url": "https://www.middleeastmonitor.com/20261203-rights-group-asks-icc-to-prosecute-trump-and-rubio-over-gaza-genocide-and-attacks-on-the-court",
@@ -1864,76 +2004,6 @@
       "published": "2026-12-03T10:41:23.000Z",
       "image": "",
       "author": "Elis Gjevori"
-    },
-    {
-      "sourceId": "anadolu",
-      "sourceName": "Anadolu Agency",
-      "url": "https://www.aa.com.tr/en/middle-east/50-000-palestinians-suffer-permanent-disabilities-in-gaza-amid-israeli-blockade/4146453",
-      "title": "50,000 Palestinians suffer permanent disabilities in Gaza amid Israeli blockade",
-      "excerpt": "Most affected are children; rehabilitation services decline by 62% amid Israeli restrictions on medical supplies",
-      "published": "2026-12-03T09:33:50.000Z",
-      "image": "",
-      "author": ""
-    },
-    {
-      "sourceId": "anadolu",
-      "sourceName": "Anadolu Agency",
-      "url": "https://www.aa.com.tr/en/sports/galatasaray-vow-to-continue-supporting-palestine-despite-uefa-complaint/4146437",
-      "title": "Galatasaray vow to continue supporting Palestine despite UEFA complaint",
-      "excerpt": "Club President Dursun Ozbek says Palestine is Türkiye’s cause, describes complaint over supporters’ banners as surprising",
-      "published": "2026-12-03T09:25:38.000Z",
-      "image": "",
-      "author": ""
-    },
-    {
-      "sourceId": "aljazeera-en",
-      "sourceName": "Al Jazeera English",
-      "url": "https://www.aljazeera.com/news/2026/12/3/five-year-old-boy-drowns-in-gaza-as-winter-storm-floods-worsen",
-      "title": "Five-year-old boy drowns in Gaza as winter storm floods worsen",
-      "excerpt": "Thousands of tents have been flooded, forcing families to flee their shelters as harsh weather continues.",
-      "published": "2026-12-03T09:21:16.000Z",
-      "image": "",
-      "author": ""
-    },
-    {
-      "sourceId": "memo",
-      "sourceName": "Middle East Monitor",
-      "url": "https://www.middleeastmonitor.com/20261203-israel-orders-olive-trees-uprooted-across-208-dunums-in-occupied-west-bank",
-      "title": "Israel orders olive trees uprooted across 208 dunums in occupied West Bank",
-      "excerpt": "Israeli authorities on Wednesday issued a military order to remove wild vegetation and uproot olive trees from 207.8 dunums of land belonging to the towns of Deir al-Ghusun and Attil, north of Tulkarm in the occupied West Bank, under the pretext of taking “security measures”, the Colonization and Wall Resistance Commission said. In a statement, the commission said the order targets an agricultural strip running alongside Israel’s separation and expansion wall. The strip stretches for about two kilometres and includes parts of surveyed land blocks numbered 8657, 8664, 8654, 8655 and 8661, as well as two unsurveyed financial blocks, numbered 3 and 5. The commission said the order requires landowners or those in possession of the land to remove vegetation […]",
-      "published": "2026-12-03T09:03:05.000Z",
-      "image": "https://www.middleeastmonitor.com/wp-content/uploads/2026/11/AA-20261106-42987865-42987862-ISRAELI_FORCES_RAID_HEBRON_VILLAGE_DAMAGE_OLIVE_TREES_AND_DETAIN_A_JOURNALIST-scaled-e1794227404419.jpg",
-      "author": "Marwa A"
-    },
-    {
-      "sourceId": "memo",
-      "sourceName": "Middle East Monitor",
-      "url": "https://www.middleeastmonitor.com/20261203-israel-rejects-us-request-to-train-palestinian-police-force-for-gaza",
-      "title": "Israel rejects US request to train Palestinian police force for Gaza",
-      "excerpt": "Israel is refusing to approve the training of a Palestinian police force established by the Board of Peace for the Gaza Strip, despite a US request, Israeli public broadcaster Kan reported on Wednesday. The force is expected to operate in parts of the Gaza Strip that remain under Hamas control, in accordance with US President Donald Trump’s plan. Thousands of Palestinians who have joined the force are waiting to undergo training in Egypt, but Israel is refusing to allow them to travel there to complete it, according to the report. The report said the Board of Peace, established by Trump, had waited several months for Israeli approval of its plan to train the Palestinian police force, which is expected to […]",
-      "published": "2026-12-03T08:57:04.000Z",
-      "image": "https://www.middleeastmonitor.com/wp-content/uploads/2026/01/image-3-1.png",
-      "author": "Marwa A"
-    },
-    {
-      "sourceId": "anadolu",
-      "sourceName": "Anadolu Agency",
-      "url": "https://www.aa.com.tr/en/middle-east/israeli-occupiers-burn-palestinian-vehicle-steal-sheep-in-occupied-west-bank-/4146348",
-      "title": "Israeli occupiers burn Palestinian vehicle, steal sheep in occupied West Bank",
-      "excerpt": "Occupiers also damage sewage line in al-Jiftlik village in northern Jordan Valley, Palestinian rights group says",
-      "published": "2026-12-03T08:45:37.000Z",
-      "image": "",
-      "author": ""
-    },
-    {
-      "sourceId": "anadolu",
-      "sourceName": "Anadolu Agency",
-      "url": "https://www.aa.com.tr/en/world/gaza-low-pressure-system-kills-5-year-old-damages-nearly-5-000-displaced-families-shelters/4146266",
-      "title": "Gaza low-pressure system kills 5-year-old, damages nearly 5,000 displaced families’ shelters",
-      "excerpt": "Winter Emergency Committee reports damage at 67 displacement sites, camps; 3 people injured in partial building collapse",
-      "published": "2026-12-03T08:11:03.000Z",
-      "image": "",
-      "author": ""
     }
   ],
   "langCursor": 0
