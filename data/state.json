@@ -4,6 +4,76 @@
   "lastFactcheckAt": null,
   "pending": [
     {
+      "sourceId": "mee",
+      "sourceName": "Middle East Eye",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/journalist-mona-chalabi-appointed-first-public-artist-new-york-mayors",
+      "title": "Journalist Mona Chalabi appointed first public artist in New York mayor's office",
+      "excerpt": "Journalist Mona Chalabi appointed first public artist in New York mayor's office Mona Chalabi, a Pulitzer Prize-winning artist and a staunch critic of Israel's genocide in Gaza, has been appointed as the first female artist to work within the New York mayor's office. \"We are thrilled to announce Pulitzer Prize-winning artist, illustrator, and data journalist @MonaChalabi as the first-ever Public Artist in Residence with the NYC Mayor’s Office!\" the New York City Department of Cultural Affairs said on X. Citing the Mayor’s Office, FastCompany reported that Chalabi’s role will be embedded in the Office of the Deputy Mayor for Economic Justice, where she’ll work with city agencies to “highlight the affordability crisis and what the city is doing to bring those costs down”. “City government makes decisions every day that shape whether New Yorkers can afford to live here, raise a family here,",
+      "published": "2026-12-03T05:00:44.000Z",
+      "image": "",
+      "author": "Hilal Saki"
+    },
+    {
+      "sourceId": "mee",
+      "sourceName": "Middle East Eye",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/congressman-joaquin-castro-calls-terrorist-designation-settler-groups",
+      "title": "Congressman Joaquin Castro calls for terrorist designation of settler groups",
+      "excerpt": "Congressman Joaquin Castro calls for terrorist designation of settler groups Democratic Congressman Joaquin Castro has urged the United States to designate organisations that plan acts of settler terrorism as Foreign Terrorist Organisations and sanction and prosecute them accordingly. In a post on X, he said: \"In the West Bank, settlers are brutally attacking Palestinians at an unprecedented scale and with total impunity. They have intimidated, beaten, and murdered Palestinians. They have taken their land, destroyed their homes, and set fire to their churches. This cannot continue.\" This is terrorism. The United States should designate any organizations that plan acts of settler terrorism as Foreign Terrorist Organizations, and sanction and prosecute them accordingly. In the West Bank, settlers are brutally attacking Palestinians at an unprecedented scale and with total impunity. They ha",
+      "published": "2026-12-03T02:45:19.000Z",
+      "image": "",
+      "author": "Hilal Saki"
+    },
+    {
+      "sourceId": "aljazeera-en",
+      "sourceName": "Al Jazeera English",
+      "url": "https://www.aljazeera.com/news/2026/12/3/bbc-launches-independent-review-of-its-coverage-of-israel-and-palestine",
+      "title": "BBC launches independent review of its coverage of Israel and Palestine",
+      "excerpt": "Five-member panel to spend a year assessing the BBC's reporting for accuracy, fairness and context.",
+      "published": "2026-12-03T02:41:59.000Z",
+      "image": "",
+      "author": ""
+    },
+    {
+      "sourceId": "mee",
+      "sourceName": "Middle East Eye",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-forces-raid-several-towns-west-bank-local-media-report-0",
+      "title": "Israeli forces raid several towns in West Bank, local media report",
+      "excerpt": "Israeli forces raid several towns in West Bank, local media report Israeli forces raided several towns in the occupied West Bank in the early hours of Thurday, local media reported. The raids included the towns of Husan, west of Beit Lahm, and Kafr Aqab, north of Jerusalem.",
+      "published": "2026-12-02T23:00:30.000Z",
+      "image": "",
+      "author": "Hossam Desouky"
+    },
+    {
+      "sourceId": "anadolu",
+      "sourceName": "Anadolu Agency",
+      "url": "https://www.aa.com.tr/en/world/king-charles-condemns-attacks-by-israeli-occupiers-on-west-bank-churches-texas-mosque-fires/4146025",
+      "title": "King Charles condemns attacks by Israeli occupiers on West Bank churches, Texas mosque fires",
+      "excerpt": "British monarch calls for protection of religious communities following incidents targeting religious sites",
+      "published": "2026-12-02T22:22:21.000Z",
+      "image": "",
+      "author": ""
+    },
+    {
+      "sourceId": "anadolu",
+      "sourceName": "Anadolu Agency",
+      "url": "https://www.aa.com.tr/en/world/bbc-announces-independent-review-of-coverage-of-israeli-palestinian-conflict/4146015",
+      "title": "BBC announces independent review of coverage of Israeli-Palestinian conflict",
+      "excerpt": "Former senior civil servant Jonathan Stephens will chair review, which will examine BBC coverage of Israel, Gaza, the occupied West Bank and hostilities in southern Lebanon over a two-year period",
+      "published": "2026-12-02T21:26:00.000Z",
+      "image": "",
+      "author": ""
+    },
+    {
+      "sourceId": "memo",
+      "sourceName": "Middle East Monitor",
+      "url": "https://www.middleeastmonitor.com/20261202-torture-lies-and-terror-anything-to-protect-israel-palestine-this-week",
+      "title": "Torture, Lies and Terror: Anything to Protect Israel | Palestine This Week",
+      "excerpt": "Israel’s security cabinet has approved a first deployment of the international stabilisation force in Gaza, just before Nickolay Mladenov reported to the UN Security Council. Mouin Rabbani calls it ‘a well-timed pantomime’. This week we ask who would send troops to Gaza when Israel says their only job is to disarm Hamas. We look at the attacks on churches and Christian villages in the occupied West Bank, and at a new report on confessions extracted by torture, published as Israel brings in its death penalty law. We also look at the coalition talks between Netanyahu and Gadi Eisenkot, and why Palestinian parties are kept out of power whoever wins. A UN tribunal has found that UNRWA sacked staff on Israeli […]",
+      "published": "2026-12-02T21:01:57.000Z",
+      "image": "https://www.middleeastmonitor.com/wp-content/uploads/2026/12/PalestineThisWeek-Cover-1.png",
+      "author": "Marwa A"
+    },
+    {
       "sourceId": "aljazeera-en",
       "sourceName": "Al Jazeera English",
       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/2/aje-onl-nf_guterres-highlights-ongoing-obstacles-to-gaza-peace-021226",
@@ -1596,6 +1666,66 @@
       "author": "Michael F. Brown"
     },
     {
+      "sourceId": "aljazeera-en",
+      "sourceName": "Al Jazeera English",
+      "url": "https://www.aljazeera.com/news/2026/12/3/unrwa-chief-says-agency-fired-70-gaza-workers-over-risk-of-israeli-attacks",
+      "title": "UNRWA chief says agency fired 70 Gaza workers over risk of Israeli attacks",
+      "excerpt": "UNRWA’s acting commissioner-general Christian Saunders says there was strong reason to believe they would be targeted.",
+      "published": "2026-12-03T12:47:07.000Z",
+      "image": "",
+      "author": ""
+    },
+    {
+      "sourceId": "mee",
+      "sourceName": "Middle East Eye",
+      "url": "https://www.middleeasteye.net/opinion/palestinians-engage-israeli-politics-without-illusions-dismantle-colonialism",
+      "title": "Palestinians engage in Israeli politics without illusions that it will dismantle colonialism",
+      "excerpt": "Palestinians engage in Israeli politics without illusions that it will dismantle colonialism Submitted by Ghada Majadli on Wed, 12/02/2026 - 19:39 In the face of intensifying repression, Knesset participation is one of the few tools through which Arab parties can contest and mitigate the reality of apartheid Mansour Abbas, head of the Ra’am party, meets supporters during a campaign rally in the Arab-Israeli village of Abu Ghosh on 21 October 2026 (Ahmad Gharabli/AFP) Off The political programmes, strategies and conduct of Palestinian parties in Israel must remain open to critique, particularly at a moment when they have endorsed Gadi Eisenkot, who bears responsibility for the devastation of Gaza , to form Israel’s next government. Yet such a critique cannot be entirely detached from the material conditions facing Palestinians, including inside Israel - nor should it rest on political and",
+      "published": "2026-12-03T12:33:30.000Z",
+      "image": "",
+      "author": "Ghada Majadli"
+    },
+    {
+      "sourceId": "memo",
+      "sourceName": "Middle East Monitor",
+      "url": "https://www.middleeastmonitor.com/20261203-humanitarian-aid-and-impermanence",
+      "title": "Humanitarian aid and impermanence",
+      "excerpt": "After 20,000 tents were flooded in Gaza by rain water and sewage, does the international community still think that more tents are a solution for forcibly displaced Palestinians? “This is not simply the result of bad weather. Gaza’s ability to withstand repeated heavy rain has been destroyed,” Oxfam’s Gaza-based Water, Sanitation and Hygiene (WASH) Programme Coordinator Roba Daour stated. With such a dire warning and the evidence for all to see, more tents will merely prove that the only segment that refuses to see reality is the one that decided to accept and comply with Israel’s genocide in Gaza. Last month, more than 150,000 tents were outside the Gaza border, as Israel refused entry to humanitarian assistance. The ongoing refusal […]",
+      "published": "2026-12-03T12:31:01.000Z",
+      "image": "https://www.middleeastmonitor.com/wp-content/uploads/2026/12/AA-20261202-43239437-43239402-PALESTINIANS_STRUGGLE_TO_KEEP_WARM_IN_GAZA.jpg",
+      "author": "Marwa A"
+    },
+    {
+      "sourceId": "aljazeera-en",
+      "sourceName": "Al Jazeera English",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/3/mother-grieves-drowned-child-amid-flooding-in-gaza",
+      "title": "Mother grieves drowned child amid flooding in Gaza",
+      "excerpt": "A Palestinian child has drowned amid severe flooding in Gaza.",
+      "published": "2026-12-03T12:08:55.000Z",
+      "image": "",
+      "author": ""
+    },
+    {
+      "sourceId": "mee",
+      "sourceName": "Middle East Eye",
+      "url": "https://www.middleeasteye.net/news/gadi-eisenkot-may-ask-israeli-president-more-time-forming-new-government",
+      "title": "Gadi Eisenkot may ask Israeli president for more time to form new government",
+      "excerpt": "Gadi Eisenkot may ask Israeli president for more time to form new government Submitted by MEE staff on Thu, 12/03/2026 - 09:54 Naftali Bennett scuppers coalition talks, saying he would not join a government reliant on parties led by Palestinians Former Israeli military chief Gadi Eisenkot (R), leader of the Yashar party, speaks to former Prime Minister Naftali Bennett in southern Israel on 18 October 2026 (Reuters/Amir Cohen/File photo) Off Israeli opposition leader Gadi Eisenkot is considering asking President Isaac Herzog for more time to form a new government, as coalition building has been hampered by disputes over backing from parties led by Palestinians with Israeli citizenship. Eisenkot's mandate is set to expire on Sunday, which would leave incumbent Prime Minister Benjamin Netanyahu free to attempt to form his own government if Eisenkot has failed to do so. Herzog can grant an a",
+      "published": "2026-12-03T10:56:54.000Z",
+      "image": "",
+      "author": "MEE staff"
+    },
+    {
+      "sourceId": "mee",
+      "sourceName": "Middle East Eye",
+      "url": "https://www.middleeasteye.net/news/senior-israeli-rabbi-calls-jewish-settler-attacks-palestinian-churches-prank",
+      "title": "Senior Israeli rabbi calls Jewish settler attacks on Palestinian churches a ‘prank’",
+      "excerpt": "Senior Israeli rabbi calls Jewish settler attacks on Palestinian churches a ‘prank’ Submitted by Elis Gjevori on Thu, 12/03/2026 - 09:49 Attacks on churches form part of a wider pattern of violence against Palestinian Christians and their places of worship Graffiti reads 'religious war' and depicts a Star of David on the wall of a church in the Christian village of Taybeh in the occupied West Bank on 1 December (Reuters/Mohamad Torokman) Off One of Israel’s most senior rabbis, Shmuel Eliyahu, dismissed Jewish settler attacks on three Palestinian Christian places of worship as a “ prank ” on Wednesday. Eliyahu complained that describing the sectarian attacks on two Catholic churches and an ancient Orthodox monastery in the occupied West Bank as \"Jewish terrorism\" was unfair. Settlers set fire to the sites on Monday night and early Tuesday morning, spray-painted hate messages, defaced Chri",
+      "published": "2026-12-03T10:41:23.000Z",
+      "image": "",
+      "author": "Elis Gjevori"
+    },
+    {
       "sourceId": "anadolu",
       "sourceName": "Anadolu Agency",
       "url": "https://www.aa.com.tr/en/middle-east/50-000-palestinians-suffer-permanent-disabilities-in-gaza-amid-israeli-blockade/4146453",
@@ -1668,6 +1798,16 @@
     {
       "sourceId": "anadolu",
       "sourceName": "Anadolu Agency",
+      "url": "https://www.aa.com.tr/en/world/gaza-storm-floods-damages-22-500-tents-kills-5-year-old-boy-officials/4146266",
+      "title": "Gaza storm floods, damages 22,500 tents, kills 5-year-old boy: Officials",
+      "excerpt": "Government Media Office says tens of thousands of displaced Palestinians without adequate shelter as heavy rain, strong winds batter enclave",
+      "published": "2026-12-03T08:11:03.000Z",
+      "image": "",
+      "author": ""
+    },
+    {
+      "sourceId": "anadolu",
+      "sourceName": "Anadolu Agency",
       "url": "https://www.aa.com.tr/en/americas/us-lawmaker-calls-occupier-attacks-on-west-bank-churches-terrorism-urges-terror-designation/4146248",
       "title": "US lawmaker calls occupier attacks on West Bank churches 'terrorism,' urges terror designation",
       "excerpt": "Joaquin Castro accuses Israeli occupiers of attacking Palestinians ‘with total impunity’ after church arson attacks in Taybeh and Aboud",
@@ -1724,76 +1864,6 @@
       "published": "2026-12-03T07:42:07.000Z",
       "image": "",
       "author": "Hilal Saki"
-    },
-    {
-      "sourceId": "mee",
-      "sourceName": "Middle East Eye",
-      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/journalist-mona-chalabi-appointed-first-public-artist-new-york-mayors",
-      "title": "Journalist Mona Chalabi appointed first public artist in New York mayor's office",
-      "excerpt": "Journalist Mona Chalabi appointed first public artist in New York mayor's office Mona Chalabi, a Pulitzer Prize-winning artist and a staunch critic of Israel's genocide in Gaza, has been appointed as the first female artist to work within the New York mayor's office. \"We are thrilled to announce Pulitzer Prize-winning artist, illustrator, and data journalist @MonaChalabi as the first-ever Public Artist in Residence with the NYC Mayor’s Office!\" the New York City Department of Cultural Affairs said on X. Citing the Mayor’s Office, FastCompany reported that Chalabi’s role will be embedded in the Office of the Deputy Mayor for Economic Justice, where she’ll work with city agencies to “highlight the affordability crisis and what the city is doing to bring those costs down”. “City government makes decisions every day that shape whether New Yorkers can afford to live here, raise a family here,",
-      "published": "2026-12-03T05:00:44.000Z",
-      "image": "",
-      "author": "Hilal Saki"
-    },
-    {
-      "sourceId": "mee",
-      "sourceName": "Middle East Eye",
-      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/congressman-joaquin-castro-calls-terrorist-designation-settler-groups",
-      "title": "Congressman Joaquin Castro calls for terrorist designation of settler groups",
-      "excerpt": "Congressman Joaquin Castro calls for terrorist designation of settler groups Democratic Congressman Joaquin Castro has urged the United States to designate organisations that plan acts of settler terrorism as Foreign Terrorist Organisations and sanction and prosecute them accordingly. In a post on X, he said: \"In the West Bank, settlers are brutally attacking Palestinians at an unprecedented scale and with total impunity. They have intimidated, beaten, and murdered Palestinians. They have taken their land, destroyed their homes, and set fire to their churches. This cannot continue.\" This is terrorism. The United States should designate any organizations that plan acts of settler terrorism as Foreign Terrorist Organizations, and sanction and prosecute them accordingly. In the West Bank, settlers are brutally attacking Palestinians at an unprecedented scale and with total impunity. They ha",
-      "published": "2026-12-03T02:45:19.000Z",
-      "image": "",
-      "author": "Hilal Saki"
-    },
-    {
-      "sourceId": "aljazeera-en",
-      "sourceName": "Al Jazeera English",
-      "url": "https://www.aljazeera.com/news/2026/12/3/bbc-launches-independent-review-of-its-coverage-of-israel-and-palestine",
-      "title": "BBC launches independent review of its coverage of Israel and Palestine",
-      "excerpt": "Five-member panel to spend a year assessing the BBC's reporting for accuracy, fairness and context.",
-      "published": "2026-12-03T02:41:59.000Z",
-      "image": "",
-      "author": ""
-    },
-    {
-      "sourceId": "mee",
-      "sourceName": "Middle East Eye",
-      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-forces-raid-several-towns-west-bank-local-media-report-0",
-      "title": "Israeli forces raid several towns in West Bank, local media report",
-      "excerpt": "Israeli forces raid several towns in West Bank, local media report Israeli forces raided several towns in the occupied West Bank in the early hours of Thurday, local media reported. The raids included the towns of Husan, west of Beit Lahm, and Kafr Aqab, north of Jerusalem.",
-      "published": "2026-12-02T23:00:30.000Z",
-      "image": "",
-      "author": "Hossam Desouky"
-    },
-    {
-      "sourceId": "anadolu",
-      "sourceName": "Anadolu Agency",
-      "url": "https://www.aa.com.tr/en/world/king-charles-condemns-attacks-by-israeli-occupiers-on-west-bank-churches-texas-mosque-fires/4146025",
-      "title": "King Charles condemns attacks by Israeli occupiers on West Bank churches, Texas mosque fires",
-      "excerpt": "British monarch calls for protection of religious communities following incidents targeting religious sites",
-      "published": "2026-12-02T22:22:21.000Z",
-      "image": "",
-      "author": ""
-    },
-    {
-      "sourceId": "anadolu",
-      "sourceName": "Anadolu Agency",
-      "url": "https://www.aa.com.tr/en/world/bbc-announces-independent-review-of-coverage-of-israeli-palestinian-conflict/4146015",
-      "title": "BBC announces independent review of coverage of Israeli-Palestinian conflict",
-      "excerpt": "Former senior civil servant Jonathan Stephens will chair review, which will examine BBC coverage of Israel, Gaza, the occupied West Bank and hostilities in southern Lebanon over a two-year period",
-      "published": "2026-12-02T21:26:00.000Z",
-      "image": "",
-      "author": ""
-    },
-    {
-      "sourceId": "memo",
-      "sourceName": "Middle East Monitor",
-      "url": "https://www.middleeastmonitor.com/20261202-torture-lies-and-terror-anything-to-protect-israel-palestine-this-week",
-      "title": "Torture, Lies and Terror: Anything to Protect Israel | Palestine This Week",
-      "excerpt": "Israel’s security cabinet has approved a first deployment of the international stabilisation force in Gaza, just before Nickolay Mladenov reported to the UN Security Council. Mouin Rabbani calls it ‘a well-timed pantomime’. This week we ask who would send troops to Gaza when Israel says their only job is to disarm Hamas. We look at the attacks on churches and Christian villages in the occupied West Bank, and at a new report on confessions extracted by torture, published as Israel brings in its death penalty law. We also look at the coalition talks between Netanyahu and Gadi Eisenkot, and why Palestinian parties are kept out of power whoever wins. A UN tribunal has found that UNRWA sacked staff on Israeli […]",
-      "published": "2026-12-02T21:01:57.000Z",
-      "image": "https://www.middleeastmonitor.com/wp-content/uploads/2026/12/PalestineThisWeek-Cover-1.png",
-      "author": "Marwa A"
     }
   ],
   "langCursor": 0
