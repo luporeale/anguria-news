@@ -18,7 +18,7 @@
         "name": "Al Jazeera English",
         "ok": true,
         "received": 25,
-        "kept": 7,
+        "kept": 4,
         "error": null
       },
       {
@@ -70,8 +70,8 @@
         "error": "HTTP 403"
       }
     ],
-    "updatedAt": "2026-12-03T19:20:46.174Z",
-    "lastCheck": "2026-12-03T19:20:46.174Z",
+    "updatedAt": "2026-12-03T21:24:14.577Z",
+    "lastCheck": "2026-12-03T21:24:14.577Z",
     "lastUpdate": "2026-12-01T16:00:14.066Z"
   },
   "items": [
