@@ -4,6 +4,16 @@
   "lastFactcheckAt": null,
   "pending": [
     {
+      "sourceId": "memo",
+      "sourceName": "Middle East Monitor",
+      "url": "https://www.middleeastmonitor.com/20261202-two-texas-mosques-torched-hours-after-israeli-settlers-set-fire-to-palestinian-churches",
+      "title": "Two Texas mosques torched hours after Israeli settlers set fire to Palestinian churches",
+      "excerpt": "Two mosques in South Texas were set on fire early on Tuesday in suspected arson attacks, destroying one and badly damaging the other, prompting calls from Muslim leaders and politicians for a federal hate crime investigation. The Al Khair Islamic Society of the Rio Grande Valley in Edinburg was largely destroyed. Ala Qubajj, a board member of the mosque, told the San Antonio news site MySA the building was “totally destroyed” and said the community had never seen anything like it. The Rio Grande Valley Islamic Centre in Weslaco, about 17 miles (27 kilometres) away, was also damaged. Both buildings were empty and no one was hurt. The Council on American-Islamic Relations (CAIR), the largest Muslim civil rights group in […]",
+      "published": "2026-12-02T14:28:29.000Z",
+      "image": "https://www.middleeastmonitor.com/wp-content/uploads/2026/12/AA-20261201-43229895-43229883-ISRAELI_SETTLERS_SET_FIRE_TO_A_CHURCH_IN_THE_WEST_BANK-2-1.jpg",
+      "author": "EditorMehdi"
+    },
+    {
       "sourceId": "mee",
       "sourceName": "Middle East Eye",
       "url": "https://www.middleeasteye.net/live-blog/live-blog-update/gazas-health-ministry-imposes-emergency-fuel-rationing-across-remaining",
@@ -1426,6 +1436,16 @@
       "author": "Michael F. Brown"
     },
     {
+      "sourceId": "mee",
+      "sourceName": "Middle East Eye",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-forces-raid-several-towns-west-bank-local-media-report-0",
+      "title": "Israeli forces raid several towns in West Bank, local media report",
+      "excerpt": "Israeli forces raid several towns in West Bank, local media report Israeli forces raided several towns in the occupied West Bank in the early hours of Thurday, local media reported. The raids included the towns of Husan, west of Beit Lahm, and Kafr Aqab, north of Jerusalem.",
+      "published": "2026-12-02T23:00:30.000Z",
+      "image": "",
+      "author": "Hossam Desouky"
+    },
+    {
       "sourceId": "anadolu",
       "sourceName": "Anadolu Agency",
       "url": "https://www.aa.com.tr/en/world/king-charles-condemns-attacks-by-israeli-occupiers-on-west-bank-churches-texas-mosque-fires/4146025",
@@ -1614,16 +1634,6 @@
       "published": "2026-12-02T14:40:27.000Z",
       "image": "",
       "author": "Tareq S. Hajjaj"
-    },
-    {
-      "sourceId": "memo",
-      "sourceName": "Middle East Monitor",
-      "url": "https://www.middleeastmonitor.com/20261202-two-texas-mosques-torched-hours-after-israeli-settlers-set-fire-to-palestinian-churches",
-      "title": "Two Texas mosques torched hours after Israeli settlers set fire to Palestinian churches",
-      "excerpt": "Two mosques in South Texas were set on fire early on Tuesday in suspected arson attacks, destroying one and badly damaging the other, prompting calls from Muslim leaders and politicians for a federal hate crime investigation. The Al Khair Islamic Society of the Rio Grande Valley in Edinburg was largely destroyed. Ala Qubajj, a board member of the mosque, told the San Antonio news site MySA the building was “totally destroyed” and said the community had never seen anything like it. The Rio Grande Valley Islamic Centre in Weslaco, about 17 miles (27 kilometres) away, was also damaged. Both buildings were empty and no one was hurt. The Council on American-Islamic Relations (CAIR), the largest Muslim civil rights group in […]",
-      "published": "2026-12-02T14:28:29.000Z",
-      "image": "https://www.middleeastmonitor.com/wp-content/uploads/2026/12/AA-20261201-43229895-43229883-ISRAELI_SETTLERS_SET_FIRE_TO_A_CHURCH_IN_THE_WEST_BANK-2-1.jpg",
-      "author": "EditorMehdi"
     }
   ],
   "langCursor": 0
