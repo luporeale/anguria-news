@@ -1,8 +1,18 @@
 {
-  "day": "2026-12-03",
+  "day": "2026-12-04",
   "calls": 0,
   "lastFactcheckAt": null,
   "pending": [
+    {
+      "sourceId": "memo",
+      "sourceName": "Middle East Monitor",
+      "url": "https://www.middleeastmonitor.com/20261203-egyptian-army-foils-weapons-smuggling-attempt-in-south-of-country",
+      "title": "Egyptian army foils weapons-smuggling attempt in south of country",
+      "excerpt": "The Egyptian army said Thursday it had foiled an attempt to smuggle weapons and ammunition in southern Egypt, Anadolu reports. In a statement, the army said border guard forces thwarted the operation early Thursday while carrying out security duties in the southern strategic direction. It said the forces seized 80 rifles, five pistols, two machine guns and a rocket launcher, along with 125 ammunition magazines, 18,350 rounds of various calibers and two optical scopes. The army said all the seized items had been referred to the relevant authorities for legal action, without providing further details. READ: Egypt condemns Israeli settlers for setting fire to two Palestinian churches The military did not disclose the exact location of the operation or whether clashes […]",
+      "published": "2026-12-03T18:45:35.000Z",
+      "image": "https://www.middleeastmonitor.com/wp-content/uploads/2017/12/20171226_2_27759606_29244187.jpg",
+      "author": "EditorMehdi"
+    },
     {
       "sourceId": "memo",
       "sourceName": "Middle East Monitor",
@@ -1998,6 +2008,56 @@
     {
       "sourceId": "mee",
       "sourceName": "Middle East Eye",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/morning-update-688",
+      "title": "Morning update",
+      "excerpt": "Morning update Good Morning Middle East Eye readers, If you are just joining us, here are key developments from across the region and beyond: *Saudi Arabia’s air defences have intercepted and destroyed a cruise missile launched by Yemen’s Houthis towards Riyadh. *Three Lebanese soldiers suffered injuries after a hand grenade was thrown and shots were fired during protests on the road to Beirut’s airport. *A Yemeni woman has been killed by shrapnel from a mortar shell fired by the Houthis while she was herding her sheep west of the city of Taiz. *Israeli settlers have burned several vehicles and spray-painted the words “Happy Hanukkah” and “revenge” on a wall during an attack on Bir Qouza area in the Palestinian town of Beita, south of Nablus in the occupied West Bank. *A bulk carrier linked to Iran is moving through the Gulf of Oman in an attempt to break the ongoing naval blockade by Un",
+      "published": "2026-12-04T07:55:09.000Z",
+      "image": "",
+      "author": "Hilal Saki"
+    },
+    {
+      "sourceId": "anadolu",
+      "sourceName": "Anadolu Agency",
+      "url": "https://www.aa.com.tr/en/middle-east/gaza-winter-emergency-committee-declares-displacement-sites-disaster-zones-/4147455",
+      "title": "Gaza winter emergency committee declares displacement sites ‘disaster zones’",
+      "excerpt": "Thousands of tents, hundreds of displacement sites repeatedly flooded during storms",
+      "published": "2026-12-04T07:50:21.000Z",
+      "image": "",
+      "author": ""
+    },
+    {
+      "sourceId": "memo",
+      "sourceName": "Middle East Monitor",
+      "url": "https://www.middleeastmonitor.com/20261204-eu-calls-on-israel-to-release-palestinian-tax-revenues-immediately",
+      "title": "EU calls on Israel to release Palestinian tax revenues immediately",
+      "excerpt": "The European Union has renewed its call on Israeli authorities to immediately release Palestinian tax revenues withheld by Israel, stressing that the funds belong to the Palestinian Authority and that their continued withholding is worsening its financial crisis. Anouar El-Anouni, spokesperson for the European External Action Service (EEAS), said in a press statement on Thursday that the EU’s position remains clear and unchanged: Palestinian clearance revenues must be released without delay to ensure the normal functioning of the economy and enable the Palestinian Authority to meet its administrative and financial obligations, including continuing to provide basic public services to the Palestinian people without interruption. READ: Palestinian government rejects transfer of tax revenues to Board of Peace without its consent",
+      "published": "2026-12-04T07:04:44.000Z",
+      "image": "https://www.middleeastmonitor.com/wp-content/uploads/2026/04/thumbs_b_c_baa85997abf8229f4480ea1c0d231a4e-1-1.jpg",
+      "author": "EditorMehdi"
+    },
+    {
+      "sourceId": "mee",
+      "sourceName": "Middle East Eye",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-settlers-burn-vehicles-spray-paint-revenge-during-nablus-attack",
+      "title": "Israeli settlers burn vehicles, spray-paint 'revenge' during Nablus attack",
+      "excerpt": "Israeli settlers burn vehicles, spray-paint 'revenge' during Nablus attack Israeli settlers have burned several vehicles and spray-painted the words “Happy Hanukkah” and “revenge” on a wall during an attack on Bir Qouza area in the Palestinian town of Beita, south of Nablus in the occupied West Bank, Quds Network reported. عاجل | مستوطنون يحرقون عددًا من المركبات ويخطون شعارات عنصرية خلال هجومهم على منطقة \"بئر قوزا\" في بلدة بيتا جنوب نابلس. https://t.co/gOIf7q26Nb — شبكة قدس الإخبارية (@qudsn) December 3, 2026",
+      "published": "2026-12-04T07:02:57.000Z",
+      "image": "",
+      "author": "Hilal Saki"
+    },
+    {
+      "sourceId": "aljazeera-en",
+      "sourceName": "Al Jazeera English",
+      "url": "https://www.aljazeera.com/news/2026/12/4/quail-farming-grows-as-lifeline-for-families-in-gaza-strip",
+      "title": "Quail farming becoming a lifeline for families in Gaza Strip",
+      "excerpt": "Gaza quail breeders are rebuilding their flocks to feed their families and make a living.",
+      "published": "2026-12-04T06:14:51.000Z",
+      "image": "",
+      "author": ""
+    },
+    {
+      "sourceId": "mee",
+      "sourceName": "Middle East Eye",
       "url": "https://www.middleeasteye.net/live-blog/live-blog-update/israel-expands-state-land-claim-near-illegal-hebron-settlement-report",
       "title": "Israel expands state land claim near illegal Hebron settlement, report says",
       "excerpt": "Israel expands state land claim near illegal Hebron settlement, report says Israeli authorities have expanded a declaration of so-called “state land” on Palestinian-owned territory in Dura, southwest of Hebron, by a net 299 dunums (about 74 acres), bringing the total area covered to 1,681.9 dunums, near the settlement of Negohot, the Palestinian news agency Wafa reported. Wafa reported that according to the Wall and Settlement Resistance Commission, the revised declaration, issued on 2 December, added 438.5 dunums and removed 139.5 dunums, increasing the declared area from 1,382.9 dunums by 21.6 percent. The changes were based on an earlier state land declaration dated 26 August 1982, under Israeli Military Order No. 59 of 1967 concerning government property. The commission said the revised boundaries effectively connect the land to the settlement, creating contiguous areas suitable for",
@@ -2012,66 +2072,6 @@
       "title": "Canadian Museum for Human Rights CEO quits following Nakba exhibit backlash",
       "excerpt": "Isha Khan's resignation follows criticism by Canadian-Jewish groups over the controversial exhibit.",
       "published": "2026-12-04T05:07:15.000Z",
-      "image": "",
-      "author": ""
-    },
-    {
-      "sourceId": "mee",
-      "sourceName": "Middle East Eye",
-      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/palestine-tribunal-report-says-canada-complicit-israels-genocide-gaza",
-      "title": "Palestine Tribunal report says Canada complicit in Israel's genocide in Gaza",
-      "excerpt": "Palestine Tribunal report says Canada complicit in Israel's genocide in Gaza A civil-society tribunal in Canada has concluded that the Canadian government, companies, charities, universities and media and cultural institutions enabled Israel's violations of international law against Palestinians, including genocide and apartheid. The Palestine Tribunal on Canadian Responsibility said it held two days of hearings at the Senate in Ottawa on 14-15, 2025, which were hosted by Senator Yuen Pau Woo. It heard from Palestinian survivors from Gaza, current and former UN experts, lawyers, doctors, journalists, academics and researchers, the report said. The tribunal said it heard evidence that Israel had committed four of the five categories of genocidal acts listed in the UN Genocide Convention: killing, causing serious bodily or mental harm, imposing conditions of life calculated to destroy the",
-      "published": "2026-12-04T04:42:16.000Z",
-      "image": "",
-      "author": "Hilal Saki"
-    },
-    {
-      "sourceId": "aljazeera-en",
-      "sourceName": "Al Jazeera English",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/4/taybeh-lights-christmas-tree-days-after-israeli-settlers-torch-church",
-      "title": "Taybeh lights Christmas tree days after Israeli settlers torch church",
-      "excerpt": "Taybeh, the only entirely Christian village in the occupied West Bank, put on a Christmas tree-lighting event.",
-      "published": "2026-12-04T04:36:06.000Z",
-      "image": "",
-      "author": ""
-    },
-    {
-      "sourceId": "mee",
-      "sourceName": "Middle East Eye",
-      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/guterres-calls-israel-remove-all-obstacles-gaza-humanitarian-relief",
-      "title": "Guterres calls on Israel to remove 'all obstacles' to Gaza humanitarian relief",
-      "excerpt": "Guterres calls on Israel to remove 'all obstacles' to Gaza humanitarian relief UN Secretary-General Antonio Guterres has called on Israel to \"remove all obstacles to humanitarian relief\", as he warned against the “devastating impact” of winter weather in Gaza. “I’m alarmed by the devastating impact of heavy rains, strong winds and flooding in Gaza, compounding the suffering of Palestinians,” Guterres said in a social media post. Guterres called on Israel to “comply with their obligations under international law [and] swiftly remove all obstacles to humanitarian relief”. I’m alarmed by the devastating impact of heavy rains, strong winds & flooding in Gaza, compounding the suffering of Palestinians. The @UN & partners are providing emergency assistance, but restrictions on the entry of essential supplies & equipment continue to severely hamper these efforts. I urge Israeli authorities to c",
-      "published": "2026-12-04T04:05:51.000Z",
-      "image": "",
-      "author": "Hilal Saki"
-    },
-    {
-      "sourceId": "mee",
-      "sourceName": "Middle East Eye",
-      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/head-canadian-museum-quits-over-campaigns-against-nakba-exhibit",
-      "title": "Head of Canadian museum quits over campaigns against Nakba exhibit",
-      "excerpt": "Head of Canadian museum quits over campaigns against Nakba exhibit Isha Kha, the chief executive officer of the Canadian Museum for Human Rights, has resigned amid controversy over an exhibition on the Nakba, or catastrophe, the ethnic cleansing of Palestine by Zionist militias to make way for the creation of Israel in 1948. On Thursday, Isha Khan, a former human rights lawyer, told staff at the Winnipeg-based Canadian Museum for Human Rights that she would leave the national museum after six years as CEO after relentless criticism, mostly from Jewish organisations. “I am disappointed that an exhibit about the human rights impacts of forced displacement on Palestinian Canadians was the subject of so much conjecture and discord at the Board table and in the media,” Khan said in a statement. The June exhibition, Palestine Uprooted: Nakba Past and Present, explored the events surrounding Is",
-      "published": "2026-12-04T03:47:55.000Z",
-      "image": "",
-      "author": "Hilal Saki"
-    },
-    {
-      "sourceId": "mee",
-      "sourceName": "Middle East Eye",
-      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/mamdani-says-systematic-settler-violence-against-palestinians-must-end",
-      "title": "Mamdani says 'systematic' settler violence against Palestinians must end",
-      "excerpt": "Mamdani says 'systematic' settler violence against Palestinians must end New York mayor Zohran Mamdani says the \"illegal, systematic violence inflicted by Israeli settlers against Palestinians is unconscionable. It must end\", while condemning a settler attack on the Church of Christ the Redeemer in the occupied West Bank. In a social media post, Mamdani said: \"A few weeks ago, I welcomed Father Bashar Fawadleh, the parish priest of the Church of Christ the Redeemer in Taybeh, to Gracie Mansion. He sat across from me and described the horror of the escalating violence that he and his parishioners have endured for years at the hands of Israeli settlers. \"This Monday, as New Yorkers began lighting Christmas trees across our city, settlers attacked again — setting fire to a church neighboring his in Taybeh.\" A few weeks ago, I welcomed Father Bashar Fawadleh, the parish priest of the Church",
-      "published": "2026-12-04T03:24:50.000Z",
-      "image": "",
-      "author": "Hilal Saki"
-    },
-    {
-      "sourceId": "anadolu",
-      "sourceName": "Anadolu Agency",
-      "url": "https://www.aa.com.tr/en/middle-east/lewis-hamilton-calls-for-humanitarian-rescue-mission-as-gaza-floods-worsen/4147322",
-      "title": "Lewis Hamilton calls for 'humanitarian rescue mission' as Gaza floods worsen",
-      "excerpt": "Seven-time Formula 1 champion urges world leaders to take action as winter storm damages displacement sites",
-      "published": "2026-12-03T23:22:55.000Z",
       "image": "",
       "author": ""
     }
