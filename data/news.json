@@ -3,7 +3,7 @@
     "site": "PRESSINE",
     "aiEnabled": false,
     "model": "gemini-3.5-flash-lite",
-    "totalItems": 84,
+    "totalItems": 83,
     "categories": [
       "Gaza",
       "Cisgiordania",
@@ -18,7 +18,7 @@
         "name": "Al Jazeera English",
         "ok": true,
         "received": 25,
-        "kept": 3,
+        "kept": 1,
         "error": null
       },
       {
@@ -34,7 +34,7 @@
         "name": "Middle East Monitor",
         "ok": true,
         "received": 50,
-        "kept": 24,
+        "kept": 22,
         "error": null
       },
       {
@@ -42,7 +42,7 @@
         "name": "Anadolu Agency",
         "ok": true,
         "received": 30,
-        "kept": 4,
+        "kept": 3,
         "error": null
       },
       {
@@ -64,14 +64,14 @@
       {
         "id": "electronic-intifada",
         "name": "The Electronic Intifada",
-        "ok": false,
-        "received": 0,
-        "kept": 0,
-        "error": "HTTP 403"
+        "ok": true,
+        "received": 20,
+        "kept": 8,
+        "error": null
       }
     ],
-    "updatedAt": "2026-12-04T11:28:47.535Z",
-    "lastCheck": "2026-12-04T11:28:47.535Z",
+    "updatedAt": "2026-12-04T12:33:00.439Z",
+    "lastCheck": "2026-12-04T12:33:00.439Z",
     "lastUpdate": "2026-12-01T16:00:14.066Z"
   },
   "items": [
@@ -1434,25 +1434,6 @@
       "importance": 4,
       "ai": true,
       "kind": "notizia"
-    },
-    {
-      "id": "0d59c8e1b3a6",
-      "title": "Electronic Intifada: «Quale cessate il fuoco?» Israele lancia una nuova offensiva terrestre a Gaza",
-      "summary": "In un articolo intitolato «Quale cessate il fuoco?», The Electronic Intifada riporta una nuova offensiva terrestre israeliana a Gaza e l'uccisione di una donna palestinese anziana da parte di coloni nella sua casa vicino a Gerico. Il pezzo cita anche casi di ipotermia e attacchi a strutture sanitarie.",
-      "original_title": "What ceasefire? Israel launches new ground assault on Gaza",
-      "source_id": "electronic-intifada",
-      "source": "The Electronic Intifada",
-      "url": "https://electronicintifada.net/blogs/nora-barrows-friedman/what-ceasefire-israel-launches-new-ground-assault-gaza",
-      "published": "2026-11-20T12:02:09Z",
-      "category": "Gaza",
-      "tags": [
-        "offensiva",
-        "gerico",
-        "cessate il fuoco"
-      ],
-      "importance": 5,
-      "ai": true,
-      "kind": "analisi"
     }
   ],
   "factchecks": [
