@@ -4,6 +4,26 @@
   "lastFactcheckAt": null,
   "pending": [
     {
+      "sourceId": "memo",
+      "sourceName": "Middle East Monitor",
+      "url": "https://www.middleeastmonitor.com/20261203-award-winning-gaza-documentary-naza-to-stream-free-worldwide-on-dec-7",
+      "title": "Award-winning Gaza documentary NAZA to stream free worldwide on Dec. 7",
+      "excerpt": "NAZA, an award-winning documentary examining the technological systems used by the Israeli military in it’s deadly attacks on Palestinians in the Gaza Strip, will be released online for free worldwide on Monday, Anadolu reports. The 80-minute film, directed by Israeli filmmakers Yuval Abraham and Rachel Szor and produced by the Guardian and JW Films, will be available through the Guardian’s website. It will carry subtitles in more than 20 languages, including Turkish, Arabic, Hebrew, English, French, Spanish, Chinese and Hindi. “We decided to release NAZA online because the killing in Gaza is ongoing and must stop,” Abraham and Szor said in a joint statement. Ensuring that the film reached as many people as possible was their responsibility, they said, adding […]",
+      "published": "2026-12-03T16:51:29.000Z",
+      "image": "https://www.middleeastmonitor.com/wp-content/uploads/2026/11/20261123_3_77052035_131430564_poster-1-1-1.jpg",
+      "author": "EditorMehdi"
+    },
+    {
+      "sourceId": "memo",
+      "sourceName": "Middle East Monitor",
+      "url": "https://www.middleeastmonitor.com/20261203-this-is-not-a-life-emmy-winning-palestinian-journalist-shrouq-aila-on-gaza",
+      "title": "‘This is not a life’: Emmy-winning Palestinian journalist Shrouq Aila on Gaza",
+      "excerpt": "Emmy-winning Palestinian journalist Shrouq Aila, who lost her husband in Israeli attacks on the Gaza Strip and was repeatedly displaced with her daughter, said she had been raising her child alone amid famine and bombardment, describing conditions in Gaza as no way to live, Anadolu reports. Describing herself as “a mother, a daughter and the wife of journalist Roshdi Sarraj, who was killed during the genocide,” the 32-year-old Aila told Anadolu that the inside of the tent was extremly hot during summer and that they experienced flooding on rainy days. “When it rains, we drown in the rain and floods. This is not a life,” Aila said. ‘Awards do not stop the rockets raining down on us’ Aila won the […]",
+      "published": "2026-12-03T16:16:26.000Z",
+      "image": "https://www.middleeastmonitor.com/wp-content/uploads/2026/12/thumbs_b_c_ff72d0e8663605df26a6c4282aa2a232-1-1.jpg",
+      "author": "EditorMehdi"
+    },
+    {
       "sourceId": "mondoweiss",
       "sourceName": "Mondoweiss",
       "url": "https://mondoweiss.net/2026/12/twenty-years-of-bds-the-challenge-of-turning-solidarity-into-political-action",
@@ -1936,6 +1956,36 @@
       "author": "Michael F. Brown"
     },
     {
+      "sourceId": "mee",
+      "sourceName": "Middle East Eye",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/guterres-calls-israel-remove-all-obstacles-gaza-humanitarian-relief",
+      "title": "Guterres calls on Israel to remove 'all obstacles' to Gaza humanitarian relief",
+      "excerpt": "Guterres calls on Israel to remove 'all obstacles' to Gaza humanitarian relief UN Secretary-General Antonio Guterres has called on Israel to \"remove all obstacles to humanitarian relief\", as he warned against the “devastating impact” of winter weather in Gaza. “I’m alarmed by the devastating impact of heavy rains, strong winds and flooding in Gaza, compounding the suffering of Palestinians,” Guterres said in a social media post. Guterres called on Israel to “comply with their obligations under international law [and] swiftly remove all obstacles to humanitarian relief”. I’m alarmed by the devastating impact of heavy rains, strong winds & flooding in Gaza, compounding the suffering of Palestinians. The @UN & partners are providing emergency assistance, but restrictions on the entry of essential supplies & equipment continue to severely hamper these efforts. I urge Israeli authorities to c",
+      "published": "2026-12-04T04:05:51.000Z",
+      "image": "",
+      "author": "Hilal Saki"
+    },
+    {
+      "sourceId": "mee",
+      "sourceName": "Middle East Eye",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/head-canadian-museum-quits-over-campaigns-against-nakba-exhibit",
+      "title": "Head of Canadian museum quits over campaigns against Nakba exhibit",
+      "excerpt": "Head of Canadian museum quits over campaigns against Nakba exhibit Isha Kha, the chief executive officer of the Canadian Museum for Human Rights, has resigned amid controversy over an exhibition on the Nakba, or catastrophe, the ethnic cleansing of Palestine by Zionist militias to make way for the creation of Israel in 1948. On Thursday, Isha Khan, a former human rights lawyer, told staff at the Winnipeg-based Canadian Museum for Human Rights that she would leave the national museum after six years as CEO after relentless criticism, mostly from Jewish organisations. “I am disappointed that an exhibit about the human rights impacts of forced displacement on Palestinian Canadians was the subject of so much conjecture and discord at the Board table and in the media,” Khan said in a statement. The June exhibition, Palestine Uprooted: Nakba Past and Present, explored the events surrounding Is",
+      "published": "2026-12-04T03:47:55.000Z",
+      "image": "",
+      "author": "Hilal Saki"
+    },
+    {
+      "sourceId": "mee",
+      "sourceName": "Middle East Eye",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/mamdani-says-systematic-settler-violence-against-palestinians-must-end",
+      "title": "Mamdani says 'systematic' settler violence against Palestinians must end",
+      "excerpt": "Mamdani says 'systematic' settler violence against Palestinians must end New York mayor Zohran Mamdani says the \"illegal, systematic violence inflicted by Israeli settlers against Palestinians is unconscionable. It must end\", while condemning a settler attack on the Church of Christ the Redeemer in the occupied West Bank. In a social media post, Mamdani said: \"A few weeks ago, I welcomed Father Bashar Fawadleh, the parish priest of the Church of Christ the Redeemer in Taybeh, to Gracie Mansion. He sat across from me and described the horror of the escalating violence that he and his parishioners have endured for years at the hands of Israeli settlers. \"This Monday, as New Yorkers began lighting Christmas trees across our city, settlers attacked again — setting fire to a church neighboring his in Taybeh.\" A few weeks ago, I welcomed Father Bashar Fawadleh, the parish priest of the Church",
+      "published": "2026-12-04T03:24:50.000Z",
+      "image": "",
+      "author": "Hilal Saki"
+    },
+    {
       "sourceId": "anadolu",
       "sourceName": "Anadolu Agency",
       "url": "https://www.aa.com.tr/en/middle-east/lewis-hamilton-calls-for-humanitarian-rescue-mission-as-gaza-floods-worsen/4147322",
@@ -2023,56 +2073,6 @@
       "excerpt": "Churches in the Palestinian town of Taybeh in the occupied West Bank have rejected an Israeli offer of approximately $307,000 to repair damage caused by occupiers’ attacks on Christian sites, insisting that restoring buildings cannot replace protecting residents and holding perpetrators accountable, a Christian organization said, Anadolu reports. In a statement Wednesday, the Christian Presence Observatory in the Holy Land (CPO) said churches in Taybeh rejected a proposed restoration fund of 1 million shekels announced by Israeli Foreign Minister Gideon Saar following attacks on two churches and a monastery on Tuesday. The statement was carried by the Nabd El-Haya Media Platform, which operates under Taybeh’s Latin Parish. The churches stressed that the town’s needs extended beyond repairing damaged religious buildings […]",
       "published": "2026-12-03T19:35:00.000Z",
       "image": "https://www.middleeastmonitor.com/wp-content/uploads/2026/12/AA-20261201-43229895-43229883-ISRAELI_SETTLERS_SET_FIRE_TO_A_CHURCH_IN_THE_WEST_BANK-2-1.jpg",
-      "author": "EditorMehdi"
-    },
-    {
-      "sourceId": "memo",
-      "sourceName": "Middle East Monitor",
-      "url": "https://www.middleeastmonitor.com/20261203-oxygen-production-halts-at-central-ambulance-station-due-to-fuel-shortage-gaza-health-ministry-says",
-      "title": "Oxygen production halts at central ambulance station due to fuel shortage, Gaza Health Ministry says",
-      "excerpt": "Oxygen production at Gaza’s central ambulance station halted because of a fuel shortage caused by Israel’s blockade, the Health Ministry said Thursday, Anadolu reports. In a statement, the ministry said the station’s main generator had stopped running after diesel supplies ran out, cutting power to the central oxygen station and halting the filling of cylinders for patients. It warned that the lack of electricity could also disable refrigerators used to store sensitive medicines, serums and vaccines, exposing them to immediate spoilage. The generator’s shutdown constituted a “dangerous warning,” the ministry said, adding that it could signal the start of more severe consequences from the fuel crisis affecting the entire health system. The statement called on the UN and other international […]",
-      "published": "2026-12-03T19:10:31.000Z",
-      "image": "https://www.middleeastmonitor.com/wp-content/uploads/2026/05/AA-20260507-41310965-41310957-NASSER_HOSPITAL_OXYGEN_CENTER_IN_GAZA_FACES_IMMINENT_CLOSURE-1.jpg",
-      "author": "EditorMehdi"
-    },
-    {
-      "sourceId": "memo",
-      "sourceName": "Middle East Monitor",
-      "url": "https://www.middleeastmonitor.com/20261203-palestinian-government-rejects-transfer-of-tax-revenues-to-board-of-peace-without-its-consent",
-      "title": "Palestinian government rejects transfer of tax revenues to Board of Peace without its consent",
-      "excerpt": "The Palestinian government said Thursday it rejects any unilateral move to transfer part of its tax revenues withheld by Israel to the Board of Peace, stressing that the funds cannot be transferred without its explicit consent, Anadolu reports. In a statement, the Government Communication Center responded to media reports about a proposal to transfer part of the Palestinian tax revenues to the board to finance the reconstruction of the Gaza Strip. The government stressed that the funds are “public Palestinian money” and demanded the “immediate release of all withheld revenues and the resumption of regular transfers.” It said that the “clearance revenues account for about 68% of total Palestinian public revenues,” and that “their continued withholding imposes a financial blockade […]",
-      "published": "2026-12-03T19:07:21.000Z",
-      "image": "https://www.middleeastmonitor.com/wp-content/uploads/2025/10/GettyImages-2186314120-1.jpg",
-      "author": "EditorMehdi"
-    },
-    {
-      "sourceId": "memo",
-      "sourceName": "Middle East Monitor",
-      "url": "https://www.middleeastmonitor.com/20261203-gaza-stabilization-force-aims-to-deploy-up-to-500-troops-within-60-days-commander",
-      "title": "Gaza stabilization force aims to deploy up to 500 troops within 60 days: Commander",
-      "excerpt": "The commander of the International Stabilization Force (ISF), a multinational peacekeeping mission established under a 2025 US-brokered ceasefire agreement, said Thursday that up to 500 personnel will deploy to Gaza within “the next 60 days,” Anadolu reports. Speaking at a press briefing at the ISF headquarters in Kiryat Gat, southern Israel, US Army Maj. Gen. Jasper Jeffers said the first troops will enter the Rafah sector in southernmost Gaza, where they will build a temporary base. “Initially, we anticipate that we are going to have to secure ourselves, secure the roads, secure all of these aspects of the next steps to set conditions for all these other tasks that we have to do,” the commander said. Jeffers thanked Kosovo, Morocco, Albania, […]",
-      "published": "2026-12-03T18:46:48.000Z",
-      "image": "https://www.middleeastmonitor.com/wp-content/uploads/2026/12/AA-20261203-43256853-43256844-DISPLACED_PALESTINIANS_STRUGGLE_AMID_HEAVY_RAIN_AND_COLD_IN_JABALIA_REFUGEE_CAMP-1.jpg",
-      "author": "EditorMehdi"
-    },
-    {
-      "sourceId": "memo",
-      "sourceName": "Middle East Monitor",
-      "url": "https://www.middleeastmonitor.com/20261203-egyptian-army-foils-weapons-smuggling-attempt-in-south-of-country",
-      "title": "Egyptian army foils weapons-smuggling attempt in south of country",
-      "excerpt": "The Egyptian army said Thursday it had foiled an attempt to smuggle weapons and ammunition in southern Egypt, Anadolu reports. In a statement, the army said border guard forces thwarted the operation early Thursday while carrying out security duties in the southern strategic direction. It said the forces seized 80 rifles, five pistols, two machine guns and a rocket launcher, along with 125 ammunition magazines, 18,350 rounds of various calibers and two optical scopes. The army said all the seized items had been referred to the relevant authorities for legal action, without providing further details. READ: Egypt condemns Israeli settlers for setting fire to two Palestinian churches The military did not disclose the exact location of the operation or whether clashes […]",
-      "published": "2026-12-03T18:45:35.000Z",
-      "image": "https://www.middleeastmonitor.com/wp-content/uploads/2017/12/20171226_2_27759606_29244187.jpg",
-      "author": "EditorMehdi"
-    },
-    {
-      "sourceId": "memo",
-      "sourceName": "Middle East Monitor",
-      "url": "https://www.middleeastmonitor.com/20261203-marine-le-pen-vows-to-reverse-recognition-of-palestine-if-elected-french-president",
-      "title": "Marine Le Pen vows to reverse recognition of Palestine if elected French president",
-      "excerpt": "National Rally leader Marine Le Pen said Thursday she would reverse France’s recognition of the State of Palestine if elected president in 2027, parliamentary broadcaster LCP reported. Le Pen made the remarks during a meeting with journalists from the Association of Diplomatic Press. “Yes, I will denounce the recognition while explaining that I will be the first to defend the existence of two states, and therefore the recognition of Palestine, when that state is no longer a terrorist state controlled by Hamas,” Le Pen said. READ: French court hands EU lawmaker Rima Hassan suspended sentence over social media post Le Pen said she had long supported a two-state solution and argued that French President Emmanuel Macron’s decision to recognize Palestine had […]",
-      "published": "2026-12-03T18:37:10.000Z",
-      "image": "https://www.middleeastmonitor.com/wp-content/uploads/2026/12/AA-20261202-43241793-43241782-FRENCH_PRESIDENTIAL_RACE_2027_THE_INDUSTRY_DEBATE_IN_PARIS-1.jpg",
       "author": "EditorMehdi"
     }
   ],
