@@ -18,7 +18,7 @@
         "name": "Al Jazeera English",
         "ok": true,
         "received": 25,
-        "kept": 3,
+        "kept": 4,
         "error": null
       },
       {
@@ -26,7 +26,7 @@
         "name": "Middle East Eye",
         "ok": true,
         "received": 20,
-        "kept": 8,
+        "kept": 9,
         "error": null
       },
       {
@@ -34,7 +34,7 @@
         "name": "Middle East Monitor",
         "ok": true,
         "received": 50,
-        "kept": 26,
+        "kept": 27,
         "error": null
       },
       {
@@ -42,7 +42,7 @@
         "name": "Anadolu Agency",
         "ok": true,
         "received": 30,
-        "kept": 3,
+        "kept": 4,
         "error": null
       },
       {
@@ -70,8 +70,8 @@
         "error": "HTTP 403"
       }
     ],
-    "updatedAt": "2026-12-04T09:17:58.393Z",
-    "lastCheck": "2026-12-04T09:17:58.393Z",
+    "updatedAt": "2026-12-04T10:29:31.563Z",
+    "lastCheck": "2026-12-04T10:29:31.563Z",
     "lastUpdate": "2026-12-01T16:00:14.066Z"
   },
   "items": [
