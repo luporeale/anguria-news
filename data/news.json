@@ -18,7 +18,7 @@
         "name": "Al Jazeera English",
         "ok": true,
         "received": 25,
-        "kept": 2,
+        "kept": 3,
         "error": null
       },
       {
@@ -32,10 +32,10 @@
       {
         "id": "memo",
         "name": "Middle East Monitor",
-        "ok": true,
-        "received": 50,
-        "kept": 24,
-        "error": null
+        "ok": false,
+        "received": 0,
+        "kept": 0,
+        "error": "HTTP 502"
       },
       {
         "id": "anadolu",
@@ -70,8 +70,8 @@
         "error": "HTTP 403"
       }
     ],
-    "updatedAt": "2026-12-04T17:50:21.680Z",
-    "lastCheck": "2026-12-04T17:50:21.680Z",
+    "updatedAt": "2026-12-04T18:51:07.857Z",
+    "lastCheck": "2026-12-04T18:51:07.857Z",
     "lastUpdate": "2026-12-01T16:00:14.066Z"
   },
   "items": [
