@@ -4,26 +4,6 @@
   "lastFactcheckAt": null,
   "pending": [
     {
-      "sourceId": "mee",
-      "sourceName": "Middle East Eye",
-      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/six-year-old-drowns-flooded-pool-gaza-hammered-storms",
-      "title": "Six-year-old drowns in flooded pool as Gaza is hammered by storms",
-      "excerpt": "Six-year-old drowns in flooded pool as Gaza is hammered by storms Samah al-Najjar was trying to clean out her tent after it flooded with rainwater in Mawasi al-Qarara, northwest of Khan Younis, when her three-year-old daughter came up to her, uttering words her mother could barely understand: \"Samir... Samir... pool.\" The 28-year-old mother could not make out what her little girl meant, prompting her to step outside the tent to look for her six-year-old son, Samir. The first thing she saw outside was Samir’s shoe floating on the surface of an empty agricultural pool that had filled up with water, following heavy rainfall on Wednesday. She picked up the shoe, but could not find Samir. \"I rushed out immediately to see my son Samir and try to understand what my little daughter meant. I was shocked to see his shoe in the pool,\" Samir’s mother told Middle East Eye. Read more: Six-year-old dro",
-      "published": "2026-12-03T16:33:16.000Z",
-      "image": "",
-      "author": "Bilge Kotan"
-    },
-    {
-      "sourceId": "aljazeera-en",
-      "sourceName": "Al Jazeera English",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/3/jerusalem-daily-child-drowns-after-heavy-rain-floods-gaza",
-      "title": "Jerusalem Daily: Child drowns after heavy rain floods Gaza",
-      "excerpt": "A five-year-old boy has drowned as heavy rains flood Gaza, leaving displaced Palestinians struggling to survive.",
-      "published": "2026-12-03T16:18:50.000Z",
-      "image": "",
-      "author": ""
-    },
-    {
       "sourceId": "memo",
       "sourceName": "Middle East Monitor",
       "url": "https://www.middleeastmonitor.com/20261203-this-is-not-a-life-emmy-winning-palestinian-journalist-shrouq-aila-on-gaza",
@@ -1966,6 +1946,16 @@
       "author": "Michael F. Brown"
     },
     {
+      "sourceId": "anadolu",
+      "sourceName": "Anadolu Agency",
+      "url": "https://www.aa.com.tr/en/middle-east/lewis-hamilton-calls-for-humanitarian-rescue-mission-as-gaza-floods-worsen/4147322",
+      "title": "Lewis Hamilton calls for 'humanitarian rescue mission' as Gaza floods worsen",
+      "excerpt": "Seven-time Formula 1 champion urges world leaders to take action as winter storm damages displacement sites",
+      "published": "2026-12-03T23:22:55.000Z",
+      "image": "",
+      "author": ""
+    },
+    {
       "sourceId": "aljazeera-en",
       "sourceName": "Al Jazeera English",
       "url": "https://www.aljazeera.com/news/2026/12/3/gaza-hospitals-face-fuel-crisis-as-patients-lives-hang-in-the-balance",
@@ -2073,6 +2063,16 @@
       "excerpt": "The commander of the International Stabilization Force (ISF), a multinational peacekeeping mission established under a 2025 US-brokered ceasefire agreement, said Thursday that up to 500 personnel will deploy to Gaza within “the next 60 days,” Anadolu reports. Speaking at a press briefing at the ISF headquarters in Kiryat Gat, southern Israel, US Army Maj. Gen. Jasper Jeffers said the first troops will enter the Rafah sector in southernmost Gaza, where they will build a temporary base. “Initially, we anticipate that we are going to have to secure ourselves, secure the roads, secure all of these aspects of the next steps to set conditions for all these other tasks that we have to do,” the commander said. Jeffers thanked Kosovo, Morocco, Albania, […]",
       "published": "2026-12-03T18:46:48.000Z",
       "image": "https://www.middleeastmonitor.com/wp-content/uploads/2026/12/AA-20261203-43256853-43256844-DISPLACED_PALESTINIANS_STRUGGLE_AMID_HEAVY_RAIN_AND_COLD_IN_JABALIA_REFUGEE_CAMP-1.jpg",
+      "author": "EditorMehdi"
+    },
+    {
+      "sourceId": "memo",
+      "sourceName": "Middle East Monitor",
+      "url": "https://www.middleeastmonitor.com/20261203-egyptian-army-foils-weapons-smuggling-attempt-in-south-of-country",
+      "title": "Egyptian army foils weapons-smuggling attempt in south of country",
+      "excerpt": "The Egyptian army said Thursday it had foiled an attempt to smuggle weapons and ammunition in southern Egypt, Anadolu reports. In a statement, the army said border guard forces thwarted the operation early Thursday while carrying out security duties in the southern strategic direction. It said the forces seized 80 rifles, five pistols, two machine guns and a rocket launcher, along with 125 ammunition magazines, 18,350 rounds of various calibers and two optical scopes. The army said all the seized items had been referred to the relevant authorities for legal action, without providing further details. READ: Egypt condemns Israeli settlers for setting fire to two Palestinian churches The military did not disclose the exact location of the operation or whether clashes […]",
+      "published": "2026-12-03T18:45:35.000Z",
+      "image": "https://www.middleeastmonitor.com/wp-content/uploads/2017/12/20171226_2_27759606_29244187.jpg",
       "author": "EditorMehdi"
     }
   ],
