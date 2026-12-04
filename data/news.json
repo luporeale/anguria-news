@@ -26,16 +26,16 @@
         "name": "Middle East Eye",
         "ok": true,
         "received": 20,
-        "kept": 8,
+        "kept": 7,
         "error": null
       },
       {
         "id": "memo",
         "name": "Middle East Monitor",
-        "ok": true,
-        "received": 50,
-        "kept": 26,
-        "error": null
+        "ok": false,
+        "received": 0,
+        "kept": 0,
+        "error": "HTTP 502"
       },
       {
         "id": "anadolu",
@@ -70,8 +70,8 @@
         "error": "HTTP 403"
       }
     ],
-    "updatedAt": "2026-12-04T22:35:33.967Z",
-    "lastCheck": "2026-12-04T22:35:33.967Z",
+    "updatedAt": "2026-12-04T23:36:05.018Z",
+    "lastCheck": "2026-12-04T23:36:05.018Z",
     "lastUpdate": "2026-12-01T16:00:14.066Z"
   },
   "items": [
