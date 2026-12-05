@@ -34,7 +34,7 @@
         "name": "Middle East Monitor",
         "ok": true,
         "received": 50,
-        "kept": 24,
+        "kept": 25,
         "error": null
       },
       {
@@ -70,8 +70,8 @@
         "error": "HTTP 403"
       }
     ],
-    "updatedAt": "2026-12-05T14:28:43.680Z",
-    "lastCheck": "2026-12-05T13:37:04.266Z",
+    "updatedAt": "2026-12-05T15:11:47.022Z",
+    "lastCheck": "2026-12-05T15:11:47.022Z",
     "lastUpdate": "2026-12-01T16:00:14.066Z"
   },
   "items": [
