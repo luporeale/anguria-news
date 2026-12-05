@@ -4,16 +4,6 @@
   "lastFactcheckAt": null,
   "pending": [
     {
-      "sourceId": "anadolu",
-      "sourceName": "Anadolu Agency",
-      "url": "https://www.aa.com.tr/en/europe/french-police-detain-swedish-pro-palestinian-activist-in-paris/4147649",
-      "title": "French police detain Swedish pro-Palestinian activist in Paris",
-      "excerpt": "Lund University lecturer Andreas Malm was due to speak at Paris 1 Pantheon-Sorbonne University on Friday, Le Parisien reports",
-      "published": "2026-12-04T09:36:22.000Z",
-      "image": "",
-      "author": ""
-    },
-    {
       "sourceId": "memo",
       "sourceName": "Middle East Monitor",
       "url": "https://www.middleeastmonitor.com/20261204-from-the-streets-to-diplomacy-latin-america-renews-its-support-for-palestine",
@@ -2074,6 +2064,16 @@
       "published": "2026-11-25T07:16:58.000Z",
       "image": "https://electronicintifada.net/sites/default/files/styles/mailchimp/public/2026-11/081126_gaza_bo_006.jpg?itok=9hivK1H6",
       "author": "Eli Gerzon"
+    },
+    {
+      "sourceId": "mee",
+      "sourceName": "Middle East Eye",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/raging-fury-francesca-albanese-assaulted-us-national-mexico-airport",
+      "title": "'Raging fury': Francesca Albanese assaulted by 'US national' at Mexico airport",
+      "excerpt": "'Raging fury': Francesca Albanese assaulted by 'US national' at Mexico airport A man believed to be a US national assaulted UN Special Rapporteur on human rights in the occupied Palestinian territories Francesca Albanese at at Guadalajara International Airport in Mexico, with Albanese saying the \"aggression is typical of those who have no arguments\". \" Aggression—verbal and psychological as well as physical—is typical of those who have no arguments, and of alpha males,\" Albanese wrote on her X account. \"Many thanks to my fellow Mexicans who shielded me so the raging fury would stay away from me. Let's keep fighting, protecting one another. They shall not pass!\" she added. Albanese was welcomed at the airport by civil society groups and pro-Palestinian supporters who had gathered to express solidarity with her. Mexican media reported that a US national confronted Albanese and members of t",
+      "published": "2026-12-05T02:25:01.000Z",
+      "image": "",
+      "author": "Hilal Saki"
     }
   ],
   "langCursor": 0
