@@ -18,7 +18,7 @@
         "name": "Al Jazeera English",
         "ok": true,
         "received": 25,
-        "kept": 2,
+        "kept": 3,
         "error": null
       },
       {
@@ -26,7 +26,7 @@
         "name": "Middle East Eye",
         "ok": true,
         "received": 20,
-        "kept": 4,
+        "kept": 5,
         "error": null
       },
       {
@@ -70,7 +70,7 @@
         "error": "HTTP 403"
       }
     ],
-    "updatedAt": "2026-12-05T22:26:24.535Z",
+    "updatedAt": "2026-12-05T23:09:42.020Z",
     "lastCheck": "2026-12-05T22:26:24.535Z",
     "lastUpdate": "2026-12-01T16:00:14.066Z"
   },

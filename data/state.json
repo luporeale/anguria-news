@@ -4,6 +4,26 @@
   "lastFactcheckAt": null,
   "pending": [
     {
+      "sourceId": "mondoweiss",
+      "sourceName": "Mondoweiss",
+      "url": "https://mondoweiss.net/2026/12/as-winter-storms-batter-gaza-displaced-families-desperately-improvise-ways-to-survive-the-deadly-rains",
+      "title": "As winter storms batter Gaza, displaced families desperately improvise ways to survive the deadly rains",
+      "excerpt": "With every rainfall in Gaza, displaced Palestinians are at risk of flooding, landslides, disease outbreaks, and other disasters that should be preventable.",
+      "published": "2026-12-04T13:35:20.000Z",
+      "image": "",
+      "author": "Tareq S. Hajjaj"
+    },
+    {
+      "sourceId": "memo",
+      "sourceName": "Middle East Monitor",
+      "url": "https://www.middleeastmonitor.com/20261204-palestinian-prisoners-club-accuses-israel-of-providing-detainees-with-dog-shampoo-amid-scabies-outbreak",
+      "title": "Palestinian Prisoners’ Club accuses Israel of providing detainees with dog shampoo amid scabies outbreak",
+      "excerpt": "The Palestinian Prisoners’ Club on Thursday accused the Israeli Prison Service of providing Palestinian detainees with shampoo intended for dogs, warning of potential health consequences amid the continued spread of scabies and severe skin irritation in Israeli prisons. Amjad Al-Najjar, the organisation’s director-general and spokesperson, cited testimonies from several released detainees indicating that prison authorities had supplied prisoners with shampoo formulated for dogs. According to Al-Najjar, detainees discovered the nature of the product after experiencing intense itching and developing skin symptoms. Testimonies indicated that using the shampoo aggravated existing itching and caused further skin irritation. READ: 9,500 Palestinian detainees face starvation, torture and medical neglect in Israeli prisons He added that detainees stopped using the product for personal hygiene af",
+      "published": "2026-12-04T11:04:44.000Z",
+      "image": "https://www.middleeastmonitor.com/wp-content/uploads/2024/08/AA-20240820-35446074-35446070-23_RELEASED_PALESTINIAN_PRISONERS_TAKEN_TO_NASSER_HOSPITAL_HOSPITAL_IN_GAZA.jpg",
+      "author": "EditorMehdi"
+    },
+    {
       "sourceId": "memo",
       "sourceName": "Middle East Monitor",
       "url": "https://www.middleeastmonitor.com/20261204-streets-in-gaza-turned-into-rivers",
@@ -2054,26 +2074,6 @@
       "published": "2026-11-25T19:18:00.000Z",
       "image": "https://electronicintifada.net/sites/default/files/styles/mailchimp/public/2026-11/261125_-_ruwaida-children-video.png?itok=kHENafE8",
       "author": "Anonymous"
-    },
-    {
-      "sourceId": "electronic-intifada",
-      "sourceName": "The Electronic Intifada",
-      "url": "https://electronicintifada.net/blogs/eli-gerzon/livestream-israel-weaponizes-winter-quiet-genocide",
-      "title": "Livestream: Israel weaponizes winter for quiet genocide",
-      "excerpt": "Maha Husseini on the deep emotional impact of Israel restricting even “insignificant” things. Abubaker Abed on Ireland finally granting visas to Gazan students and his advice to them.",
-      "published": "2026-11-25T07:16:58.000Z",
-      "image": "https://electronicintifada.net/sites/default/files/styles/mailchimp/public/2026-11/081126_gaza_bo_006.jpg?itok=9hivK1H6",
-      "author": "Eli Gerzon"
-    },
-    {
-      "sourceId": "mee",
-      "sourceName": "Middle East Eye",
-      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-army-gunfire-injures-five-palestinians-including-children",
-      "title": "Israeli army gunfire injures five Palestinians, including children in central Gaza",
-      "excerpt": "Israeli army gunfire injures five Palestinians, including children in central Gaza Israeli military gunfire injured five Palestinians, including children, in the city of Deir al-Balah, in the central Gaza Strip, according to Wafa news agency. The Palestinian death toll from Israel's ongoing war on the Gaza Strip since 7 October 2023 has so far risen to 74,812, with 176,423 others injured, according to medical sources. The sources added that since the ceasefire took effect on 11 October 2025, the number of Palestinians killed has reached 1,739. At least 6,282 others have been injured during the same period.",
-      "published": "2026-12-05T21:44:51.000Z",
-      "image": "",
-      "author": "Bilge Kotan"
     }
   ],
   "langCursor": 0
