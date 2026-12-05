@@ -34,7 +34,7 @@
         "name": "Middle East Monitor",
         "ok": true,
         "received": 50,
-        "kept": 25,
+        "kept": 26,
         "error": null
       },
       {
@@ -64,14 +64,14 @@
       {
         "id": "electronic-intifada",
         "name": "The Electronic Intifada",
-        "ok": false,
-        "received": 0,
-        "kept": 0,
-        "error": "HTTP 403"
+        "ok": true,
+        "received": 20,
+        "kept": 7,
+        "error": null
       }
     ],
-    "updatedAt": "2026-12-05T18:13:50.907Z",
-    "lastCheck": "2026-12-05T17:28:33.644Z",
+    "updatedAt": "2026-12-05T19:07:50.284Z",
+    "lastCheck": "2026-12-05T19:07:50.284Z",
     "lastUpdate": "2026-12-01T16:00:14.066Z"
   },
   "items": [
