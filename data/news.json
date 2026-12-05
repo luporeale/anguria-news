@@ -32,10 +32,10 @@
       {
         "id": "memo",
         "name": "Middle East Monitor",
-        "ok": false,
-        "received": 0,
-        "kept": 0,
-        "error": "HTTP 502"
+        "ok": true,
+        "received": 50,
+        "kept": 26,
+        "error": null
       },
       {
         "id": "anadolu",
@@ -70,8 +70,8 @@
         "error": "HTTP 403"
       }
     ],
-    "updatedAt": "2026-12-04T23:36:05.018Z",
-    "lastCheck": "2026-12-04T23:36:05.018Z",
+    "updatedAt": "2026-12-05T00:38:35.362Z",
+    "lastCheck": "2026-12-05T00:38:35.362Z",
     "lastUpdate": "2026-12-01T16:00:14.066Z"
   },
   "items": [
