@@ -6,16 +6,6 @@
     {
       "sourceId": "memo",
       "sourceName": "Middle East Monitor",
-      "url": "https://www.middleeastmonitor.com/20261204-streets-in-gaza-turned-into-rivers",
-      "title": "Streets in Gaza turned into rivers",
-      "excerpt": "Rainwater rushed through displacement camps, soaked mattresses and blankets, and entered the tents where families were trying to sleep. Parents spent the night lifting their children and belongings away from the rising water. Many had nowhere else to go. According to Gaza’s Government Media Office, more than 20,000 tents were flooded or damaged by the latest storm. Rainwater also reached hospital wards, while some schools had to suspend classes. This should have been an ordinary winter storm. But in Gaza, after years of war and destruction, even rain has become a threat to life. The rain was natural. The conditions that turned it into a disaster were not. When a tent is the only home left UNICEF estimates that 1.4 […]",
-      "published": "2026-12-04T09:57:45.000Z",
-      "image": "https://www.middleeastmonitor.com/wp-content/uploads/2026/12/AA-20261202-43246124-43246097-HEAVY_RAIN_IN_GAZA_STRIP_FLOODS_TENT_CAMPS.jpg",
-      "author": "EditorMehdi"
-    },
-    {
-      "sourceId": "memo",
-      "sourceName": "Middle East Monitor",
       "url": "https://www.middleeastmonitor.com/20261204-from-the-streets-to-diplomacy-latin-america-renews-its-support-for-palestine",
       "title": "From the streets to diplomacy: Latin America renews its support for Palestine",
       "excerpt": "Latin American countries have witnessed a wave of diplomatic statements and grassroots solidarity initiatives in support of the Palestinian people, amid growing concern over the humanitarian situation in Gaza and mounting condemnation of Israeli settler attacks on Christian religious sites in the occupied West Bank. Government statements, public demonstrations, parliamentary initiatives, trade union campaigns and cultural events have highlighted calls for the protection of Palestinians, an end to the Israeli occupation and concrete political and economic measures. Brazil and Chile have condemned Israeli settler attacks targeting Christian religious sites in the occupied West Bank. The attacks, reported on 1st December, targeted two churches in the towns of Taybeh and Aboud, as well as a monastery in Wadi Qelt. The Brazilian […]",
@@ -2074,6 +2064,16 @@
       "published": "2026-12-05T14:22:41.000Z",
       "image": "",
       "author": "Daniel Tester"
+    },
+    {
+      "sourceId": "aljazeera-en",
+      "sourceName": "Al Jazeera English",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/jerusalem-daily-22000-tents-flooded-in-gaza",
+      "title": "Jerusalem Daily: 22,000 tents flooded in Gaza",
+      "excerpt": "Winter storms have left thousands of tents uninhabitable in Gaza, with nearly a million Palestinians at risk of flooding",
+      "published": "2026-12-05T14:15:20.000Z",
+      "image": "",
+      "author": ""
     }
   ],
   "langCursor": 0
