@@ -4,6 +4,16 @@
   "lastFactcheckAt": null,
   "pending": [
     {
+      "sourceId": "memo",
+      "sourceName": "Middle East Monitor",
+      "url": "https://www.middleeastmonitor.com/20261204-unrwa-fired-70-gaza-staff-over-fears-they-were-on-israeli-hit-list-agency-head-admits",
+      "title": "UNRWA fired 70 Gaza staff over fears they were on Israeli ‘hit list’, agency head admits",
+      "excerpt": "The acting head of the UN Relief and Works Agency for Palestine Refugees (UNRWA) has admitted dismissing 70 of its employees in Gaza even though the agency had no evidence against them. He said he believed Israel was working through a list of alleged Hamas members and killing them one by one, which put colleagues and civilians around them at risk. Christian Saunders, UNRWA’s acting commissioner general, told the Guardian that the staff were dismissed for safety and security reasons, “not because we had any proof that they were members of Hamas.” The 70 were among 100 employees named on a list that Israel gave to Saunders’ predecessor, Philippe Lazzarini, in July 2024. Israel provided no supporting evidence, and UNRWA’s […]",
+      "published": "2026-12-04T14:51:27.000Z",
+      "image": "https://www.middleeastmonitor.com/wp-content/uploads/2026/10/AA-20261020-42808490-42808489-UNRWA_HEAD_WARNS_OF_LOOMING_GAZA_WINTER_CRISIS_URGES_EUROPE_TO_PRESSURE_ISRAEL-scaled-e1792488393315.jpg",
+      "author": "Marwa A"
+    },
+    {
       "sourceId": "mondoweiss",
       "sourceName": "Mondoweiss",
       "url": "https://mondoweiss.net/2026/12/as-winter-storms-batter-gaza-displaced-families-desperately-improvise-ways-to-survive-the-deadly-rains",
@@ -2064,16 +2074,6 @@
       "published": "2026-11-26T16:06:54.000Z",
       "image": "",
       "author": "Tareq S. Hajjaj"
-    },
-    {
-      "sourceId": "electronic-intifada",
-      "sourceName": "The Electronic Intifada",
-      "url": "https://electronicintifada.net/content/video-gazas-children-have-no-hope-future/51720",
-      "title": "Video: Gaza’s children have no hope for the future",
-      "excerpt": "“I just wish that for one day I would not hear drones.”",
-      "published": "2026-11-25T19:18:00.000Z",
-      "image": "https://electronicintifada.net/sites/default/files/styles/mailchimp/public/2026-11/261125_-_ruwaida-children-video.png?itok=kHENafE8",
-      "author": "Anonymous"
     }
   ],
   "langCursor": 0
