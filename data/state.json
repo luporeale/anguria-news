@@ -1,38 +1,8 @@
 {
-  "day": "2026-12-04",
+  "day": "2026-12-05",
   "calls": 0,
   "lastFactcheckAt": null,
   "pending": [
-    {
-      "sourceId": "memo",
-      "sourceName": "Middle East Monitor",
-      "url": "https://www.middleeastmonitor.com/20261204-streets-in-gaza-turned-into-rivers",
-      "title": "Streets in Gaza turned into rivers",
-      "excerpt": "Rainwater rushed through displacement camps, soaked mattresses and blankets, and entered the tents where families were trying to sleep. Parents spent the night lifting their children and belongings away from the rising water. Many had nowhere else to go. According to Gaza’s Government Media Office, more than 20,000 tents were flooded or damaged by the latest storm. Rainwater also reached hospital wards, while some schools had to suspend classes. This should have been an ordinary winter storm. But in Gaza, after years of war and destruction, even rain has become a threat to life. The rain was natural. The conditions that turned it into a disaster were not. When a tent is the only home left UNICEF estimates that 1.4 […]",
-      "published": "2026-12-04T09:57:45.000Z",
-      "image": "https://www.middleeastmonitor.com/wp-content/uploads/2026/12/AA-20261202-43246124-43246097-HEAVY_RAIN_IN_GAZA_STRIP_FLOODS_TENT_CAMPS.jpg",
-      "author": "EditorMehdi"
-    },
-    {
-      "sourceId": "anadolu",
-      "sourceName": "Anadolu Agency",
-      "url": "https://www.aa.com.tr/en/europe/french-police-detain-swedish-pro-palestinian-activist-in-paris/4147649",
-      "title": "French police detain Swedish pro-Palestinian activist in Paris",
-      "excerpt": "Lund University lecturer Andreas Malm was due to speak at Paris 1 Pantheon-Sorbonne University on Friday, Le Parisien reports",
-      "published": "2026-12-04T09:36:22.000Z",
-      "image": "",
-      "author": ""
-    },
-    {
-      "sourceId": "memo",
-      "sourceName": "Middle East Monitor",
-      "url": "https://www.middleeastmonitor.com/20261204-from-the-streets-to-diplomacy-latin-america-renews-its-support-for-palestine",
-      "title": "From the streets to diplomacy: Latin America renews its support for Palestine",
-      "excerpt": "Latin American countries have witnessed a wave of diplomatic statements and grassroots solidarity initiatives in support of the Palestinian people, amid growing concern over the humanitarian situation in Gaza and mounting condemnation of Israeli settler attacks on Christian religious sites in the occupied West Bank. Government statements, public demonstrations, parliamentary initiatives, trade union campaigns and cultural events have highlighted calls for the protection of Palestinians, an end to the Israeli occupation and concrete political and economic measures. Brazil and Chile have condemned Israeli settler attacks targeting Christian religious sites in the occupied West Bank. The attacks, reported on 1st December, targeted two churches in the towns of Taybeh and Aboud, as well as a monastery in Wadi Qelt. The Brazilian […]",
-      "published": "2026-12-04T08:50:07.000Z",
-      "image": "https://www.middleeastmonitor.com/wp-content/uploads/2026/12/unnamed-1-1.jpg",
-      "author": "EditorMehdi"
-    },
     {
       "sourceId": "memo",
       "sourceName": "Middle East Monitor",
@@ -2074,6 +2044,36 @@
       "published": "2026-11-25T19:18:00.000Z",
       "image": "https://electronicintifada.net/sites/default/files/styles/mailchimp/public/2026-11/261125_-_ruwaida-children-video.png?itok=kHENafE8",
       "author": "Anonymous"
+    },
+    {
+      "sourceId": "mee",
+      "sourceName": "Middle East Eye",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/loot-palestinian-property-feared-israel-clears-gaza-rubble-report-says",
+      "title": "Loot of Palestinian property feared as Israel clears Gaza rubble, report says",
+      "excerpt": "Loot of Palestinian property feared as Israel clears Gaza rubble, report says A Geneva-based human rights group has called for an urgent international investigation into suspected Israeli looting of Palestinian property during rubble clearance in Gaza, citing an increase in Israeli scrap metal exports to Europe. In a report released on Friday, Euro-Med Human Rights Monitor said preliminary data indicated that at least 10 million tonnes of rubble had been removed, crushed or relocated in Israeli-controlled areas of Gaza. Its field team reported that Israeli trucks and heavy machinery removing debris from destroyed buildings were also sorting it, separating steel and scrap metal from concrete before transporting the metals separately. The group said the operations coincided with a near-doubling of European Union imports of Israeli scrap metal, from 113,000 tonnes in 2024 to 212,000 tonnes",
+      "published": "2026-12-05T06:49:05.000Z",
+      "image": "",
+      "author": "Hilal Saki"
+    },
+    {
+      "sourceId": "anadolu",
+      "sourceName": "Anadolu Agency",
+      "url": "https://www.aa.com.tr/en/middle-east/heavy-rains-flood-12-displacement-camps-housing-over-4-000-palestinians-in-gaza/4148574",
+      "title": "Heavy rains flood 12 displacement camps housing over 4,000 Palestinians in Gaza",
+      "excerpt": "Gaza gov't media office urges international community, UN, humanitarian organizations 'to break their silence and take immediate action'",
+      "published": "2026-12-05T06:25:19.000Z",
+      "image": "",
+      "author": ""
+    },
+    {
+      "sourceId": "mee",
+      "sourceName": "Middle East Eye",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/raging-fury-francesca-albanese-assaulted-us-national-mexico-airport",
+      "title": "'Raging fury': Francesca Albanese assaulted by 'US national' at Mexico airport",
+      "excerpt": "'Raging fury': Francesca Albanese assaulted by 'US national' at Mexico airport A man believed to be a US national assaulted UN Special Rapporteur on human rights in the occupied Palestinian territories Francesca Albanese at at Guadalajara International Airport in Mexico, with Albanese saying the \"aggression is typical of those who have no arguments\". \" Aggression—verbal and psychological as well as physical—is typical of those who have no arguments, and of alpha males,\" Albanese wrote on her X account. \"Many thanks to my fellow Mexicans who shielded me so the raging fury would stay away from me. Let's keep fighting, protecting one another. They shall not pass!\" she added. Albanese was welcomed at the airport by civil society groups and pro-Palestinian supporters who had gathered to express solidarity with her. Mexican media reported that a US national confronted Albanese and members of t",
+      "published": "2026-12-05T02:25:01.000Z",
+      "image": "",
+      "author": "Hilal Saki"
     }
   ],
   "langCursor": 0
