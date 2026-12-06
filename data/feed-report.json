@@ -53,11 +53,11 @@
     {
       "id": "electronic-intifada",
       "name": "The Electronic Intifada",
-      "ok": true,
-      "received": 20,
-      "kept": 7,
-      "error": null
+      "ok": false,
+      "received": 0,
+      "kept": 0,
+      "error": "HTTP 403"
     }
   ],
-  "fetchedAt": "2026-12-06T10:44:06.167Z"
+  "fetchedAt": "2026-12-06T11:35:03.624Z"
 }
