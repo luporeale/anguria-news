@@ -18,7 +18,7 @@
         "name": "Al Jazeera English",
         "ok": true,
         "received": 25,
-        "kept": 2,
+        "kept": 1,
         "error": null
       },
       {
@@ -34,7 +34,7 @@
         "name": "Middle East Monitor",
         "ok": true,
         "received": 50,
-        "kept": 21,
+        "kept": 23,
         "error": null
       },
       {
@@ -70,8 +70,8 @@
         "error": "HTTP 403"
       }
     ],
-    "updatedAt": "2026-12-06T14:29:01.274Z",
-    "lastCheck": "2026-12-06T13:44:51.478Z",
+    "updatedAt": "2026-12-06T15:15:32.543Z",
+    "lastCheck": "2026-12-06T15:15:32.543Z",
     "lastUpdate": "2026-12-01T16:00:14.066Z"
   },
   "items": [

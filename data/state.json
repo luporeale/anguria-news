@@ -4,6 +4,16 @@
   "lastFactcheckAt": null,
   "pending": [
     {
+      "sourceId": "mee",
+      "sourceName": "Middle East Eye",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/palestinian-woman-injured-during-israeli-raid-last-week-succumbs",
+      "title": "Palestinian woman injured during Israeli raid last week succumbs",
+      "excerpt": "Palestinian woman injured during Israeli raid last week succumbs A 40-year-old Palestinians woman, Rania Fallah Ahmed Yassin, died from a severe brain haemorrhage sustained after Israeli forces raided her home in the village of Yasouf last Tuesday, the Palestinian news agency Wafa reported. On Saturday, Israeli forces shot dead 18-year-old Palestinian, Ahmed Muhammad Abdul Razeq Abu Sal, during a raid on the town of Beit Fajjar in the occupied West Bank. Wafa also reported that the Palestinian Red Crescent Society crews treated nine people suffering from tear gas inhalation during confrontations that erupted as Israeli forces raided the village of Tayasir, east of Tubas. Israeli forces also arrested five Palestinians during raids in Jenin, Jericho and Bethlehem.",
+      "published": "2026-12-06T04:20:28.000Z",
+      "image": "",
+      "author": "Hilal Saki"
+    },
+    {
       "sourceId": "memo",
       "sourceName": "Middle East Monitor",
       "url": "https://www.middleeastmonitor.com/20261205-palestinian-question-remains-at-heart-of-middle-east-instability-un-chief-says",
@@ -2048,17 +2058,6 @@
       "title": "Targeted by pro-Israel lobby, Badar Khan Suri loses US deportation case",
       "excerpt": "Badar Khan Suri \" data-large-file=\"https://i0.wp.com/www.middleeastmonitor.com/wp-content/uploads/2026/11/image-6.jpg?fit=920%2C613&ssl=1\" /> A US immigration judge has denied Badar Khan Suri’s bid to stay in the United States. Khan Suri, an Indian postdoctoral researcher at Georgetown University…",
       "published": "2026-11-30T12:15:56.000Z",
-      "image": "",
-      "author": "",
-      "backfill": true
-    },
-    {
-      "sourceId": "memo",
-      "sourceName": "Middle East Monitor",
-      "url": "https://www.middleeastmonitor.com/20261130-pro-palestine-rallies-held-across-us-cities-on-un-solidarity-day",
-      "title": "Pro-Palestine rallies held across US cities on UN solidarity day",
-      "excerpt": "Pro-Palestine rallies held across US cities on UN solidarity day \" data-large-file=\"https://i0.wp.com/www.middleeastmonitor.com/wp-content/uploads/2026/11/20261130_3_77156211_131662951_poster-1-1.jpg?fit=920%2C613&ssl=1\" /> Pro-Palestine demonstrations took place across multiple US cities Sunday to…",
-      "published": "2026-11-30T10:37:58.000Z",
       "image": "",
       "author": "",
       "backfill": true
