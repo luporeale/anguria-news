@@ -4,16 +4,6 @@
   "lastFactcheckAt": null,
   "pending": [
     {
-      "sourceId": "memo",
-      "sourceName": "Middle East Monitor",
-      "url": "https://www.middleeastmonitor.com/20261205-the-crisis-in-israel-stretches-from-the-knesset-across-the-atlantic",
-      "title": "The crisis in ‘Israel’ stretches from the Knesset across the Atlantic",
-      "excerpt": "With every election in ‘Israel’ comes renewed hope that a change of prime minister will alter Palestine’s fate. The deadlock over forming government lays bare the divisions within the Zionist regime. The destruction and genocide in Gaza, along with colonial expansion in the West Bank and East Jerusalem, have pushed the Palestinian question to the centre of domestic politics in countries that have long been Israel’s allies. Hopes now rest on Gadi Eisenkot. His rise to power could end Benjamin Netanyahu’s ‘reign’ and shift the balance of power in the Knesset, the parliament of the occupation. Yet his programme would preserve Israeli military control over the Palestinians. The crisis the next prime minister will inherit already extends beyond parliament and […]",
-      "published": "2026-12-05T10:28:15.000Z",
-      "image": "https://www.middleeastmonitor.com/wp-content/uploads/2026/10/AA-20261027-42879339-42879337-ISRAELIS_HEAD_TO_POLLS_IN_PARLIAMENTARY_ELECTIONS-1.jpg",
-      "author": "Marwa A"
-    },
-    {
       "sourceId": "mondoweiss",
       "sourceName": "Mondoweiss",
       "url": "https://mondoweiss.net/2026/12/israeli-settlers-attack-churches-in-the-west-bank-as-residents-prepare-for-christmas",
@@ -52,6 +42,16 @@
       "published": "2026-12-04T19:11:34.000Z",
       "image": "https://www.middleeastmonitor.com/wp-content/uploads/2025/10/AA-20251002-39293964-39293935-PROTEST_IN_LONDONS_PARLIAMENT_SQUARE_FOR_GAZA.jpg",
       "author": "Marwa A"
+    },
+    {
+      "sourceId": "electronic-intifada",
+      "sourceName": "The Electronic Intifada",
+      "url": "https://electronicintifada.net/blogs/nora-barrows-friedman/israel-bombs-gaza-winter-rains-flood-families-tents",
+      "title": "Israel bombs Gaza as winter rains flood families’ tents",
+      "excerpt": "Jewish settler militias attack three West Bank churches in coordinated pogrom.",
+      "published": "2026-12-04T16:05:29.000Z",
+      "image": "https://electronicintifada.net/sites/default/files/styles/mailchimp/public/2026-12/031226_khan_yunis_tm_0024.jpg?itok=XcS8vkdq",
+      "author": "Nora Barrows-Friedman"
     },
     {
       "sourceId": "memo",
