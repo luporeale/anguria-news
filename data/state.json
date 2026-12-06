@@ -4,6 +4,26 @@
   "lastFactcheckAt": null,
   "pending": [
     {
+      "sourceId": "memo",
+      "sourceName": "Middle East Monitor",
+      "url": "https://www.middleeastmonitor.com/20261205-the-crisis-in-israel-stretches-from-the-knesset-across-the-atlantic",
+      "title": "The crisis in ‘Israel’ stretches from the Knesset across the Atlantic",
+      "excerpt": "With every election in ‘Israel’ comes renewed hope that a change of prime minister will alter Palestine’s fate. The deadlock over forming government lays bare the divisions within the Zionist regime. The destruction and genocide in Gaza, along with colonial expansion in the West Bank and East Jerusalem, have pushed the Palestinian question to the centre of domestic politics in countries that have long been Israel’s allies. Hopes now rest on Gadi Eisenkot. His rise to power could end Benjamin Netanyahu’s ‘reign’ and shift the balance of power in the Knesset, the parliament of the occupation. Yet his programme would preserve Israeli military control over the Palestinians. The crisis the next prime minister will inherit already extends beyond parliament and […]",
+      "published": "2026-12-05T10:28:15.000Z",
+      "image": "https://www.middleeastmonitor.com/wp-content/uploads/2026/10/AA-20261027-42879339-42879337-ISRAELIS_HEAD_TO_POLLS_IN_PARLIAMENTARY_ELECTIONS-1.jpg",
+      "author": "Marwa A"
+    },
+    {
+      "sourceId": "mondoweiss",
+      "sourceName": "Mondoweiss",
+      "url": "https://mondoweiss.net/2026/12/israeli-settlers-attack-churches-in-the-west-bank-as-residents-prepare-for-christmas",
+      "title": "Israeli settlers attack churches in the West Bank as residents prepare for Christmas",
+      "excerpt": "A day after EU diplomats visited the village of Taybeh, settlers burned the altar of the village church and attacked another in Aboud. Palestinian residents say the attacks are a continuation of a campaign that began with the olive harvest.",
+      "published": "2026-12-04T20:00:00.000Z",
+      "image": "",
+      "author": "Monjed Jadou"
+    },
+    {
       "sourceId": "mondoweiss",
       "sourceName": "Mondoweiss",
       "url": "https://mondoweiss.net/2026/12/what-do-the-political-changes-in-the-u-s-and-israel-mean-for-palestine-and-iran",
@@ -2043,28 +2063,6 @@
       "title": "Israeli army seeks death penalty for Palestinian for first time",
       "excerpt": "Israeli forces stand guard in the Farsh Al Hawa area at the northern entrance to Hebron in the West Bank, Palestine on October 23, 2026. [Mamoun Wazwaz – Anadolu Agency] \" data-large-file=\"https://i0.wp.com/www.middleeastmonitor.com/wp-content/uploads/2026/10/AA-20261023-42842970-42842965-ISRAELI_FO…",
       "published": "2026-11-30T08:18:12.000Z",
-      "image": "",
-      "author": "",
-      "backfill": true
-    },
-    {
-      "sourceId": "memo",
-      "sourceName": "Middle East Monitor",
-      "url": "https://www.middleeastmonitor.com/20261130-israeli-settlers-step-up-attacks-on-palestinian-mosques-in-west-bank",
-      "title": "Israeli settlers step up attacks on Palestinian mosques in West Bank",
-      "excerpt": "Hebrew graffiti targeting Palestinians is seen on the exterior walls of Al-Rahmah Mosque following an alleged arson attempt during a raid by Israeli settlers in the village of Qusra near Nablus in the West Bank, Palestine, on July 26, 2026. [Issam Rimawi – Anadolu Agency] \"…",
-      "published": "2026-11-30T08:04:25.000Z",
-      "image": "",
-      "author": "",
-      "backfill": true
-    },
-    {
-      "sourceId": "memo",
-      "sourceName": "Middle East Monitor",
-      "url": "https://www.middleeastmonitor.com/20261130-hamas-official-attacks-mansour-abbas-calling-him-palestinian-who-sold-himself-to-the-devil",
-      "title": "Hamas official attacks Mansour Abbas, calling him ‘Palestinian who sold himself to the devil’",
-      "excerpt": "Basem Naim, member of Hamas political bureau speaks during an interview with AFP in Istanbul on February 8, 2025. [Photo by OZAN KOSE/AFP via Getty Images] \" data-large-file=\"https://i0.wp.com/www.middleeastmonitor.com/wp-content/uploads/2025/09/GettyImages-2197754406-1-1.jpg?fit=920%2C613&ssl=1\"…",
-      "published": "2026-11-30T07:43:48.000Z",
       "image": "",
       "author": "",
       "backfill": true
