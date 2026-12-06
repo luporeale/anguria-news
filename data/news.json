@@ -26,7 +26,7 @@
         "name": "Middle East Eye",
         "ok": true,
         "received": 20,
-        "kept": 5,
+        "kept": 6,
         "error": null
       },
       {
@@ -64,13 +64,13 @@
       {
         "id": "electronic-intifada",
         "name": "The Electronic Intifada",
-        "ok": true,
-        "received": 20,
-        "kept": 7,
-        "error": null
+        "ok": false,
+        "received": 0,
+        "kept": 0,
+        "error": "HTTP 403"
       }
     ],
-    "updatedAt": "2026-12-06T04:53:04.997Z",
+    "updatedAt": "2026-12-06T05:47:41.917Z",
     "lastCheck": "2026-12-06T04:53:04.997Z",
     "lastUpdate": "2026-12-01T16:00:14.066Z"
   },
