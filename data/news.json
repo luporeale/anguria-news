@@ -26,7 +26,7 @@
         "name": "Middle East Eye",
         "ok": true,
         "received": 20,
-        "kept": 5,
+        "kept": 4,
         "error": null
       },
       {
@@ -70,8 +70,8 @@
         "error": "HTTP 403"
       }
     ],
-    "updatedAt": "2026-12-06T00:40:24.606Z",
-    "lastCheck": "2026-12-05T23:50:11.048Z",
+    "updatedAt": "2026-12-06T01:56:22.583Z",
+    "lastCheck": "2026-12-06T01:56:22.583Z",
     "lastUpdate": "2026-12-01T16:00:14.066Z"
   },
   "items": [
