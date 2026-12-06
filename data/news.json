@@ -18,7 +18,7 @@
         "name": "Al Jazeera English",
         "ok": true,
         "received": 25,
-        "kept": 6,
+        "kept": 4,
         "error": null
       },
       {
@@ -34,7 +34,7 @@
         "name": "Middle East Monitor",
         "ok": true,
         "received": 50,
-        "kept": 26,
+        "kept": 25,
         "error": null
       },
       {
@@ -64,14 +64,14 @@
       {
         "id": "electronic-intifada",
         "name": "The Electronic Intifada",
-        "ok": true,
-        "received": 20,
-        "kept": 7,
-        "error": null
+        "ok": false,
+        "received": 0,
+        "kept": 0,
+        "error": "HTTP 403"
       }
     ],
-    "updatedAt": "2026-12-06T08:58:12.849Z",
-    "lastCheck": "2026-12-06T08:07:16.647Z",
+    "updatedAt": "2026-12-06T09:46:37.452Z",
+    "lastCheck": "2026-12-06T09:46:37.452Z",
     "lastUpdate": "2026-12-01T16:00:14.066Z"
   },
   "items": [
