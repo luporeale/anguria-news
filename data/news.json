@@ -64,14 +64,14 @@
       {
         "id": "electronic-intifada",
         "name": "The Electronic Intifada",
-        "ok": true,
-        "received": 20,
-        "kept": 7,
-        "error": null
+        "ok": false,
+        "received": 0,
+        "kept": 0,
+        "error": "HTTP 403"
       }
     ],
-    "updatedAt": "2026-12-06T02:45:20.049Z",
-    "lastCheck": "2026-12-06T01:56:22.583Z",
+    "updatedAt": "2026-12-06T03:47:34.355Z",
+    "lastCheck": "2026-12-06T03:47:34.355Z",
     "lastUpdate": "2026-12-01T16:00:14.066Z"
   },
   "items": [
